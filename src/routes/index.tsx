@@ -62,9 +62,11 @@ function paraSearch(f: Filtros): JogosSearch {
 const FAMILIAS = [
   { valor: "gols", rotulo: "Gols" },
   { valor: "1º tempo", rotulo: "1º tempo" },
+  { valor: "ambas marcam", rotulo: "Ambas marcam" },
   { valor: "resultado", rotulo: "Resultado" },
   { valor: "escanteios", rotulo: "Escanteios" },
   { valor: "cartões", rotulo: "Cartões" },
+  { valor: "chutes no gol", rotulo: "Chutes no gol" },
 ];
 
 const ligado = (v: unknown) => v === true || v === "true";

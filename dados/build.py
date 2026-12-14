@@ -312,6 +312,8 @@ class LeagueModel:
         self.lg_ac = mean(m["ac"] for m in matches)
         self.lg_hcard = mean(m["hcards"] for m in matches)
         self.lg_acard = mean(m["acards"] for m in matches)
+        self.lg_hst = mean(m["hst"] for m in matches)
+        self.lg_ast = mean(m["ast"] for m in matches)
         ht = [m["hthg"] + m["htag"] for m in matches if m["hthg"] is not None and m["htag"] is not None]
         ft = [m["hg"] + m["ag"] for m in matches if m["hthg"] is not None and m["htag"] is not None]
         self.ht_ratio = (sum(ht) / sum(ft)) if ft and sum(ft) else None
@@ -354,6 +356,10 @@ class LeagueModel:
             kh = self.lg_hcard * self._factor(H, "hcards", self.lg_hcard) * self._factor(A, "hcards", self.lg_hcard)
             ka = self.lg_acard * self._factor(A, "acards", self.lg_acard) * self._factor(H, "acards", self.lg_acard)
             out["cards_h"], out["cards_a"] = kh, ka
+        if self.lg_hst and self.lg_ast:
+            sh = self.lg_hst * self._factor(H, "hst", self.lg_hst) * self._factor(A, "hst", self.lg_hst)
+            sa = self.lg_ast * self._factor(A, "ast", self.lg_ast) * self._factor(H, "ast", self.lg_ast)
+            out["shots_h"], out["shots_a"] = sh, sa
         return out
 
     def referee(self, name):
@@ -432,6 +438,12 @@ def predict(model: LeagueModel, home, away, ref_name):
         probs["card_fora_over15"] = pois_over(ka, 1.5)
         pred["prob_cartoes_times"] = {"mandante_over15": round(probs["card_casa_over15"], 3),
                                       "visitante_over15": round(probs["card_fora_over15"], 3)}
+    if "shots_h" in e:
+        sh, sa = e["shots_h"], e["shots_a"]
+        pred["chutes_esperados"], pred["chutes_mandante"], pred["chutes_visitante"] = r1(sh + sa), r1(sh), r1(sa)
+        pred["prob_chutes"] = {f"over{int(l*10)}": round(pois_over(sh + sa, l), 3) for l in (6.5, 7.5, 8.5, 9.5)}
+        pred["prob_chutes_times"] = {"mandante_over35": round(pois_over(sh, 3.5), 3),
+                                     "visitante_over35": round(pois_over(sa, 3.5), 3)}
     return pred, probs, ref, e
 
 
@@ -464,6 +476,10 @@ STATS = {
     "card_total": ("cartões", "cartões", lambda m: _tot(m["hcards"], m["acards"]), tuple(x + 0.5 for x in range(1, 8))),
     "card_casa": ("cartões do time", "cartões", lambda m: m["hcards"], (0.5, 1.5, 2.5, 3.5)),
     "card_fora": ("cartões do time", "cartões", lambda m: m["acards"], (0.5, 1.5, 2.5, 3.5)),
+    "chutes_total": ("chutes no gol", "chutes no gol", lambda m: _tot(m["hst"], m["ast"]),
+                     tuple(x + 0.5 for x in range(3, 15))),
+    "chutes_casa": ("chutes no gol do time", "chutes no gol", lambda m: m["hst"], tuple(x + 0.5 for x in range(1, 10))),
+    "chutes_fora": ("chutes no gol do time", "chutes no gol", lambda m: m["ast"], tuple(x + 0.5 for x in range(1, 9))),
 }
 SPECIAL = {
     "btts|sim": ("ambas marcam", "Ambas marcam: Sim", lambda m: m["hg"] > 0 and m["ag"] > 0),
@@ -486,8 +502,9 @@ LEGACY = {"over15": "gols_total|over|1.5", "over25": "gols_total|over|2.5", "und
           "card_fora_over15": "card_fora|over|1.5"}
 FAMILY_LABEL = {"gols": "Gols (total)", "1º tempo": "Gols no 1º tempo", "escanteios": "Escanteios (total)",
                 "escanteios do time": "Escanteios de um time", "cartões": "Cartões (total)",
-                "cartões do time": "Cartões de um time", "ambas marcam": "Ambas marcam", "resultado": "Resultado"}
-SEMPRE_ATIVAS = {"resultado", "gols", "ambas marcam"}  # pedido do Matheus: nunca desligar automaticamente
+                "cartões do time": "Cartões de um time", "ambas marcam": "Ambas marcam", "resultado": "Resultado",
+                "chutes no gol": "Chutes no gol (total)", "chutes no gol do time": "Chutes no gol de um time"}
+SEMPRE_ATIVAS = set(FAMILY_LABEL)  # pedido do Matheus: todo tipo de mercado entra; o teste só ordena e informa
 MIN_BT_TIPS = 60     # família com pelo menos isso de dicas no teste...
 MIN_BT_RATE = 0.55   # ...e acerto abaixo disso deixa de ser sugerida
 
@@ -539,6 +556,8 @@ def candidates(probs_base: dict, e: dict, model, ref) -> dict:
         fator = ref["fator"] if ref and ref.get("usado") else 1.0
         kh, ka = e["cards_h"] * fator, e["cards_a"] * fator
         lam.update({"card_total": kh + ka, "card_casa": kh, "card_fora": ka})
+    if "shots_h" in e:
+        lam.update({"chutes_total": e["shots_h"] + e["shots_a"], "chutes_casa": e["shots_h"], "chutes_fora": e["shots_a"]})
     for stat, mu in lam.items():
         for line in STATS[stat][3]:
             po = pois_over(mu, line)
@@ -557,7 +576,7 @@ def league_freq(mid: str, matches: list[dict]) -> float | None:
     return sum(vals) / len(vals) if len(vals) >= 15 else None
 
 
-def pick_tips(cands: dict, odds=None, limit=4, disabled=(), calib=None, reliability=None, matches=None):
+def pick_tips(cands: dict, odds=None, limit=None, disabled=(), calib=None, reliability=None, matches=None):
     """Para cada família, a linha cuja chance fica mais perto de 62,5% (odd justa ~1,60).
 
     Com odd real na fonte: a odd precisa ser >= 1,50 e pagar acima da chance (valor).
@@ -579,20 +598,19 @@ def pick_tips(cands: dict, odds=None, limit=4, disabled=(), calib=None, reliabil
             if o < MIN_ODD:
                 continue
             value = p * o - 1
-            if value < 0:
-                continue
         score = -abs(p - TARGET_P) + (0.5 * value if value else 0)
         if fam not in best or score > best[fam]["_s"]:
             best[fam] = {"_s": score, "mercado_id": mid, "mercado": market_label(mid), "familia": fam,
                          "prob": round(p, 3), "odd": o, "valor": r1(value, 3) if value is not None else None,
                          "odd_justa": round(1 / p, 2), "odd_minima": round(1 / p, 2), "sem_odd": o is None}
     rel = reliability or {}
-    escolhidas = sorted(best.values(), key=lambda c: (rel.get(c["familia"], 0.0), c["_s"]), reverse=True)[:limit]
+    escolhidas = sorted(best.values(), key=lambda c: (rel.get(c["familia"], 0.0) + 0.5 * (c["valor"] or 0), c["_s"]),
+                        reverse=True)[:limit]
     out = []
     for c in escolhidas:
         c.pop("_s")
         taxa = rel.get(c["familia"])
-        c["confianca"] = "alta" if taxa is not None and taxa >= 0.64 else "média"
+        c["confianca"] = "alta" if taxa is not None and taxa >= 0.64 and (c["valor"] is None or c["valor"] >= 0) else "média"
         c["pontuacao"] = round((taxa or 0.5) + (c["valor"] or 0), 3)
         c["acerto_teste"] = round(taxa, 3) if taxa is not None else None
         if matches is not None:
@@ -689,6 +707,12 @@ def reasons(tip, pred, hi, ai, ref, model):
         if hi["escanteios_pro"] is not None and ai["escanteios_pro"] is not None:
             out.append(f"{hi['nome']} em casa: {f1(hi['escanteios_pro'])} a favor e {f1(hi['escanteios_contra'])} contra")
             out.append(f"{ai['nome']} fora: {f1(ai['escanteios_pro'])} a favor e {f1(ai['escanteios_contra'])} contra")
+    elif f in ("chutes no gol", "chutes no gol do time"):
+        out.append(f"Chutes no gol esperados: {f1(pred.get('chutes_esperados'))} no jogo "
+                   f"({f1(pred.get('chutes_mandante'))} do mandante, {f1(pred.get('chutes_visitante'))} do visitante)")
+        if hi["chutes_no_gol"] is not None and ai["chutes_no_gol"] is not None:
+            out.append(f"Chutes no gol por jogo: {hi['nome']} em casa {f1(hi['chutes_no_gol'])}, "
+                       f"{ai['nome']} fora {f1(ai['chutes_no_gol'])}")
     elif f in ("cartões", "cartões do time"):
         lg = (model.lg_hcard or 0) + (model.lg_acard or 0)
         out.append(f"Cartões esperados: {f1(pred.get('cartoes_esperados'))} no jogo "
@@ -734,6 +758,10 @@ def risks(tip, hi, ai, ref):
         elif not ref.get("usado"):
             out.append(f"Árbitro {ref['nome']} com poucos jogos no histórico: perfil não entrou na conta")
         out.append("Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê")
+    if tip["valor"] is not None and tip["valor"] < 0:
+        out.insert(0, f"A odd da casa ({tip['odd']:.2f}) está abaixo da justa ({tip['odd_justa']:.2f}): hoje essa aposta não tem valor")
+    if f in ("chutes no gol", "chutes no gol do time"):
+        out.append("Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos")
     if f in ("escanteios", "escanteios do time"):
         out.append("Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo")
     if f == "1º tempo":

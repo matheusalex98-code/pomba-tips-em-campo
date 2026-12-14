@@ -246,6 +246,8 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
     : "";
   const bilhete = useBilhete();
   const [aba, setAba] = useState<"geral" | "ataque" | "defesa" | "disciplina">("geral");
+  const [todas, setTodas] = useState(false);
+  const visiveis = todas ? dicas : dicas.slice(0, 4);
 
   return (
     <article className="mx-auto max-w-2xl pt-2">
@@ -304,7 +306,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
           <EmptyState>Nenhum mercado passou no filtro de confiança para este jogo.</EmptyState>
         ) : (
           <ul className="space-y-3">
-            {dicas.map((d, i) => (
+            {visiveis.map((d, i) => (
               <li key={d.mercado_id ?? i}>
                 <Panel className="p-4">
                   <div className="flex items-start gap-3">
@@ -339,8 +341,8 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                         </div>
                         <div className="rounded-lg bg-background/55 px-3 py-2">
                           <p className="text-muted-foreground">Valor sobre a odd justa ({fmtOdd(d.odd_justa ?? null)})</p>
-                          <p className="wide text-base font-bold text-primary">
-                            {d.valor != null ? `+${Math.round(d.valor * 100)}%` : "–"}
+                          <p className={cn("wide text-base font-bold", (d.valor ?? 0) < 0 ? "text-destructive" : "text-primary")}>
+                            {d.valor != null ? `${d.valor >= 0 ? "+" : "−"}${Math.abs(Math.round(d.valor * 100))}%` : "–"}
                           </p>
                         </div>
                       </>
@@ -404,6 +406,15 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
             ))}
           </ul>
         )}
+        {dicas.length > 4 ? (
+          <button
+            type="button"
+            onClick={() => setTodas(!todas)}
+            className="mt-3 w-full rounded-xl border border-border py-2.5 text-sm text-foreground hover:bg-foreground/5"
+          >
+            {todas ? "Mostrar só as 4 melhores" : `Ver todas as ${dicas.length} dicas deste jogo`}
+          </button>
+        ) : null}
       </Section>
 
       <Section titulo="Previsão" solto>
@@ -461,6 +472,27 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                     <LinhaChance
                       rotulo={`${nomeFora}: mais de 3,5 (esperados ${fmtNum(prev.escanteios_visitante)})`}
                       valor={prev.prob_escanteios_times.visitante_over35}
+                    />
+                  </>
+                ) : null}
+              </BlocoMercado>
+            ) : null}
+
+            {prev.prob_chutes ? (
+              <BlocoMercado titulo="Chutes no gol" esperado={fmtNum(prev.chutes_esperados)}>
+                <LinhaChance rotulo="Mais de 6,5" valor={prev.prob_chutes.over65} />
+                <LinhaChance rotulo="Mais de 7,5" valor={prev.prob_chutes.over75} />
+                <LinhaChance rotulo="Mais de 8,5" valor={prev.prob_chutes.over85} />
+                <LinhaChance rotulo="Mais de 9,5" valor={prev.prob_chutes.over95} />
+                {prev.prob_chutes_times ? (
+                  <>
+                    <LinhaChance
+                      rotulo={`${nomeCasa}: mais de 3,5 (esperados ${fmtNum(prev.chutes_mandante)})`}
+                      valor={prev.prob_chutes_times.mandante_over35}
+                    />
+                    <LinhaChance
+                      rotulo={`${nomeFora}: mais de 3,5 (esperados ${fmtNum(prev.chutes_visitante)})`}
+                      valor={prev.prob_chutes_times.visitante_over35}
                     />
                   </>
                 ) : null}

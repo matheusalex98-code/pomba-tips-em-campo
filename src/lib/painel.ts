@@ -100,6 +100,11 @@ export interface Previsao {
   cartoes_mandante?: Num;
   cartoes_visitante?: Num;
   prob_cartoes_times?: { mandante_over15?: Num; visitante_over15?: Num } | null;
+  chutes_esperados?: Num;
+  chutes_mandante?: Num;
+  chutes_visitante?: Num;
+  prob_chutes?: { over65?: Num; over75?: Num; over85?: Num; over95?: Num } | null;
+  prob_chutes_times?: { mandante_over35?: Num; visitante_over35?: Num } | null;
 }
 
 export interface ArbitroInfo {
