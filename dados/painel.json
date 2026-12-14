@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T03:45-03:00",
+ "gerado_em": "2026-12-14T03:50-03:00",
  "dados_ate": "2026-12-09",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -3052,6 +3052,70 @@
     "ativo": true
    }
   ],
+  "por_liga": [
+   {
+    "liga": "Ligue 1",
+    "dicas": 567,
+    "acertos": 365,
+    "taxa": 0.644,
+    "roi_160": 0.03
+   },
+   {
+    "liga": "Premier League",
+    "dicas": 769,
+    "acertos": 494,
+    "taxa": 0.642,
+    "roi_160": 0.028
+   },
+   {
+    "liga": "La Liga",
+    "dicas": 838,
+    "acertos": 537,
+    "taxa": 0.641,
+    "roi_160": 0.025
+   },
+   {
+    "liga": "Serie A",
+    "dicas": 750,
+    "acertos": 475,
+    "taxa": 0.633,
+    "roi_160": 0.013
+   },
+   {
+    "liga": "Championship",
+    "dicas": 1443,
+    "acertos": 885,
+    "taxa": 0.613,
+    "roi_160": -0.019
+   },
+   {
+    "liga": "Bundesliga",
+    "dicas": 499,
+    "acertos": 298,
+    "taxa": 0.597,
+    "roi_160": -0.044
+   },
+   {
+    "liga": "Eredivisie",
+    "dicas": 727,
+    "acertos": 434,
+    "taxa": 0.597,
+    "roi_160": -0.045
+   },
+   {
+    "liga": "Primeira Liga",
+    "dicas": 556,
+    "acertos": 329,
+    "taxa": 0.592,
+    "roi_160": -0.053
+   }
+  ],
+  "principal": {
+   "dicas": 810,
+   "acertos": 508,
+   "taxa": 0.627,
+   "roi_160": 0.003
+  },
   "mercados_desligados": [],
   "odd_alvo": 1.6,
   "descricao": "Para cada jogo e cada tipo de mercado, o painel escolhe a linha cuja chance fica perto de 62,5%, ou seja, odd justa perto de 1,60. O teste refaz isso em cada jogo já disputado desta temporada, usando só os jogos anteriores. A correção das chances e os tipos de mercado desligados vêm da temporada passada; resultado e gols ficam sempre ligados. Para dar lucro apostando a 1,60, o acerto precisa passar de 62,5%."
@@ -3655,5 +3719,51 @@
     "placar": null
    }
   ]
+ },
+ "bilhete_do_dia": {
+  "data": "2026-12-14",
+  "itens": [
+   {
+    "jogo_id": "I1-2026-12-14-Atalanta-Genoa",
+    "mercado_id": "gols_1t|under|1.5",
+    "mandante": "Atalanta",
+    "visitante": "Genoa",
+    "liga_nome": "Serie A",
+    "data": "2026-12-14",
+    "hora": "14:30",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "prob": 0.595,
+    "odd": null,
+    "odd_justa": 1.68
+   },
+   {
+    "jogo_id": "I1-2026-12-14-Juventus-Monza",
+    "mercado_id": "gols_1t|under|1.5",
+    "mandante": "Juventus",
+    "visitante": "Monza",
+    "liga_nome": "Serie A",
+    "data": "2026-12-14",
+    "hora": "16:45",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "prob": 0.661,
+    "odd": null,
+    "odd_justa": 1.51
+   },
+   {
+    "jogo_id": "E0-2026-12-14-Hull-Tottenham",
+    "mercado_id": "gols_1t|over|0.5",
+    "mandante": "Hull",
+    "visitante": "Tottenham",
+    "liga_nome": "Premier League",
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "mercado": "Mais de 0,5 gols no 1º tempo",
+    "prob": 0.671,
+    "odd": null,
+    "odd_justa": 1.49
+   }
+  ],
+  "prob": 0.264,
+  "odd_justa": 3.78
  }
 }
