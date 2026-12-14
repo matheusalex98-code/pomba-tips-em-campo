@@ -92,7 +92,7 @@ function LinhaChance({
 }: {
   rotulo: string;
   valor: number | null | undefined;
-  odd?: number | null;
+  odd?: number | null | undefined;
   destaque?: boolean;
 }) {
   return (
@@ -167,8 +167,8 @@ function LinhaEspelho({
   textoFora,
 }: {
   rotulo: string;
-  casa?: number | null;
-  fora?: number | null;
+  casa?: number | null | undefined;
+  fora?: number | null | undefined;
   textoCasa: ReactNode;
   textoFora: ReactNode;
 }) {

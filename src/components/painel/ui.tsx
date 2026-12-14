@@ -75,7 +75,7 @@ export function Meter({
 }: {
   value: number | null | undefined;
   destaque?: boolean;
-  marca?: number | null;
+  marca?: number | null | undefined;
 }) {
   const pct = (v: number | null | undefined) =>
     typeof v === "number" && Number.isFinite(v) ? Math.max(0, Math.min(1, v)) * 100 : 0;
