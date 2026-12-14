@@ -1,0 +1,2442 @@
+{
+ "gerado_em": "2026-12-14T02:59-03:00",
+ "dados_ate": "2026-12-09",
+ "temporada": "2026/27",
+ "fonte": "football-data.co.uk",
+ "odd_minima": 1.5,
+ "xg_jogos": 1147,
+ "aviso": "Proibido para menores de 18 anos. Dicas estatísticas calculadas a partir do histórico da temporada, sem garantia de resultado. Aposte com responsabilidade e só o que pode perder.",
+ "ligas": [
+  {
+   "codigo": "E0",
+   "nome": "Premier League",
+   "pais": "Inglaterra",
+   "jogos_disputados": 140,
+   "medias": {
+    "gols": 2.75,
+    "escanteios": 9.6,
+    "cartoes": 4.3,
+    "over25_pct": 49,
+    "btts_pct": 51,
+    "mandante_vence_pct": 42,
+    "gols_1t_pct": 44
+   },
+   "classificacao": [
+    {
+     "pos": 1,
+     "time": "Arsenal",
+     "pontos": 31,
+     "jogos": 14,
+     "saldo": 10
+    },
+    {
+     "pos": 2,
+     "time": "Man City",
+     "pontos": 27,
+     "jogos": 14,
+     "saldo": 10
+    },
+    {
+     "pos": 3,
+     "time": "Liverpool",
+     "pontos": 25,
+     "jogos": 14,
+     "saldo": 6
+    },
+    {
+     "pos": 4,
+     "time": "Brighton",
+     "pontos": 24,
+     "jogos": 14,
+     "saldo": 16
+    },
+    {
+     "pos": 5,
+     "time": "Leeds",
+     "pontos": 23,
+     "jogos": 14,
+     "saldo": 7
+    },
+    {
+     "pos": 6,
+     "time": "Brentford",
+     "pontos": 22,
+     "jogos": 14,
+     "saldo": 13
+    },
+    {
+     "pos": 7,
+     "time": "Chelsea",
+     "pontos": 22,
+     "jogos": 14,
+     "saldo": 3
+    },
+    {
+     "pos": 8,
+     "time": "Bournemouth",
+     "pontos": 22,
+     "jogos": 14,
+     "saldo": 3
+    },
+    {
+     "pos": 9,
+     "time": "Hull",
+     "pontos": 21,
+     "jogos": 14,
+     "saldo": 5
+    },
+    {
+     "pos": 10,
+     "time": "Tottenham",
+     "pontos": 20,
+     "jogos": 14,
+     "saldo": 3
+    },
+    {
+     "pos": 11,
+     "time": "Aston Villa",
+     "pontos": 19,
+     "jogos": 14,
+     "saldo": -2
+    },
+    {
+     "pos": 12,
+     "time": "Newcastle",
+     "pontos": 19,
+     "jogos": 14,
+     "saldo": -2
+    },
+    {
+     "pos": 13,
+     "time": "Everton",
+     "pontos": 18,
+     "jogos": 14,
+     "saldo": -3
+    },
+    {
+     "pos": 14,
+     "time": "Coventry",
+     "pontos": 15,
+     "jogos": 14,
+     "saldo": -11
+    },
+    {
+     "pos": 15,
+     "time": "Nott'm Forest",
+     "pontos": 14,
+     "jogos": 14,
+     "saldo": -5
+    },
+    {
+     "pos": 16,
+     "time": "Fulham",
+     "pontos": 13,
+     "jogos": 14,
+     "saldo": -3
+    },
+    {
+     "pos": 17,
+     "time": "Ipswich",
+     "pontos": 12,
+     "jogos": 14,
+     "saldo": -10
+    },
+    {
+     "pos": 18,
+     "time": "Sunderland",
+     "pontos": 12,
+     "jogos": 14,
+     "saldo": -11
+    },
+    {
+     "pos": 19,
+     "time": "Man United",
+     "pontos": 11,
+     "jogos": 14,
+     "saldo": -12
+    },
+    {
+     "pos": 20,
+     "time": "Crystal Palace",
+     "pontos": 8,
+     "jogos": 14,
+     "saldo": -17
+    }
+   ]
+  },
+  {
+   "codigo": "SP1",
+   "nome": "La Liga",
+   "pais": "Espanha",
+   "jogos_disputados": 152,
+   "medias": {
+    "gols": 3.05,
+    "escanteios": 10.0,
+    "cartoes": 4.8,
+    "over25_pct": 59,
+    "btts_pct": 59,
+    "mandante_vence_pct": 41,
+    "gols_1t_pct": 42
+   },
+   "classificacao": [
+    {
+     "pos": 1,
+     "time": "Barcelona",
+     "pontos": 45,
+     "jogos": 16,
+     "saldo": 44
+    },
+    {
+     "pos": 2,
+     "time": "Real Madrid",
+     "pontos": 37,
+     "jogos": 16,
+     "saldo": 25
+    },
+    {
+     "pos": 3,
+     "time": "Ath Madrid",
+     "pontos": 34,
+     "jogos": 16,
+     "saldo": 15
+    },
+    {
+     "pos": 4,
+     "time": "Betis",
+     "pontos": 30,
+     "jogos": 15,
+     "saldo": 5
+    },
+    {
+     "pos": 5,
+     "time": "Sevilla",
+     "pontos": 25,
+     "jogos": 15,
+     "saldo": 5
+    },
+    {
+     "pos": 6,
+     "time": "Ath Bilbao",
+     "pontos": 23,
+     "jogos": 15,
+     "saldo": 9
+    },
+    {
+     "pos": 7,
+     "time": "Sociedad",
+     "pontos": 22,
+     "jogos": 16,
+     "saldo": -8
+    },
+    {
+     "pos": 8,
+     "time": "Villarreal",
+     "pontos": 21,
+     "jogos": 15,
+     "saldo": 4
+    },
+    {
+     "pos": 9,
+     "time": "Alaves",
+     "pontos": 20,
+     "jogos": 15,
+     "saldo": 1
+    },
+    {
+     "pos": 10,
+     "time": "Santander",
+     "pontos": 20,
+     "jogos": 15,
+     "saldo": -11
+    },
+    {
+     "pos": 11,
+     "time": "Osasuna",
+     "pontos": 19,
+     "jogos": 15,
+     "saldo": -8
+    },
+    {
+     "pos": 12,
+     "time": "La Coruna",
+     "pontos": 18,
+     "jogos": 15,
+     "saldo": -4
+    },
+    {
+     "pos": 13,
+     "time": "Vallecano",
+     "pontos": 18,
+     "jogos": 15,
+     "saldo": -10
+    },
+    {
+     "pos": 14,
+     "time": "Espanol",
+     "pontos": 17,
+     "jogos": 15,
+     "saldo": 0
+    },
+    {
+     "pos": 15,
+     "time": "Valencia",
+     "pontos": 16,
+     "jogos": 15,
+     "saldo": -8
+    },
+    {
+     "pos": 16,
+     "time": "Celta",
+     "pontos": 13,
+     "jogos": 15,
+     "saldo": -5
+    },
+    {
+     "pos": 17,
+     "time": "Getafe",
+     "pontos": 13,
+     "jogos": 15,
+     "saldo": -16
+    },
+    {
+     "pos": 18,
+     "time": "Levante",
+     "pontos": 12,
+     "jogos": 15,
+     "saldo": -8
+    },
+    {
+     "pos": 19,
+     "time": "Elche",
+     "pontos": 11,
+     "jogos": 15,
+     "saldo": -9
+    },
+    {
+     "pos": 20,
+     "time": "Malaga",
+     "pontos": 5,
+     "jogos": 15,
+     "saldo": -21
+    }
+   ]
+  },
+  {
+   "codigo": "I1",
+   "nome": "Serie A",
+   "pais": "Itália",
+   "jogos_disputados": 140,
+   "medias": {
+    "gols": 3.09,
+    "escanteios": 9.9,
+    "cartoes": 3.3,
+    "over25_pct": 60,
+    "btts_pct": 54,
+    "mandante_vence_pct": 49,
+    "gols_1t_pct": 46
+   },
+   "classificacao": [
+    {
+     "pos": 1,
+     "time": "Lazio",
+     "pontos": 36,
+     "jogos": 14,
+     "saldo": 20
+    },
+    {
+     "pos": 2,
+     "time": "Roma",
+     "pontos": 33,
+     "jogos": 14,
+     "saldo": 28
+    },
+    {
+     "pos": 3,
+     "time": "Inter",
+     "pontos": 33,
+     "jogos": 14,
+     "saldo": 19
+    },
+    {
+     "pos": 4,
+     "time": "Milan",
+     "pontos": 33,
+     "jogos": 14,
+     "saldo": 16
+    },
+    {
+     "pos": 5,
+     "time": "Como",
+     "pontos": 29,
+     "jogos": 14,
+     "saldo": 11
+    },
+    {
+     "pos": 6,
+     "time": "Frosinone",
+     "pontos": 24,
+     "jogos": 14,
+     "saldo": 8
+    },
+    {
+     "pos": 7,
+     "time": "Juventus",
+     "pontos": 24,
+     "jogos": 14,
+     "saldo": 8
+    },
+    {
+     "pos": 8,
+     "time": "Bologna",
+     "pontos": 22,
+     "jogos": 14,
+     "saldo": 3
+    },
+    {
+     "pos": 9,
+     "time": "Napoli",
+     "pontos": 19,
+     "jogos": 14,
+     "saldo": 4
+    },
+    {
+     "pos": 10,
+     "time": "Atalanta",
+     "pontos": 19,
+     "jogos": 14,
+     "saldo": -2
+    },
+    {
+     "pos": 11,
+     "time": "Genoa",
+     "pontos": 17,
+     "jogos": 14,
+     "saldo": -7
+    },
+    {
+     "pos": 12,
+     "time": "Cagliari",
+     "pontos": 16,
+     "jogos": 14,
+     "saldo": -10
+    },
+    {
+     "pos": 13,
+     "time": "Torino",
+     "pontos": 15,
+     "jogos": 14,
+     "saldo": -4
+    },
+    {
+     "pos": 14,
+     "time": "Monza",
+     "pontos": 13,
+     "jogos": 14,
+     "saldo": -7
+    },
+    {
+     "pos": 15,
+     "time": "Lecce",
+     "pontos": 13,
+     "jogos": 14,
+     "saldo": -13
+    },
+    {
+     "pos": 16,
+     "time": "Fiorentina",
+     "pontos": 12,
+     "jogos": 14,
+     "saldo": -10
+    },
+    {
+     "pos": 17,
+     "time": "Venezia",
+     "pontos": 10,
+     "jogos": 14,
+     "saldo": -16
+    },
+    {
+     "pos": 18,
+     "time": "Sassuolo",
+     "pontos": 9,
+     "jogos": 14,
+     "saldo": -16
+    },
+    {
+     "pos": 19,
+     "time": "Udinese",
+     "pontos": 9,
+     "jogos": 14,
+     "saldo": -16
+    },
+    {
+     "pos": 20,
+     "time": "Parma",
+     "pontos": 8,
+     "jogos": 14,
+     "saldo": -16
+    }
+   ]
+  },
+  {
+   "codigo": "D1",
+   "nome": "Bundesliga",
+   "pais": "Alemanha",
+   "jogos_disputados": 108,
+   "medias": {
+    "gols": 3.43,
+    "escanteios": 10.4,
+    "cartoes": 3.7,
+    "over25_pct": 69,
+    "btts_pct": 59,
+    "mandante_vence_pct": 49,
+    "gols_1t_pct": 41
+   },
+   "classificacao": [
+    {
+     "pos": 1,
+     "time": "Dortmund",
+     "pontos": 27,
+     "jogos": 12,
+     "saldo": 10
+    },
+    {
+     "pos": 2,
+     "time": "Bayern Munich",
+     "pontos": 26,
+     "jogos": 12,
+     "saldo": 21
+    },
+    {
+     "pos": 3,
+     "time": "Leverkusen",
+     "pontos": 25,
+     "jogos": 12,
+     "saldo": 10
+    },
+    {
+     "pos": 4,
+     "time": "Freiburg",
+     "pontos": 24,
+     "jogos": 12,
+     "saldo": 11
+    },
+    {
+     "pos": 5,
+     "time": "RB Leipzig",
+     "pontos": 22,
+     "jogos": 12,
+     "saldo": 16
+    },
+    {
+     "pos": 6,
+     "time": "Werder Bremen",
+     "pontos": 19,
+     "jogos": 12,
+     "saldo": 5
+    },
+    {
+     "pos": 7,
+     "time": "Ein Frankfurt",
+     "pontos": 19,
+     "jogos": 12,
+     "saldo": -3
+    },
+    {
+     "pos": 8,
+     "time": "Augsburg",
+     "pontos": 18,
+     "jogos": 12,
+     "saldo": 8
+    },
+    {
+     "pos": 9,
+     "time": "Mainz",
+     "pontos": 16,
+     "jogos": 12,
+     "saldo": 0
+    },
+    {
+     "pos": 10,
+     "time": "Elversberg",
+     "pontos": 16,
+     "jogos": 12,
+     "saldo": -4
+    },
+    {
+     "pos": 11,
+     "time": "Hamburg",
+     "pontos": 16,
+     "jogos": 12,
+     "saldo": -13
+    },
+    {
+     "pos": 12,
+     "time": "Stuttgart",
+     "pontos": 14,
+     "jogos": 12,
+     "saldo": -3
+    },
+    {
+     "pos": 13,
+     "time": "FC Koln",
+     "pontos": 13,
+     "jogos": 12,
+     "saldo": -1
+    },
+    {
+     "pos": 14,
+     "time": "Paderborn",
+     "pontos": 13,
+     "jogos": 12,
+     "saldo": -1
+    },
+    {
+     "pos": 15,
+     "time": "Hoffenheim",
+     "pontos": 13,
+     "jogos": 12,
+     "saldo": -6
+    },
+    {
+     "pos": 16,
+     "time": "Schalke 04",
+     "pontos": 7,
+     "jogos": 12,
+     "saldo": -14
+    },
+    {
+     "pos": 17,
+     "time": "Union Berlin",
+     "pontos": 7,
+     "jogos": 12,
+     "saldo": -20
+    },
+    {
+     "pos": 18,
+     "time": "M'gladbach",
+     "pontos": 5,
+     "jogos": 12,
+     "saldo": -16
+    }
+   ]
+  },
+  {
+   "codigo": "F1",
+   "nome": "Ligue 1",
+   "pais": "França",
+   "jogos_disputados": 117,
+   "medias": {
+    "gols": 2.96,
+    "escanteios": 9.2,
+    "cartoes": 3.7,
+    "over25_pct": 55,
+    "btts_pct": 59,
+    "mandante_vence_pct": 44,
+    "gols_1t_pct": 43
+   },
+   "classificacao": [
+    {
+     "pos": 1,
+     "time": "Paris SG",
+     "pontos": 32,
+     "jogos": 13,
+     "saldo": 17
+    },
+    {
+     "pos": 2,
+     "time": "Marseille",
+     "pontos": 24,
+     "jogos": 13,
+     "saldo": 10
+    },
+    {
+     "pos": 3,
+     "time": "Paris FC",
+     "pontos": 24,
+     "jogos": 13,
+     "saldo": 10
+    },
+    {
+     "pos": 4,
+     "time": "Lyon",
+     "pontos": 23,
+     "jogos": 13,
+     "saldo": 6
+    },
+    {
+     "pos": 5,
+     "time": "Monaco",
+     "pontos": 23,
+     "jogos": 13,
+     "saldo": 5
+    },
+    {
+     "pos": 6,
+     "time": "Lille",
+     "pontos": 22,
+     "jogos": 13,
+     "saldo": 5
+    },
+    {
+     "pos": 7,
+     "time": "Brest",
+     "pontos": 21,
+     "jogos": 13,
+     "saldo": 7
+    },
+    {
+     "pos": 8,
+     "time": "Nice",
+     "pontos": 20,
+     "jogos": 13,
+     "saldo": 4
+    },
+    {
+     "pos": 9,
+     "time": "Rennes",
+     "pontos": 20,
+     "jogos": 13,
+     "saldo": 0
+    },
+    {
+     "pos": 10,
+     "time": "Lorient",
+     "pontos": 19,
+     "jogos": 13,
+     "saldo": 1
+    },
+    {
+     "pos": 11,
+     "time": "Lens",
+     "pontos": 17,
+     "jogos": 13,
+     "saldo": 4
+    },
+    {
+     "pos": 12,
+     "time": "Toulouse",
+     "pontos": 17,
+     "jogos": 13,
+     "saldo": 0
+    },
+    {
+     "pos": 13,
+     "time": "Le Mans",
+     "pontos": 15,
+     "jogos": 13,
+     "saldo": -5
+    },
+    {
+     "pos": 14,
+     "time": "Strasbourg",
+     "pontos": 13,
+     "jogos": 13,
+     "saldo": -5
+    },
+    {
+     "pos": 15,
+     "time": "Auxerre",
+     "pontos": 12,
+     "jogos": 13,
+     "saldo": -13
+    },
+    {
+     "pos": 16,
+     "time": "Troyes",
+     "pontos": 11,
+     "jogos": 13,
+     "saldo": -12
+    },
+    {
+     "pos": 17,
+     "time": "Angers",
+     "pontos": 8,
+     "jogos": 13,
+     "saldo": -18
+    },
+    {
+     "pos": 18,
+     "time": "Le Havre",
+     "pontos": 5,
+     "jogos": 13,
+     "saldo": -16
+    }
+   ]
+  },
+  {
+   "codigo": "P1",
+   "nome": "Primeira Liga",
+   "pais": "Portugal",
+   "jogos_disputados": 116,
+   "medias": {
+    "gols": 2.71,
+    "escanteios": 9.0,
+    "cartoes": 4.8,
+    "over25_pct": 54,
+    "btts_pct": 49,
+    "mandante_vence_pct": 41,
+    "gols_1t_pct": 41
+   },
+   "classificacao": [
+    {
+     "pos": 1,
+     "time": "Porto",
+     "pontos": 37,
+     "jogos": 13,
+     "saldo": 24
+    },
+    {
+     "pos": 2,
+     "time": "Benfica",
+     "pontos": 34,
+     "jogos": 13,
+     "saldo": 28
+    },
+    {
+     "pos": 3,
+     "time": "Sp Lisbon",
+     "pontos": 27,
+     "jogos": 13,
+     "saldo": 12
+    },
+    {
+     "pos": 4,
+     "time": "Santa Clara",
+     "pontos": 25,
+     "jogos": 13,
+     "saldo": 10
+    },
+    {
+     "pos": 5,
+     "time": "Arouca",
+     "pontos": 21,
+     "jogos": 13,
+     "saldo": 4
+    },
+    {
+     "pos": 6,
+     "time": "Gil Vicente",
+     "pontos": 21,
+     "jogos": 13,
+     "saldo": 4
+    },
+    {
+     "pos": 7,
+     "time": "Sp Braga",
+     "pontos": 21,
+     "jogos": 13,
+     "saldo": 3
+    },
+    {
+     "pos": 8,
+     "time": "Academico Viseu",
+     "pontos": 20,
+     "jogos": 13,
+     "saldo": -1
+    },
+    {
+     "pos": 9,
+     "time": "Alverca",
+     "pontos": 18,
+     "jogos": 13,
+     "saldo": 2
+    },
+    {
+     "pos": 10,
+     "time": "Famalicao",
+     "pontos": 16,
+     "jogos": 13,
+     "saldo": -1
+    },
+    {
+     "pos": 11,
+     "time": "Estrela",
+     "pontos": 14,
+     "jogos": 13,
+     "saldo": -4
+    },
+    {
+     "pos": 12,
+     "time": "Moreirense",
+     "pontos": 14,
+     "jogos": 13,
+     "saldo": -9
+    },
+    {
+     "pos": 13,
+     "time": "Nacional",
+     "pontos": 13,
+     "jogos": 13,
+     "saldo": -11
+    },
+    {
+     "pos": 14,
+     "time": "Guimaraes",
+     "pontos": 11,
+     "jogos": 13,
+     "saldo": -1
+    },
+    {
+     "pos": 15,
+     "time": "Casa Pia",
+     "pontos": 10,
+     "jogos": 13,
+     "saldo": -14
+    },
+    {
+     "pos": 16,
+     "time": "Rio Ave",
+     "pontos": 9,
+     "jogos": 13,
+     "saldo": -15
+    },
+    {
+     "pos": 17,
+     "time": "Maritimo",
+     "pontos": 8,
+     "jogos": 12,
+     "saldo": -14
+    },
+    {
+     "pos": 18,
+     "time": "Estoril",
+     "pontos": 3,
+     "jogos": 12,
+     "saldo": -17
+    }
+   ]
+  },
+  {
+   "codigo": "N1",
+   "nome": "Eredivisie",
+   "pais": "Holanda",
+   "jogos_disputados": 134,
+   "medias": {
+    "gols": 3.75,
+    "escanteios": 10.2,
+    "cartoes": 3.2,
+    "over25_pct": 71,
+    "btts_pct": 69,
+    "mandante_vence_pct": 34,
+    "gols_1t_pct": 44
+   },
+   "classificacao": [
+    {
+     "pos": 1,
+     "time": "PSV Eindhoven",
+     "pontos": 35,
+     "jogos": 15,
+     "saldo": 33
+    },
+    {
+     "pos": 2,
+     "time": "Ajax",
+     "pontos": 32,
+     "jogos": 15,
+     "saldo": 24
+    },
+    {
+     "pos": 3,
+     "time": "Twente",
+     "pontos": 30,
+     "jogos": 15,
+     "saldo": 19
+    },
+    {
+     "pos": 4,
+     "time": "Heerenveen",
+     "pontos": 30,
+     "jogos": 15,
+     "saldo": 12
+    },
+    {
+     "pos": 5,
+     "time": "AZ Alkmaar",
+     "pontos": 27,
+     "jogos": 15,
+     "saldo": 11
+    },
+    {
+     "pos": 6,
+     "time": "Feyenoord",
+     "pontos": 26,
+     "jogos": 15,
+     "saldo": 17
+    },
+    {
+     "pos": 7,
+     "time": "For Sittard",
+     "pontos": 24,
+     "jogos": 15,
+     "saldo": 0
+    },
+    {
+     "pos": 8,
+     "time": "Go Ahead Eagles",
+     "pontos": 20,
+     "jogos": 15,
+     "saldo": -7
+    },
+    {
+     "pos": 9,
+     "time": "Cambuur",
+     "pontos": 19,
+     "jogos": 15,
+     "saldo": -2
+    },
+    {
+     "pos": 10,
+     "time": "Groningen",
+     "pontos": 17,
+     "jogos": 15,
+     "saldo": -1
+    },
+    {
+     "pos": 11,
+     "time": "Nijmegen",
+     "pontos": 17,
+     "jogos": 15,
+     "saldo": -2
+    },
+    {
+     "pos": 12,
+     "time": "Zwolle",
+     "pontos": 17,
+     "jogos": 15,
+     "saldo": -9
+    },
+    {
+     "pos": 13,
+     "time": "Excelsior",
+     "pontos": 17,
+     "jogos": 14,
+     "saldo": -11
+    },
+    {
+     "pos": 14,
+     "time": "Utrecht",
+     "pontos": 15,
+     "jogos": 15,
+     "saldo": -17
+    },
+    {
+     "pos": 15,
+     "time": "Sparta Rotterdam",
+     "pontos": 13,
+     "jogos": 15,
+     "saldo": -15
+    },
+    {
+     "pos": 16,
+     "time": "Telstar",
+     "pontos": 11,
+     "jogos": 15,
+     "saldo": -10
+    },
+    {
+     "pos": 17,
+     "time": "Den Haag",
+     "pontos": 9,
+     "jogos": 14,
+     "saldo": -13
+    },
+    {
+     "pos": 18,
+     "time": "Willem II",
+     "pontos": 7,
+     "jogos": 15,
+     "saldo": -29
+    }
+   ]
+  },
+  {
+   "codigo": "E1",
+   "nome": "Championship",
+   "pais": "Inglaterra",
+   "jogos_disputados": 240,
+   "medias": {
+    "gols": 2.84,
+    "escanteios": 10.5,
+    "cartoes": 4.0,
+    "over25_pct": 57,
+    "btts_pct": 60,
+    "mandante_vence_pct": 43,
+    "gols_1t_pct": 47
+   },
+   "classificacao": [
+    {
+     "pos": 1,
+     "time": "Wolves",
+     "pontos": 41,
+     "jogos": 20,
+     "saldo": 16
+    },
+    {
+     "pos": 2,
+     "time": "Middlesbrough",
+     "pontos": 39,
+     "jogos": 20,
+     "saldo": 14
+    },
+    {
+     "pos": 3,
+     "time": "West Brom",
+     "pontos": 39,
+     "jogos": 20,
+     "saldo": 13
+    },
+    {
+     "pos": 4,
+     "time": "Stoke",
+     "pontos": 38,
+     "jogos": 20,
+     "saldo": 6
+    },
+    {
+     "pos": 5,
+     "time": "Southampton",
+     "pontos": 36,
+     "jogos": 20,
+     "saldo": 15
+    },
+    {
+     "pos": 6,
+     "time": "Birmingham",
+     "pontos": 33,
+     "jogos": 20,
+     "saldo": 12
+    },
+    {
+     "pos": 7,
+     "time": "Swansea",
+     "pontos": 33,
+     "jogos": 20,
+     "saldo": 7
+    },
+    {
+     "pos": 8,
+     "time": "Sheffield United",
+     "pontos": 29,
+     "jogos": 20,
+     "saldo": 6
+    },
+    {
+     "pos": 9,
+     "time": "QPR",
+     "pontos": 29,
+     "jogos": 20,
+     "saldo": 5
+    },
+    {
+     "pos": 10,
+     "time": "Wrexham",
+     "pontos": 29,
+     "jogos": 20,
+     "saldo": 2
+    },
+    {
+     "pos": 11,
+     "time": "Portsmouth",
+     "pontos": 29,
+     "jogos": 20,
+     "saldo": 1
+    },
+    {
+     "pos": 12,
+     "time": "Blackburn",
+     "pontos": 29,
+     "jogos": 20,
+     "saldo": -1
+    },
+    {
+     "pos": 13,
+     "time": "West Ham",
+     "pontos": 28,
+     "jogos": 20,
+     "saldo": 12
+    },
+    {
+     "pos": 14,
+     "time": "Norwich",
+     "pontos": 28,
+     "jogos": 20,
+     "saldo": 9
+    },
+    {
+     "pos": 15,
+     "time": "Bolton",
+     "pontos": 27,
+     "jogos": 20,
+     "saldo": -6
+    },
+    {
+     "pos": 16,
+     "time": "Charlton",
+     "pontos": 23,
+     "jogos": 20,
+     "saldo": -9
+    },
+    {
+     "pos": 17,
+     "time": "Millwall",
+     "pontos": 22,
+     "jogos": 20,
+     "saldo": -6
+    },
+    {
+     "pos": 18,
+     "time": "Cardiff",
+     "pontos": 22,
+     "jogos": 20,
+     "saldo": -7
+    },
+    {
+     "pos": 19,
+     "time": "Lincoln",
+     "pontos": 19,
+     "jogos": 20,
+     "saldo": -15
+    },
+    {
+     "pos": 20,
+     "time": "Bristol City",
+     "pontos": 19,
+     "jogos": 20,
+     "saldo": -16
+    },
+    {
+     "pos": 21,
+     "time": "Watford",
+     "pontos": 17,
+     "jogos": 20,
+     "saldo": -16
+    },
+    {
+     "pos": 22,
+     "time": "Burnley",
+     "pontos": 16,
+     "jogos": 20,
+     "saldo": -10
+    },
+    {
+     "pos": 23,
+     "time": "Derby",
+     "pontos": 15,
+     "jogos": 20,
+     "saldo": -18
+    },
+    {
+     "pos": 24,
+     "time": "Preston",
+     "pontos": 14,
+     "jogos": 20,
+     "saldo": -14
+    }
+   ]
+  }
+ ],
+ "jogos": [
+  {
+   "id": "I1-2026-12-14-Atalanta-Genoa",
+   "liga": "I1",
+   "liga_nome": "Serie A",
+   "pais": "Itália",
+   "data": "2026-12-14",
+   "hora": "14:30",
+   "mandante": "Atalanta",
+   "visitante": "Genoa",
+   "arbitro": null,
+   "odds": {
+    "casa": 1.79,
+    "empate": 3.81,
+    "fora": 4.09,
+    "over25": 1.65,
+    "under25": 2.16
+   },
+   "previsao": {
+    "gols_mandante": 1.85,
+    "gols_visitante": 1.44,
+    "prob": {
+     "casa": 0.473,
+     "empate": 0.226,
+     "fora": 0.301,
+     "over15": 0.84,
+     "over25": 0.637,
+     "over35": 0.416,
+     "btts": 0.642
+    },
+    "gols_1t_esperados": 1.5,
+    "prob_1t": {
+     "over05": 0.777,
+     "over15": 0.443
+    },
+    "escanteios_esperados": 9.0,
+    "escanteios_mandante": 4.7,
+    "escanteios_visitante": 4.3,
+    "prob_escanteios": {
+     "over85": 0.544,
+     "over95": 0.412,
+     "over105": 0.294
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.511,
+     "visitante_over35": 0.617
+    },
+    "cartoes_esperados": 2.4,
+    "cartoes_mandante": 1.1,
+    "cartoes_visitante": 1.2,
+    "prob_cartoes": {
+     "over35": 0.215,
+     "over45": 0.092,
+     "over55": 0.034
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.311,
+     "visitante_over15": 0.352
+    }
+   },
+   "mandante_info": {
+    "nome": "Atalanta",
+    "posicao": 10,
+    "pontos": 19,
+    "jogos": 14,
+    "forma": "DVEVE",
+    "forma_lado": "DVEDE",
+    "pontos_ultimos5": 8,
+    "momento": 0.24,
+    "jogos_lado": 7,
+    "gols_pro": 2.14,
+    "gols_contra": 2.14,
+    "escanteios_pro": 5.3,
+    "escanteios_contra": 4.9,
+    "cartoes": 0.7,
+    "chutes_no_gol": 7.0,
+    "gols_1t": 2.29,
+    "over25_pct": 86,
+    "btts_pct": 71,
+    "sem_sofrer_pct": 14
+   },
+   "visitante_info": {
+    "nome": "Genoa",
+    "posicao": 11,
+    "pontos": 17,
+    "jogos": 14,
+    "forma": "VDVDE",
+    "forma_lado": "DDVVD",
+    "pontos_ultimos5": 7,
+    "momento": 0.19,
+    "jogos_lado": 6,
+    "gols_pro": 0.83,
+    "gols_contra": 1.67,
+    "escanteios_pro": 3.8,
+    "escanteios_contra": 4.3,
+    "cartoes": 1.7,
+    "chutes_no_gol": 3.0,
+    "gols_1t": 1.67,
+    "over25_pct": 50,
+    "btts_pct": 33,
+    "sem_sofrer_pct": 17
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-05-02",
+     "mandante": "Atalanta",
+     "visitante": "Genoa",
+     "placar": "0 x 0",
+     "escanteios": 8,
+     "cartoes": 3
+    },
+    {
+     "data": "2025-12-21",
+     "mandante": "Genoa",
+     "visitante": "Atalanta",
+     "placar": "0 x 1",
+     "escanteios": 16,
+     "cartoes": 4
+    },
+    {
+     "data": "2025-05-17",
+     "mandante": "Genoa",
+     "visitante": "Atalanta",
+     "placar": "2 x 3",
+     "escanteios": 7,
+     "cartoes": 0
+    },
+    {
+     "data": "2024-10-05",
+     "mandante": "Atalanta",
+     "visitante": "Genoa",
+     "placar": "5 x 1",
+     "escanteios": 6,
+     "cartoes": 0
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "card_under45",
+     "mercado": "Menos de 4,5 cartões",
+     "familia": "cartões",
+     "prob": 0.816,
+     "frequencia_liga": 0.736,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.23,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "pontuacao": 0.04,
+     "confianca": "média",
+     "motivos": [
+      "Cartões esperados: 2,4 no jogo (1,1 do mandante, 1,2 do visitante); média da liga 3,3",
+      "Cartões por jogo: Atalanta em casa 0,7, Genoa fora 1,7"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: só vale a pena se a casa pagar 1,50 ou mais",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    }
+   ],
+   "destaques": [],
+   "dados_suficientes": true
+  },
+  {
+   "id": "I1-2026-12-14-Juventus-Monza",
+   "liga": "I1",
+   "liga_nome": "Serie A",
+   "pais": "Itália",
+   "data": "2026-12-14",
+   "hora": "16:45",
+   "mandante": "Juventus",
+   "visitante": "Monza",
+   "arbitro": null,
+   "odds": {
+    "casa": 1.41,
+    "empate": 4.73,
+    "fora": 7.09,
+    "over25": 1.68,
+    "under25": 2.11
+   },
+   "previsao": {
+    "gols_mandante": 2.08,
+    "gols_visitante": 0.82,
+    "prob": {
+     "casa": 0.666,
+     "empate": 0.198,
+     "fora": 0.137,
+     "over15": 0.784,
+     "over25": 0.552,
+     "over35": 0.328,
+     "btts": 0.488
+    },
+    "gols_1t_esperados": 1.32,
+    "prob_1t": {
+     "over05": 0.733,
+     "over15": 0.381
+    },
+    "escanteios_esperados": 9.4,
+    "escanteios_mandante": 6.2,
+    "escanteios_visitante": 3.3,
+    "prob_escanteios": {
+     "over85": 0.601,
+     "over95": 0.47,
+     "over105": 0.347
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.737,
+     "visitante_over35": 0.414
+    },
+    "cartoes_esperados": 3.4,
+    "cartoes_mandante": 1.5,
+    "cartoes_visitante": 1.9,
+    "prob_cartoes": {
+     "over35": 0.445,
+     "over45": 0.259,
+     "over55": 0.131
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.458,
+     "visitante_over15": 0.557
+    }
+   },
+   "mandante_info": {
+    "nome": "Juventus",
+    "posicao": 7,
+    "pontos": 24,
+    "jogos": 14,
+    "forma": "VEVDV",
+    "forma_lado": "VDVVV",
+    "pontos_ultimos5": 10,
+    "momento": 0.29,
+    "jogos_lado": 7,
+    "gols_pro": 2.14,
+    "gols_contra": 0.57,
+    "escanteios_pro": 7.7,
+    "escanteios_contra": 3.0,
+    "cartoes": 1.0,
+    "chutes_no_gol": 5.1,
+    "gols_1t": 0.43,
+    "over25_pct": 43,
+    "btts_pct": 14,
+    "sem_sofrer_pct": 71
+   },
+   "visitante_info": {
+    "nome": "Monza",
+    "posicao": 14,
+    "pontos": 13,
+    "jogos": 14,
+    "forma": "DDVDV",
+    "forma_lado": "DDDDD",
+    "pontos_ultimos5": 6,
+    "momento": 0.27,
+    "jogos_lado": 7,
+    "gols_pro": 1.14,
+    "gols_contra": 2.86,
+    "escanteios_pro": 4.0,
+    "escanteios_contra": 4.4,
+    "cartoes": 1.4,
+    "chutes_no_gol": 5.0,
+    "gols_1t": 2.14,
+    "over25_pct": 86,
+    "btts_pct": 86,
+    "sem_sofrer_pct": 0
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2025-04-27",
+     "mandante": "Juventus",
+     "visitante": "Monza",
+     "placar": "2 x 0",
+     "escanteios": 5,
+     "cartoes": 7
+    },
+    {
+     "data": "2024-12-22",
+     "mandante": "Monza",
+     "visitante": "Juventus",
+     "placar": "1 x 2",
+     "escanteios": 10,
+     "cartoes": 2
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "esc_casa_over45",
+     "mercado": "Mandante: mais de 4,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.656,
+     "frequencia_liga": 0.514,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.53,
+     "odd_minima": 1.53,
+     "sem_odd": true,
+     "pontuacao": 0.071,
+     "confianca": "média",
+     "motivos": [
+      "Escanteios esperados: 9,4 no jogo (6,2 do mandante, 3,3 do visitante); média da liga 9,9",
+      "Juventus em casa: 7,7 a favor e 3,0 contra",
+      "Monza fora: 4,0 a favor e 4,4 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: só vale a pena se a casa pagar 1,53 ou mais",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Juventus não sofreu gol em 71% dos jogos em casa"
+   ],
+   "dados_suficientes": true
+  },
+  {
+   "id": "E0-2026-12-14-Hull-Tottenham",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "pais": "Inglaterra",
+   "data": "2026-12-14",
+   "hora": "17:00",
+   "mandante": "Hull",
+   "visitante": "Tottenham",
+   "arbitro": "T Harrington",
+   "odds": {
+    "casa": 4.51,
+    "empate": 3.69,
+    "fora": 1.74,
+    "over25": 1.87,
+    "under25": 1.86
+   },
+   "previsao": {
+    "gols_mandante": 1.2,
+    "gols_visitante": 1.06,
+    "prob": {
+     "casa": 0.393,
+     "empate": 0.286,
+     "fora": 0.321,
+     "over15": 0.659,
+     "over25": 0.393,
+     "over35": 0.192,
+     "btts": 0.456
+    },
+    "gols_1t_esperados": 0.99,
+    "prob_1t": {
+     "over05": 0.629,
+     "over15": 0.261
+    },
+    "escanteios_esperados": 9.2,
+    "escanteios_mandante": 4.2,
+    "escanteios_visitante": 5.0,
+    "prob_escanteios": {
+     "over85": 0.572,
+     "over95": 0.44,
+     "over105": 0.319
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.41,
+     "visitante_over35": 0.737
+    },
+    "cartoes_esperados": 4.0,
+    "cartoes_mandante": 2.3,
+    "cartoes_visitante": 1.7,
+    "prob_cartoes": {
+     "over35": 0.568,
+     "over45": 0.372,
+     "over55": 0.216
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.667,
+     "visitante_over15": 0.512
+    }
+   },
+   "mandante_info": {
+    "nome": "Hull",
+    "posicao": 9,
+    "pontos": 21,
+    "jogos": 14,
+    "forma": "DVVEV",
+    "forma_lado": "EEEVE",
+    "pontos_ultimos5": 10,
+    "momento": 0.5,
+    "jogos_lado": 7,
+    "gols_pro": 1.43,
+    "gols_contra": 0.86,
+    "escanteios_pro": 4.7,
+    "escanteios_contra": 4.4,
+    "cartoes": 2.0,
+    "chutes_no_gol": 4.1,
+    "gols_1t": 0.86,
+    "over25_pct": 29,
+    "btts_pct": 57,
+    "sem_sofrer_pct": 43
+   },
+   "visitante_info": {
+    "nome": "Tottenham",
+    "posicao": 10,
+    "pontos": 20,
+    "jogos": 14,
+    "forma": "DVVEE",
+    "forma_lado": "EEVDV",
+    "pontos_ultimos5": 8,
+    "momento": 0.17,
+    "jogos_lado": 6,
+    "gols_pro": 0.83,
+    "gols_contra": 0.83,
+    "escanteios_pro": 5.3,
+    "escanteios_contra": 4.0,
+    "cartoes": 2.3,
+    "chutes_no_gol": 3.2,
+    "gols_1t": 0.5,
+    "over25_pct": 17,
+    "btts_pct": 17,
+    "sem_sofrer_pct": 50
+   },
+   "arbitro_info": {
+    "nome": "T Harrington",
+    "jogos": 35,
+    "cartoes_media": 3.8,
+    "liga_media": 4.1,
+    "usado": true
+   },
+   "confronto_direto": [],
+   "dicas": [],
+   "destaques": [
+    "Tottenham não sofreu gol em 50% dos jogos fora"
+   ],
+   "dados_suficientes": true
+  },
+  {
+   "id": "SP1-2026-12-14-Espanol-Celta",
+   "liga": "SP1",
+   "liga_nome": "La Liga",
+   "pais": "Espanha",
+   "data": "2026-12-14",
+   "hora": "17:00",
+   "mandante": "Espanol",
+   "visitante": "Celta",
+   "arbitro": null,
+   "odds": {
+    "casa": 2.55,
+    "empate": 3.15,
+    "fora": 2.8,
+    "over25": 2.07,
+    "under25": 1.7
+   },
+   "previsao": {
+    "gols_mandante": 1.17,
+    "gols_visitante": 0.78,
+    "prob": {
+     "casa": 0.451,
+     "empate": 0.305,
+     "fora": 0.244,
+     "over15": 0.579,
+     "over25": 0.308,
+     "over35": 0.133,
+     "btts": 0.372
+    },
+    "gols_1t_esperados": 0.82,
+    "prob_1t": {
+     "over05": 0.56,
+     "over15": 0.199
+    },
+    "escanteios_esperados": 7.4,
+    "escanteios_mandante": 3.5,
+    "escanteios_visitante": 3.9,
+    "prob_escanteios": {
+     "over85": 0.325,
+     "over95": 0.213,
+     "over105": 0.13
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.281,
+     "visitante_over35": 0.541
+    },
+    "cartoes_esperados": 5.3,
+    "cartoes_mandante": 2.4,
+    "cartoes_visitante": 2.9,
+    "prob_cartoes": {
+     "over35": 0.779,
+     "over45": 0.617,
+     "over55": 0.443
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.693,
+     "visitante_over15": 0.79
+    }
+   },
+   "mandante_info": {
+    "nome": "Espanol",
+    "posicao": 14,
+    "pontos": 17,
+    "jogos": 15,
+    "forma": "VEVEE",
+    "forma_lado": "EDDEE",
+    "pontos_ultimos5": 9,
+    "momento": 0.67,
+    "jogos_lado": 7,
+    "gols_pro": 0.86,
+    "gols_contra": 1.0,
+    "escanteios_pro": 2.9,
+    "escanteios_contra": 5.1,
+    "cartoes": 2.9,
+    "chutes_no_gol": 3.6,
+    "gols_1t": 0.86,
+    "over25_pct": 43,
+    "btts_pct": 43,
+    "sem_sofrer_pct": 43
+   },
+   "visitante_info": {
+    "nome": "Celta",
+    "posicao": 16,
+    "pontos": 13,
+    "jogos": 15,
+    "forma": "DEDDD",
+    "forma_lado": "EEDDD",
+    "pontos_ultimos5": 1,
+    "momento": -0.67,
+    "jogos_lado": 7,
+    "gols_pro": 0.43,
+    "gols_contra": 1.43,
+    "escanteios_pro": 3.0,
+    "escanteios_contra": 4.9,
+    "cartoes": 2.7,
+    "chutes_no_gol": 2.4,
+    "gols_1t": 0.57,
+    "over25_pct": 43,
+    "btts_pct": 43,
+    "sem_sofrer_pct": 43
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-02-14",
+     "mandante": "Espanol",
+     "visitante": "Celta",
+     "placar": "2 x 2",
+     "escanteios": 4,
+     "cartoes": 1
+    },
+    {
+     "data": "2025-11-30",
+     "mandante": "Celta",
+     "visitante": "Espanol",
+     "placar": "0 x 1",
+     "escanteios": 7,
+     "cartoes": 3
+    },
+    {
+     "data": "2025-04-12",
+     "mandante": "Celta",
+     "visitante": "Espanol",
+     "placar": "0 x 2",
+     "escanteios": 18,
+     "cartoes": 4
+    },
+    {
+     "data": "2024-11-30",
+     "mandante": "Espanol",
+     "visitante": "Celta",
+     "placar": "3 x 1",
+     "escanteios": 7,
+     "cartoes": 4
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "under35",
+     "mercado": "Menos de 3,5 gols",
+     "familia": "gols",
+     "prob": 0.82,
+     "frequencia_liga": 0.651,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.22,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "pontuacao": 0.084,
+     "confianca": "alta",
+     "motivos": [
+      "Gols esperados: 1,2 x 0,8",
+      "Espanol em casa: 0,9 gols pró e 1,0 contra por jogo",
+      "Celta fora: 0,4 gols pró e 1,4 contra por jogo"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: só vale a pena se a casa pagar 1,50 ou mais",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_under105",
+     "mercado": "Menos de 10,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.7,
+     "frequencia_liga": 0.566,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.43,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "pontuacao": 0.067,
+     "confianca": "média",
+     "motivos": [
+      "Escanteios esperados: 7,4 no jogo (3,5 do mandante, 3,9 do visitante); média da liga 10,0",
+      "Espanol em casa: 2,9 a favor e 5,1 contra",
+      "Celta fora: 3,0 a favor e 4,9 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: só vale a pena se a casa pagar 1,50 ou mais",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "ht_under15",
+     "mercado": "Menos de 1,5 gols no 1º tempo",
+     "familia": "1º tempo",
+     "prob": 0.695,
+     "frequencia_liga": 0.579,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.44,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "pontuacao": 0.058,
+     "confianca": "média",
+     "motivos": [
+      "Gols esperados no 1º tempo: 0,8",
+      "Nesta liga, 42% dos gols saem no 1º tempo",
+      "Gols no 1º tempo por jogo: Espanol em casa 0,9, Celta fora 0,6"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: só vale a pena se a casa pagar 1,50 ou mais",
+      "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Celta vem de 3 derrotas seguidas"
+   ],
+   "dados_suficientes": true
+  },
+  {
+   "id": "P1-2026-12-14-Benfica-Sp_Braga",
+   "liga": "P1",
+   "liga_nome": "Primeira Liga",
+   "pais": "Portugal",
+   "data": "2026-12-14",
+   "hora": "17:15",
+   "mandante": "Benfica",
+   "visitante": "Sp Braga",
+   "arbitro": null,
+   "odds": {
+    "casa": 1.44,
+    "empate": 4.48,
+    "fora": 6.17,
+    "over25": 1.55,
+    "under25": 2.33
+   },
+   "previsao": {
+    "gols_mandante": 1.53,
+    "gols_visitante": 0.93,
+    "prob": {
+     "casa": 0.513,
+     "empate": 0.257,
+     "fora": 0.23,
+     "over15": 0.706,
+     "over25": 0.447,
+     "over35": 0.235,
+     "btts": 0.476
+    },
+    "gols_1t_esperados": 1.02,
+    "prob_1t": {
+     "over05": 0.64,
+     "over15": 0.272
+    },
+    "escanteios_esperados": 10.5,
+    "escanteios_mandante": 6.1,
+    "escanteios_visitante": 4.4,
+    "prob_escanteios": {
+     "over85": 0.724,
+     "over95": 0.607,
+     "over105": 0.484
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.733,
+     "visitante_over35": 0.64
+    },
+    "cartoes_esperados": 4.4,
+    "cartoes_mandante": 1.8,
+    "cartoes_visitante": 2.6,
+    "prob_cartoes": {
+     "over35": 0.648,
+     "over45": 0.457,
+     "over55": 0.287
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.54,
+     "visitante_over15": 0.739
+    }
+   },
+   "mandante_info": {
+    "nome": "Benfica",
+    "posicao": 2,
+    "pontos": 34,
+    "jogos": 13,
+    "forma": "VVVVV",
+    "forma_lado": "VVVVV",
+    "pontos_ultimos5": 15,
+    "momento": 0.38,
+    "jogos_lado": 6,
+    "gols_pro": 2.33,
+    "gols_contra": 0.67,
+    "escanteios_pro": 10.2,
+    "escanteios_contra": 2.7,
+    "cartoes": 1.2,
+    "chutes_no_gol": 6.8,
+    "gols_1t": 1.0,
+    "over25_pct": 67,
+    "btts_pct": 50,
+    "sem_sofrer_pct": 50
+   },
+   "visitante_info": {
+    "nome": "Sp Braga",
+    "posicao": 7,
+    "pontos": 21,
+    "jogos": 13,
+    "forma": "DVVEV",
+    "forma_lado": "DEDVE",
+    "pontos_ultimos5": 10,
+    "momento": 0.38,
+    "jogos_lado": 7,
+    "gols_pro": 1.0,
+    "gols_contra": 1.0,
+    "escanteios_pro": 6.3,
+    "escanteios_contra": 3.1,
+    "cartoes": 2.3,
+    "chutes_no_gol": 3.3,
+    "gols_1t": 1.0,
+    "over25_pct": 43,
+    "btts_pct": 57,
+    "sem_sofrer_pct": 29
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-05-11",
+     "mandante": "Benfica",
+     "visitante": "Sp Braga",
+     "placar": "2 x 2",
+     "escanteios": 10,
+     "cartoes": 5
+    },
+    {
+     "data": "2025-12-28",
+     "mandante": "Sp Braga",
+     "visitante": "Benfica",
+     "placar": "2 x 2",
+     "escanteios": 6,
+     "cartoes": 7
+    },
+    {
+     "data": "2025-05-17",
+     "mandante": "Sp Braga",
+     "visitante": "Benfica",
+     "placar": "1 x 1",
+     "escanteios": 12,
+     "cartoes": 7
+    },
+    {
+     "data": "2025-01-04",
+     "mandante": "Benfica",
+     "visitante": "Sp Braga",
+     "placar": "1 x 2",
+     "escanteios": 10,
+     "cartoes": 7
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "esc_casa_over45",
+     "mercado": "Mandante: mais de 4,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.653,
+     "frequencia_liga": 0.534,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.53,
+     "odd_minima": 1.53,
+     "sem_odd": true,
+     "pontuacao": 0.059,
+     "confianca": "média",
+     "motivos": [
+      "Escanteios esperados: 10,5 no jogo (6,1 do mandante, 4,4 do visitante); média da liga 9,0",
+      "Benfica em casa: 10,2 a favor e 2,7 contra",
+      "Sp Braga fora: 6,3 a favor e 3,1 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: só vale a pena se a casa pagar 1,53 ou mais",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Benfica vem de 5 vitórias seguidas",
+    "Benfica não sofreu gol em 50% dos jogos em casa"
+   ],
+   "dados_suficientes": true
+  }
+ ],
+ "desempenho": {
+  "dicas": 934,
+  "acertos": 640,
+  "taxa": 0.685,
+  "com_odd": 2,
+  "lucro_unidades": -0.48,
+  "roi": -0.24,
+  "por_mercado": [
+   {
+    "mercado_id": "esc_fora_over35",
+    "mercado": "Visitante: mais de 3,5 escanteios",
+    "dicas": 185,
+    "acertos": 121,
+    "taxa": 0.654,
+    "chance_media_prevista": 0.741,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "over15",
+    "mercado": "Mais de 1,5 gols",
+    "dicas": 171,
+    "acertos": 144,
+    "taxa": 0.842,
+    "chance_media_prevista": 0.891,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "esc_casa_over45",
+    "mercado": "Mandante: mais de 4,5 escanteios",
+    "dicas": 163,
+    "acertos": 109,
+    "taxa": 0.669,
+    "chance_media_prevista": 0.718,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "under35",
+    "mercado": "Menos de 3,5 gols",
+    "dicas": 123,
+    "acertos": 88,
+    "taxa": 0.715,
+    "chance_media_prevista": 0.737,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "card_under45",
+    "mercado": "Menos de 4,5 cartões",
+    "dicas": 99,
+    "acertos": 62,
+    "taxa": 0.626,
+    "chance_media_prevista": 0.72,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "card_casa_over15",
+    "mercado": "Mandante: mais de 1,5 cartões",
+    "dicas": 49,
+    "acertos": 25,
+    "taxa": 0.51,
+    "chance_media_prevista": 0.656,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "esc_over85",
+    "mercado": "Mais de 8,5 escanteios",
+    "dicas": 32,
+    "acertos": 23,
+    "taxa": 0.719,
+    "chance_media_prevista": 0.659,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "esc_over95",
+    "mercado": "Mais de 9,5 escanteios",
+    "dicas": 29,
+    "acertos": 14,
+    "taxa": 0.483,
+    "chance_media_prevista": 0.654,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "card_over35",
+    "mercado": "Mais de 3,5 cartões",
+    "dicas": 28,
+    "acertos": 16,
+    "taxa": 0.571,
+    "chance_media_prevista": 0.657,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "esc_under105",
+    "mercado": "Menos de 10,5 escanteios",
+    "dicas": 23,
+    "acertos": 16,
+    "taxa": 0.696,
+    "chance_media_prevista": 0.673,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "ht_under15",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "dicas": 13,
+    "acertos": 10,
+    "taxa": 0.769,
+    "chance_media_prevista": 0.653,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "card_fora_over15",
+    "mercado": "Visitante: mais de 1,5 cartões",
+    "dicas": 7,
+    "acertos": 6,
+    "taxa": 0.857,
+    "chance_media_prevista": 0.639,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "btts",
+    "mercado": "Ambas marcam: Sim",
+    "dicas": 6,
+    "acertos": 2,
+    "taxa": 0.333,
+    "chance_media_prevista": 0.666,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "ht_over05",
+    "mercado": "Gol no 1º tempo",
+    "dicas": 3,
+    "acertos": 3,
+    "taxa": 1.0,
+    "chance_media_prevista": 0.727,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "1x",
+    "mercado": "Dupla chance: mandante ou empate",
+    "dicas": 2,
+    "acertos": 1,
+    "taxa": 0.5,
+    "chance_media_prevista": 0.761,
+    "com_odd": 2,
+    "lucro_unidades": -0.48,
+    "roi": -0.24,
+    "ativo": true
+   },
+   {
+    "mercado_id": "ht_over15",
+    "mercado": "Mais de 1,5 gols no 1º tempo",
+    "dicas": 1,
+    "acertos": 0,
+    "taxa": 0.0,
+    "chance_media_prevista": 0.618,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": true
+   },
+   {
+    "mercado_id": "over25",
+    "mercado": "Mais de 2,5 gols",
+    "dicas": 253,
+    "acertos": 134,
+    "taxa": 0.53,
+    "chance_media_prevista": 0.688,
+    "com_odd": 253,
+    "lucro_unidades": -16.9,
+    "roi": -0.067,
+    "ativo": false
+   },
+   {
+    "mercado_id": "card_over45",
+    "mercado": "Mais de 4,5 cartões",
+    "dicas": 198,
+    "acertos": 80,
+    "taxa": 0.404,
+    "chance_media_prevista": 0.706,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": false
+   },
+   {
+    "mercado_id": "x2",
+    "mercado": "Dupla chance: visitante ou empate",
+    "dicas": 201,
+    "acertos": 106,
+    "taxa": 0.527,
+    "chance_media_prevista": 0.701,
+    "com_odd": 201,
+    "lucro_unidades": -22.03,
+    "roi": -0.11,
+    "ativo": false
+   },
+   {
+    "mercado_id": "under25",
+    "mercado": "Menos de 2,5 gols",
+    "dicas": 429,
+    "acertos": 202,
+    "taxa": 0.471,
+    "chance_media_prevista": 0.679,
+    "com_odd": 429,
+    "lucro_unidades": -68.82,
+    "roi": -0.16,
+    "ativo": false
+   },
+   {
+    "mercado_id": "fora",
+    "mercado": "Vitória do visitante",
+    "dicas": 63,
+    "acertos": 32,
+    "taxa": 0.508,
+    "chance_media_prevista": 0.667,
+    "com_odd": 63,
+    "lucro_unidades": -3.72,
+    "roi": -0.059,
+    "ativo": false
+   },
+   {
+    "mercado_id": "casa",
+    "mercado": "Vitória do mandante",
+    "dicas": 177,
+    "acertos": 83,
+    "taxa": 0.469,
+    "chance_media_prevista": 0.663,
+    "com_odd": 177,
+    "lucro_unidades": -27.57,
+    "roi": -0.156,
+    "ativo": false
+   },
+   {
+    "mercado_id": "esc_under95",
+    "mercado": "Menos de 9,5 escanteios",
+    "dicas": 345,
+    "acertos": 179,
+    "taxa": 0.519,
+    "chance_media_prevista": 0.702,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "ativo": false
+   }
+  ],
+  "mercados_desligados": [
+   "card_over45",
+   "casa",
+   "esc_under95",
+   "fora",
+   "over25",
+   "under25",
+   "x2"
+  ],
+  "descricao": "Teste nos jogos já disputados desta temporada: para cada jogo, o modelo usou só os jogos anteriores a ele e escolheu as dicas como faria hoje, com odd mínima de 1,50. A correção das chances e os mercados desligados foram definidos na temporada passada, então este teste não usa as próprias respostas. O lucro conta 1 unidade por dica, só nas dicas que tinham odd de fechamento."
+ },
+ "historico": {
+  "inicio": "2026-12-14",
+  "publicadas": 6,
+  "fechadas": 0,
+  "pendentes": 6,
+  "greens": 0,
+  "reds": 0,
+  "taxa": null,
+  "com_odd": 0,
+  "lucro_unidades": 0,
+  "roi": null,
+  "por_mercado": [],
+  "ultimas": [
+   {
+    "data": "2026-12-14",
+    "hora": "17:15",
+    "liga_nome": "Primeira Liga",
+    "mandante": "Benfica",
+    "visitante": "Sp Braga",
+    "mercado": "Mandante: mais de 4,5 escanteios",
+    "prob": 0.653,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Espanol",
+    "visitante": "Celta",
+    "mercado": "Menos de 3,5 gols",
+    "prob": 0.82,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Espanol",
+    "visitante": "Celta",
+    "mercado": "Menos de 10,5 escanteios",
+    "prob": 0.7,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Espanol",
+    "visitante": "Celta",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "prob": 0.695,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "16:45",
+    "liga_nome": "Serie A",
+    "mandante": "Juventus",
+    "visitante": "Monza",
+    "mercado": "Mandante: mais de 4,5 escanteios",
+    "prob": 0.656,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "14:30",
+    "liga_nome": "Serie A",
+    "mandante": "Atalanta",
+    "visitante": "Genoa",
+    "mercado": "Menos de 4,5 cartões",
+    "prob": 0.816,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   }
+  ]
+ }
+}
