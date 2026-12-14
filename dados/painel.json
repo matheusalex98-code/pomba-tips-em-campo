@@ -1,10 +1,11 @@
 {
- "gerado_em": "2026-12-14T02:59-03:00",
+ "gerado_em": "2026-12-14T03:15-03:00",
  "dados_ate": "2026-12-09",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
  "odd_minima": 1.5,
  "xg_jogos": 1147,
+ "fonte_extra": null,
  "aviso": "Proibido para menores de 18 anos. Dicas estatísticas calculadas a partir do histórico da temporada, sem garantia de resultado. Aposte com responsabilidade e só o que pode perder.",
  "ligas": [
   {
@@ -2251,15 +2252,15 @@
     "ativo": true
    },
    {
-    "mercado_id": "over25",
-    "mercado": "Mais de 2,5 gols",
-    "dicas": 253,
-    "acertos": 134,
-    "taxa": 0.53,
-    "chance_media_prevista": 0.688,
-    "com_odd": 253,
-    "lucro_unidades": -16.9,
-    "roi": -0.067,
+    "mercado_id": "esc_under95",
+    "mercado": "Menos de 9,5 escanteios",
+    "dicas": 345,
+    "acertos": 179,
+    "taxa": 0.519,
+    "chance_media_prevista": 0.702,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
     "ativo": false
    },
    {
@@ -2275,27 +2276,15 @@
     "ativo": false
    },
    {
-    "mercado_id": "x2",
-    "mercado": "Dupla chance: visitante ou empate",
-    "dicas": 201,
-    "acertos": 106,
-    "taxa": 0.527,
-    "chance_media_prevista": 0.701,
-    "com_odd": 201,
-    "lucro_unidades": -22.03,
-    "roi": -0.11,
-    "ativo": false
-   },
-   {
-    "mercado_id": "under25",
-    "mercado": "Menos de 2,5 gols",
-    "dicas": 429,
-    "acertos": 202,
-    "taxa": 0.471,
-    "chance_media_prevista": 0.679,
-    "com_odd": 429,
-    "lucro_unidades": -68.82,
-    "roi": -0.16,
+    "mercado_id": "over25",
+    "mercado": "Mais de 2,5 gols",
+    "dicas": 253,
+    "acertos": 134,
+    "taxa": 0.53,
+    "chance_media_prevista": 0.688,
+    "com_odd": 253,
+    "lucro_unidades": -16.9,
+    "roi": -0.067,
     "ativo": false
    },
    {
@@ -2323,15 +2312,27 @@
     "ativo": false
    },
    {
-    "mercado_id": "esc_under95",
-    "mercado": "Menos de 9,5 escanteios",
-    "dicas": 345,
-    "acertos": 179,
-    "taxa": 0.519,
-    "chance_media_prevista": 0.702,
-    "com_odd": 0,
-    "lucro_unidades": 0.0,
-    "roi": null,
+    "mercado_id": "x2",
+    "mercado": "Dupla chance: visitante ou empate",
+    "dicas": 201,
+    "acertos": 106,
+    "taxa": 0.527,
+    "chance_media_prevista": 0.701,
+    "com_odd": 201,
+    "lucro_unidades": -22.03,
+    "roi": -0.11,
+    "ativo": false
+   },
+   {
+    "mercado_id": "under25",
+    "mercado": "Menos de 2,5 gols",
+    "dicas": 429,
+    "acertos": 202,
+    "taxa": 0.471,
+    "chance_media_prevista": 0.679,
+    "com_odd": 429,
+    "lucro_unidades": -68.82,
+    "roi": -0.16,
     "ativo": false
    }
   ],
