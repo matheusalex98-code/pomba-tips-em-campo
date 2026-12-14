@@ -261,7 +261,7 @@ function ComoLer() {
       </summary>
       <ul className="mt-3 space-y-2.5 text-muted-foreground">
         <li className="flex items-center gap-2.5">
-          <CardMarker confianca="alta" /> Cartão cheio: confiança alta. <CardMarker confianca="média" /> Contorno: média.
+          <CardMarker confianca="alta" /> 3 estrelas: confiança alta. <CardMarker confianca="média" /> 2 estrelas: média.
         </li>
         <li className="flex items-center gap-2.5">
           <FormDots forma="VED" /> Últimos 5 jogos, o mais recente à direita: cheio vitória, contorno empate, vermelho derrota.

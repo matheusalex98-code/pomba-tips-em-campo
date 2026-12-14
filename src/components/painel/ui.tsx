@@ -41,7 +41,9 @@ export function FormDots({
   );
 }
 
-/** Confiança como cartão do árbitro: amarelo cheio = alta, contorno = média. */
+const ESTRELA = "M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.4 L6.4 8.6 L0 4.2 L-6.4 8.6 L-4.3 1.4 L-10 -3.1 L-2.9 -3.1Z";
+
+/** Confiança com as estrelas da marca: 3 cheias = alta, 2 cheias e 1 vazia = média. */
 export function CardMarker({
   confianca,
   comTexto = false,
@@ -51,15 +53,21 @@ export function CardMarker({
 }) {
   if (!confianca) return null;
   const alta = confianca.toLowerCase() === "alta";
+  const cheias = alta ? 3 : 2;
   return (
     <span className="inline-flex shrink-0 items-center gap-1.5">
-      <span
-        aria-hidden="true"
-        className={cn(
-          "inline-block h-3.5 w-2.5 -rotate-6 rounded-[2px]",
-          alta ? "bg-cartao shadow-[0_1px_0_oklch(0_0_0/0.25)]" : "border-[1.5px] border-cartao/80",
-        )}
-      />
+      <svg viewBox="0 0 66 22" aria-hidden="true" className="h-3 w-9 shrink-0">
+        {[0, 1, 2].map((i) => (
+          <path
+            key={i}
+            d={ESTRELA}
+            transform={`translate(${11 + i * 22} 11)`}
+            fill={i < cheias ? "var(--color-primary)" : "none"}
+            stroke="var(--color-primary)"
+            strokeWidth={i < cheias ? 0 : 1.6}
+          />
+        ))}
+      </svg>
       <span className={cn(comTexto ? "text-xs text-muted-foreground" : "sr-only")}>
         {alta ? "Confiança alta" : "Confiança média"}
       </span>
