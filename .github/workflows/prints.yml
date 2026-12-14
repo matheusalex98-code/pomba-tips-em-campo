@@ -16,11 +16,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile || bun install
-      - run: bun run build
       - name: Servidor
         run: |
-          (bunx vite preview --port 4173 --strictPort > preview.log 2>&1 &)
-          for i in $(seq 1 30); do curl -sf http://localhost:4173/ >/dev/null && break; sleep 1; done
+          (bunx vite dev --port 4173 --strictPort --host 127.0.0.1 > preview.log 2>&1 &)
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:4173/ >/dev/null && break; sleep 1; done; curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:4173/
           tail -5 preview.log
       - name: Prints
         run: |
@@ -32,14 +31,14 @@ jobs:
           const logs = [];
           p.on("console", (m) => logs.push(m.type() + ": " + m.text()));
           p.on("response", (r) => { if (r.status() >= 400) logs.push("HTTP " + r.status() + " " + r.url()); });
-          await p.goto("http://localhost:4173/", { waitUntil: "networkidle" });
+          await p.goto("http://127.0.0.1:4173/", { waitUntil: "networkidle", timeout: 90000 });
           await p.waitForTimeout(1500);
           await p.screenshot({ path: "1-jogos.png", fullPage: true });
           const link = await p.$("a[href^='/jogo/']");
           if (link) { await link.click(); await p.waitForTimeout(1500); await p.screenshot({ path: "2-jogo.png", fullPage: true }); }
-          await p.goto("http://localhost:4173/ligas", { waitUntil: "networkidle" }); await p.waitForTimeout(1000);
+          await p.goto("http://127.0.0.1:4173/ligas", { waitUntil: "networkidle" }); await p.waitForTimeout(1000);
           await p.screenshot({ path: "3-ligas.png", fullPage: true });
-          await p.goto("http://localhost:4173/desempenho", { waitUntil: "networkidle" }); await p.waitForTimeout(1000);
+          await p.goto("http://127.0.0.1:4173/desempenho", { waitUntil: "networkidle" }); await p.waitForTimeout(1000);
           await p.screenshot({ path: "4-acertos.png", fullPage: true });
           console.log(logs.join("\n"));
           await b.close();
