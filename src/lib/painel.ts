@@ -1,7 +1,7 @@
 import { queryOptions } from "@tanstack/react-query";
 
 export const PAINEL_URL =
-  "https://raw.githubusercontent.com/matheusalex98-code/painel-pombatips/main/data/painel.json";
+  "https://raw.githubusercontent.com/matheusalex98-code/pomba-tips-em-campo/main/dados/painel.json";
 
 type Num = number | null;
 type Txt = string | null;
