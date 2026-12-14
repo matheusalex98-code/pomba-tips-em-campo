@@ -131,7 +131,7 @@ _ALIAS = {"man": "manchester", "utd": "united", "nottm": "nottingham", "sp": "sp
 
 
 def norm_team(name: str) -> str:
-    t = unicodedata.normalize("NFD", name or "").encode("ascii", "ignore").decode().lower()
+    t = unicodedata.normalize("NFD", name or "").encode("ascii", "ignore").decode().lower().replace("'", "")
     t = re.sub(r"[^a-z0-9 ]", " ", t)
     words = [_ALIAS.get(w, w) for w in t.split()]
     return " ".join(w for w in words if w not in _STOP) or t.strip()
@@ -864,6 +864,33 @@ def calibration_from(stats):
     return calib, disabled, reliability
 
 
+def fdorg_rows(fd_matches: list[dict], code: str, fixtures: list[dict], cur_matches: list[dict]) -> list[dict]:
+    """Jogos da liga que a football-data.org já tem e o fixtures.csv ainda não, no mesmo formato do CSV
+    (data e hora de Londres). Os nomes dos times são trocados pelos do football-data.co.uk."""
+    nomes = sorted({m["home"] for m in cur_matches} | {m["away"] for m in cur_matches})
+
+    def nome_local(t: str) -> str | None:
+        melhor = max(nomes, key=lambda n: team_similarity(t, n), default=None)
+        return melhor if melhor and team_similarity(t, melhor) >= 0.75 else None
+
+    existentes = [(parse_date(r.get("Date", "")), r["HomeTeam"], r["AwayTeam"]) for r in fixtures if r.get("Div") == code]
+    out = []
+    for m in fd_matches:
+        if FDORG_LEAGUE.get((m.get("competition") or {}).get("code")) != code:
+            continue
+        if (m.get("status") or "") not in ("SCHEDULED", "TIMED"):
+            continue
+        h, a = nome_local(fdorg_team(m, "homeTeam")), nome_local(fdorg_team(m, "awayTeam"))
+        if not h or not a or h == a:
+            continue
+        quando = datetime.fromisoformat(m["utcDate"].replace("Z", "+00:00")).astimezone(UK)
+        if any(d and abs((d - quando.date()).days) <= 1 and eh == h and ea == a for d, eh, ea in existentes):
+            continue
+        out.append({"Div": code, "Date": quando.strftime("%d/%m/%Y"), "Time": quando.strftime("%H:%M"),
+                    "HomeTeam": h, "AwayTeam": a, "Referee": ref_short(fdorg_referee(m)) or ""})
+    return out
+
+
 def find_domestic(team: str, cur_by_league: dict) -> tuple[str | None, str | None]:
     """Acha o time numa das ligas acompanhadas: (código da liga, nome no football-data.co.uk)."""
     best, score = (None, None), 0.0
@@ -1038,7 +1065,7 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
         })
         if not model.ok():
             continue
-        for row in fixtures:
+        for row in fixtures + fdorg_rows(fd_matches, code, fixtures, cur_matches):
             if row.get("Div") != code:
                 continue
             d = parse_date(row.get("Date", ""))
