@@ -274,7 +274,7 @@ function LinhaJogo({ jogo }: { jogo: Jogo }) {
         <div className="mt-3 flex items-center gap-2.5 rounded-xl bg-background/55 px-3 py-2.5">
           <CardMarker confianca={melhor.confianca} />
           <span className="min-w-0 flex-1">
-            <span className="block truncate text-sm font-medium text-foreground">{melhor.mercado ?? "Dica"}</span>
+            <span className="block text-sm font-medium leading-snug text-foreground">{melhor.mercado ?? "Dica"}</span>
             {extras > 0 ? (
               <span className="block text-xs text-muted-foreground">
                 mais {extras} {extras === 1 ? "dica" : "dicas"} no jogo
