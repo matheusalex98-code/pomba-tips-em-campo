@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F3B2C"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#F1F4EF" stroke-opacity=".22" stroke-width="10"/>
+  <line x1="40" y1="256" x2="472" y2="256" stroke="#F1F4EF" stroke-opacity=".22" stroke-width="10"/>
+  <rect x="186" y="118" width="140" height="196" rx="18" fill="#F2C230" transform="rotate(-8 256 216)"/>
+  <text x="256" y="430" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="800" fill="#F1F4EF" text-anchor="middle">PT</text>
+</svg>

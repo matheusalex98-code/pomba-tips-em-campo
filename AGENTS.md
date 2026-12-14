@@ -34,3 +34,7 @@ use the editor.
 - All formatting, filtering, sorting and grouping rules live in `src/lib/painel.ts` and are covered by `src/test/painel.test.ts`; components only render.
 - Every JSON field is treated as nullable; format through the `fmt*` helpers so missing values show "–" and decimals use a comma.
 - Single dark theme defined on `:root` in `src/styles.css`; shared page chrome (top bar, footer, bottom tabs) lives in `src/components/painel/chrome.tsx` and is mounted in `__root.tsx`.
+- The ticket ("Bilhete") is a bottom drawer, not a route; its items live in localStorage via `src/lib/bilhete.ts` (only on this device).
+- Data comes from `matheusalex98-code/painel-pombatips` (`data/painel.json`). Tips already arrive filtered (odd >= 1,50 when the source has an odd) and scored (`pontuacao`); the UI only orders and shows them.
+- Changes go through GitHub (no Lovable chat, to save credits). Branches named `visual-*` run the "Prints" workflow, which saves phone-size screenshots to the `prints-ci` branch.
+

@@ -3,6 +3,11 @@ import { describe, expect, it } from "vitest";
 import {
   agruparJogos,
   atualizadoEm,
+  combinarBilhete,
+  dadosVelhos,
+  fmtRoi,
+  fmtUnidades,
+  tempoAte,
   filtrarJogos,
   fmtNum,
   fmtOdd,
@@ -84,5 +89,64 @@ describe("regras do painel", () => {
     expect(rotuloDia("2026-12-14", "2026-12-14")).toBe("Hoje");
     expect(rotuloDia("2026-12-15", "2026-12-14")).toBe("Amanhã");
     expect(rotuloDia("2026-12-16", "2026-12-14")).toBe("qua 16/12");
+  });
+});
+
+describe("melhorias para o tipster", () => {
+  it("ordena pela pontuação quando os dados trazem", () => {
+    const dicas = [
+      { mercado: "chance alta, sem valor", prob: 0.9, confianca: "alta", pontuacao: 0.1 },
+      { mercado: "com valor", prob: 0.6, confianca: "média", pontuacao: 0.25 },
+    ];
+    expect(ordenarDicas(dicas).map((d) => d.mercado)).toEqual(["com valor", "chance alta, sem valor"]);
+  });
+
+  it("filtra por família de mercado e por nome de time sem acento", () => {
+    const lista: Jogo[] = [
+      { id: "x", mandante: "Atlético", visitante: "Sevilla", dicas: [{ familia: "escanteios do time", prob: 0.7 }] },
+      { id: "y", mandante: "Porto", visitante: "Benfica", dicas: [{ familia: "cartões", prob: 0.7 }] },
+    ];
+    expect(filtrarJogos(lista, { familia: "escanteios" }).map((j) => j.id)).toEqual(["x"]);
+    expect(filtrarJogos(lista, { busca: "atletico" }).map((j) => j.id)).toEqual(["x"]);
+    expect(filtrarJogos(lista, { busca: "BENF" }).map((j) => j.id)).toEqual(["y"]);
+  });
+
+  it("formata lucro em unidades e retorno", () => {
+    expect(fmtUnidades(3.24)).toBe("+3,2 u");
+    expect(fmtUnidades(-1)).toBe("−1,0 u");
+    expect(fmtRoi(0.123)).toBe("+12%");
+    expect(fmtRoi(-0.06)).toBe("−6%");
+    expect(fmtRoi(null)).toBe("–");
+  });
+
+  it("diz quanto falta para o jogo", () => {
+    const agora = new Date("2026-12-14T15:00:00-03:00");
+    expect(tempoAte("2026-12-14", "15:40", agora)).toBe("em 40 min");
+    expect(tempoAte("2026-12-14", "18:00", agora)).toBe("em 3 h");
+    expect(tempoAte("2026-12-14", "14:00", agora)).toBe("começou");
+    expect(tempoAte("2026-12-16", "18:00", agora)).toBeNull();
+  });
+
+  it("avisa quando os dados estão velhos", () => {
+    const agora = new Date("2026-12-16T12:00:00-03:00");
+    expect(dadosVelhos("2026-12-14T06:17-03:00", agora)).toBe(true);
+    expect(dadosVelhos("2026-12-16T06:17-03:00", agora)).toBe(false);
+  });
+
+  it("combina a múltipla e avisa seleção repetida no mesmo jogo", () => {
+    const base = { mandante: "A", visitante: "B", data: "2026-12-14", hora: "17:00", mercado: "m", odd_minima: 1.5 };
+    const r = combinarBilhete([
+      { ...base, chave: "1", jogo_id: "j1", prob: 0.7, odd: 1.6 },
+      { ...base, chave: "2", jogo_id: "j2", prob: 0.6, odd: 1.8 },
+    ]);
+    expect(r.prob).toBeCloseTo(0.42);
+    expect(r.odd).toBeCloseTo(2.88);
+    expect(r.mesmoJogo).toBe(false);
+    const semOdd = combinarBilhete([
+      { ...base, chave: "1", jogo_id: "j1", prob: 0.7, odd: null },
+      { ...base, chave: "3", jogo_id: "j1", prob: 0.6, odd: 1.8 },
+    ]);
+    expect(semOdd.odd).toBeNull();
+    expect(semOdd.mesmoJogo).toBe(true);
   });
 });

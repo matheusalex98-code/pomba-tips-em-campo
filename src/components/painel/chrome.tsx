@@ -1,9 +1,12 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Target, ListOrdered, RefreshCw, Shirt } from "lucide-react";
+import { ListOrdered, RefreshCw, Shirt, Target, Ticket } from "lucide-react";
+import { useState } from "react";
 
+import { BilheteDrawer } from "@/components/painel/bilhete";
+import { useBilhete } from "@/lib/bilhete";
 import { cn } from "@/lib/utils";
-import { atualizadoEm, painelQueryOptions } from "@/lib/painel";
+import { atualizadoEm, dadosVelhos, painelQueryOptions } from "@/lib/painel";
 
 export function TopBar() {
   const { data, isFetching, isError, refetch } = useQuery(painelQueryOptions);
@@ -34,6 +37,11 @@ export function TopBar() {
         </button>
       </div>
       <div className="mx-4 h-px bg-foreground/25" aria-hidden="true" />
+      {data && dadosVelhos(data.gerado_em) ? (
+        <p role="status" className="mx-4 mt-2 rounded-lg bg-destructive/20 px-3 py-2 text-xs text-foreground">
+          Os dados não são atualizados há mais de um dia e meio. Confira os jogos na casa antes de apostar.
+        </p>
+      ) : null}
     </header>
   );
 }
@@ -56,36 +64,53 @@ const ABAS = [
 
 export function BottomNav() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const itens = useBilhete();
+  const [aberto, setAberto] = useState(false);
   const ativa = (to: string) =>
     to === "/" ? pathname === "/" || pathname.startsWith("/jogo/") : pathname.startsWith(to);
+  const classe = (on: boolean) =>
+    cn(
+      "relative flex w-full flex-col items-center gap-1 py-2.5 text-xs font-medium transition-colors",
+      on ? "text-primary" : "text-muted-foreground hover:text-foreground",
+    );
   return (
-    <nav
-      aria-label="Navegação principal"
-      className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md"
-    >
-      <ul className="mx-auto grid max-w-2xl grid-cols-3">
-        {ABAS.map(({ to, rotulo, Icone }) => {
-          const on = ativa(to);
-          return (
-            <li key={to}>
-              <Link
-                to={to}
-                aria-current={on ? "page" : undefined}
-                className={cn(
-                  "relative flex flex-col items-center gap-1 py-2.5 text-xs font-medium transition-colors",
-                  on ? "text-primary" : "text-muted-foreground hover:text-foreground",
-                )}
-              >
-                {on ? (
-                  <span className="absolute inset-x-8 top-0 h-0.5 rounded-full bg-primary" aria-hidden="true" />
+    <>
+      <nav
+        aria-label="Navegação principal"
+        className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md"
+      >
+        <ul className="mx-auto grid max-w-2xl grid-cols-4">
+          {ABAS.map(({ to, rotulo, Icone }) => {
+            const on = ativa(to);
+            return (
+              <li key={to}>
+                <Link to={to} aria-current={on ? "page" : undefined} className={classe(on)}>
+                  {on ? (
+                    <span className="absolute inset-x-6 top-0 h-0.5 rounded-full bg-primary" aria-hidden="true" />
+                  ) : null}
+                  <Icone className="size-5" aria-hidden="true" />
+                  {rotulo}
+                </Link>
+              </li>
+            );
+          })}
+          <li>
+            <button type="button" onClick={() => setAberto(true)} className={classe(aberto)}>
+              <span className="relative">
+                <Ticket className="size-5" aria-hidden="true" />
+                {itens.length > 0 ? (
+                  <span className="absolute -right-2.5 -top-1.5 grid size-4 place-items-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
+                    {itens.length}
+                  </span>
                 ) : null}
-                <Icone className="size-5" aria-hidden="true" />
-                {rotulo}
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
-    </nav>
+              </span>
+              Bilhete
+              <span className="sr-only">{`, ${itens.length} seleções`}</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <BilheteDrawer aberto={aberto} onAbertoChange={setAberto} />
+    </>
   );
 }

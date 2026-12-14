@@ -1,7 +1,10 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { ArrowLeft } from "lucide-react";
-import type { ReactNode } from "react";
+import { ArrowLeft, Check, Plus } from "lucide-react";
+import { useState, type ReactNode } from "react";
+
+import { BotaoCompartilhar } from "@/components/painel/bilhete";
+import { alternarNoBilhete, chaveDica, useBilhete } from "@/lib/bilhete";
 
 import {
   CardMarker,
@@ -27,6 +30,8 @@ import {
   ordenarDicas,
   painelQueryOptions,
   rotuloDia,
+  tempoAte,
+  textoDica,
   type Jogo,
 } from "@/lib/painel";
 import { cn } from "@/lib/utils";
@@ -235,10 +240,15 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
   const destaques = jogo.destaques ?? [];
   const nomeCasa = jogo.mandante ?? casa?.nome ?? "Mandante";
   const nomeFora = jogo.visitante ?? fora?.nome ?? "Visitante";
-  const quando = jogo.data ? `${rotuloDia(jogo.data, hojeBrasilia())}, ${diaMes(jogo.data)}` : "";
+  const falta = tempoAte(jogo.data, jogo.hora);
+  const quando = jogo.data
+    ? `${rotuloDia(jogo.data, hojeBrasilia())}, ${diaMes(jogo.data)}${falta ? `, ${falta}` : ""}`
+    : "";
+  const bilhete = useBilhete();
+  const [aba, setAba] = useState<"geral" | "ataque" | "defesa" | "disciplina">("geral");
 
   return (
-    <article className="pt-2">
+    <article className="mx-auto max-w-2xl pt-2">
       <Voltar />
 
       <Panel className="mt-2 px-4 pb-4 pt-3">
@@ -297,7 +307,6 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                       <h3 className="text-base font-semibold leading-snug text-foreground">{d.mercado ?? "Dica"}</h3>
                       <p className="mt-0.5 text-xs text-muted-foreground">
                         {(d.confianca ?? "").toLowerCase() === "alta" ? "Confiança alta" : "Confiança média"}
-                        {d.odd != null ? `, odd ${fmtOdd(d.odd)}` : ""}
                       </p>
                     </div>
                     <span className="wide shrink-0 text-3xl font-extrabold leading-none text-primary">
@@ -310,9 +319,37 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                       O risco marca quanto esse mercado acontece na liga: {fmtProb(d.frequencia_liga)}
                     </p>
                   </div>
+                  <div className="mt-3 grid grid-cols-2 gap-2 text-xs">
+                    {d.odd != null ? (
+                      <>
+                        <div className="rounded-lg bg-background/55 px-3 py-2">
+                          <p className="text-muted-foreground">Odd do mercado</p>
+                          <p className="wide text-base font-bold text-foreground">{fmtOdd(d.odd)}</p>
+                        </div>
+                        <div className="rounded-lg bg-background/55 px-3 py-2">
+                          <p className="text-muted-foreground">Valor sobre a odd justa ({fmtOdd(d.odd_justa ?? null)})</p>
+                          <p className="wide text-base font-bold text-primary">
+                            {d.valor != null ? `+${Math.round(d.valor * 100)}%` : "–"}
+                          </p>
+                        </div>
+                      </>
+                    ) : (
+                      <>
+                        <div className="rounded-lg bg-background/55 px-3 py-2">
+                          <p className="text-muted-foreground">Odd na fonte</p>
+                          <p className="text-sm font-semibold text-foreground">não tem, confira na casa</p>
+                        </div>
+                        <div className="rounded-lg bg-background/55 px-3 py-2">
+                          <p className="text-muted-foreground">Só vale a partir de</p>
+                          <p className="wide text-base font-bold text-primary">{fmtOdd(d.odd_minima ?? null)}</p>
+                        </div>
+                      </>
+                    )}
+                  </div>
                   {d.motivos && d.motivos.length > 0 ? (
                     <ul className="mt-4 space-y-2 border-t border-border pt-3 text-sm leading-snug text-muted-foreground">
-                      {d.motivos.slice(0, -1).map((m, k) => (
+                      <li className="text-xs font-semibold text-foreground">Por que</li>
+                      {d.motivos.map((m, k) => (
                         <li key={k} className="flex gap-2.5">
                           <span aria-hidden="true" className="mt-[0.45rem] size-1 shrink-0 rounded-full bg-foreground/50" />
                           {m}
@@ -320,6 +357,37 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                       ))}
                     </ul>
                   ) : null}
+                  {d.riscos && d.riscos.length > 0 ? (
+                    <ul className="mt-3 space-y-2 text-sm leading-snug text-muted-foreground">
+                      <li className="text-xs font-semibold text-foreground">O que pode dar errado</li>
+                      {d.riscos.map((m, k) => (
+                        <li key={k} className="flex gap-2.5">
+                          <span aria-hidden="true" className="mt-[0.45rem] size-1 shrink-0 rounded-full bg-destructive" />
+                          {m}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    {(() => {
+                      const no = bilhete.some((b) => b.chave === chaveDica(jogo, d));
+                      return (
+                        <button
+                          type="button"
+                          aria-pressed={no}
+                          onClick={() => alternarNoBilhete(jogo, d)}
+                          className={cn(
+                            "inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold transition-colors",
+                            no ? "bg-foreground text-background" : "bg-primary text-primary-foreground",
+                          )}
+                        >
+                          {no ? <Check className="size-4" aria-hidden="true" /> : <Plus className="size-4" aria-hidden="true" />}
+                          {no ? "No bilhete" : "Adicionar ao bilhete"}
+                        </button>
+                      );
+                    })()}
+                    <BotaoCompartilhar texto={textoDica(jogo, d)} />
+                  </div>
                 </Panel>
               </li>
             ))}
@@ -361,11 +429,30 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
               <LinhaChance rotulo="Ambas marcam" valor={prob?.btts} />
             </BlocoMercado>
 
+            {prev.prob_1t ? (
+              <BlocoMercado titulo="1º tempo" esperado={fmtNum(prev.gols_1t_esperados)}>
+                <LinhaChance rotulo="Gol no 1º tempo" valor={prev.prob_1t.over05} />
+                <LinhaChance rotulo="Mais de 1,5 gols no 1º tempo" valor={prev.prob_1t.over15} />
+              </BlocoMercado>
+            ) : null}
+
             {prev.prob_escanteios ? (
               <BlocoMercado titulo="Escanteios" esperado={fmtNum(prev.escanteios_esperados)}>
                 <LinhaChance rotulo="Mais de 8,5" valor={prev.prob_escanteios.over85} />
                 <LinhaChance rotulo="Mais de 9,5" valor={prev.prob_escanteios.over95} />
                 <LinhaChance rotulo="Mais de 10,5" valor={prev.prob_escanteios.over105} />
+                {prev.prob_escanteios_times ? (
+                  <>
+                    <LinhaChance
+                      rotulo={`${nomeCasa}: mais de 4,5 (esperados ${fmtNum(prev.escanteios_mandante)})`}
+                      valor={prev.prob_escanteios_times.mandante_over45}
+                    />
+                    <LinhaChance
+                      rotulo={`${nomeFora}: mais de 3,5 (esperados ${fmtNum(prev.escanteios_visitante)})`}
+                      valor={prev.prob_escanteios_times.visitante_over35}
+                    />
+                  </>
+                ) : null}
               </BlocoMercado>
             ) : null}
 
@@ -374,6 +461,18 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                 <LinhaChance rotulo="Mais de 3,5" valor={prev.prob_cartoes.over35} />
                 <LinhaChance rotulo="Mais de 4,5" valor={prev.prob_cartoes.over45} />
                 <LinhaChance rotulo="Mais de 5,5" valor={prev.prob_cartoes.over55} />
+                {prev.prob_cartoes_times ? (
+                  <>
+                    <LinhaChance
+                      rotulo={`${nomeCasa}: mais de 1,5 (esperados ${fmtNum(prev.cartoes_mandante)})`}
+                      valor={prev.prob_cartoes_times.mandante_over15}
+                    />
+                    <LinhaChance
+                      rotulo={`${nomeFora}: mais de 1,5 (esperados ${fmtNum(prev.cartoes_visitante)})`}
+                      valor={prev.prob_cartoes_times.visitante_over15}
+                    />
+                  </>
+                ) : null}
               </BlocoMercado>
             ) : null}
           </div>
@@ -394,16 +493,58 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
             </span>
           </div>
         </div>
-        <LinhaEspelho rotulo="pontos" casa={casa?.pontos} fora={fora?.pontos} textoCasa={fmtInt(casa?.pontos)} textoFora={fmtInt(fora?.pontos)} />
-        <LinhaEspelho rotulo="gols pró" casa={casa?.gols_pro} fora={fora?.gols_pro} textoCasa={fmtNum(casa?.gols_pro)} textoFora={fmtNum(fora?.gols_pro)} />
-        <LinhaEspelho rotulo="gols contra" casa={casa?.gols_contra} fora={fora?.gols_contra} textoCasa={fmtNum(casa?.gols_contra)} textoFora={fmtNum(fora?.gols_contra)} />
-        <LinhaEspelho rotulo="escanteios a favor" casa={casa?.escanteios_pro} fora={fora?.escanteios_pro} textoCasa={fmtNum(casa?.escanteios_pro)} textoFora={fmtNum(fora?.escanteios_pro)} />
-        <LinhaEspelho rotulo="escanteios contra" casa={casa?.escanteios_contra} fora={fora?.escanteios_contra} textoCasa={fmtNum(casa?.escanteios_contra)} textoFora={fmtNum(fora?.escanteios_contra)} />
-        <LinhaEspelho rotulo="cartões" casa={casa?.cartoes} fora={fora?.cartoes} textoCasa={fmtNum(casa?.cartoes)} textoFora={fmtNum(fora?.cartoes)} />
-        <LinhaEspelho rotulo="chutes no gol" casa={casa?.chutes_no_gol} fora={fora?.chutes_no_gol} textoCasa={fmtNum(casa?.chutes_no_gol)} textoFora={fmtNum(fora?.chutes_no_gol)} />
-        <LinhaEspelho rotulo="mais de 2,5 gols" casa={casa?.over25_pct} fora={fora?.over25_pct} textoCasa={fmtPct(casa?.over25_pct)} textoFora={fmtPct(fora?.over25_pct)} />
-        <LinhaEspelho rotulo="ambas marcam" casa={casa?.btts_pct} fora={fora?.btts_pct} textoCasa={fmtPct(casa?.btts_pct)} textoFora={fmtPct(fora?.btts_pct)} />
-        <LinhaEspelho rotulo="sem sofrer gol" casa={casa?.sem_sofrer_pct} fora={fora?.sem_sofrer_pct} textoCasa={fmtPct(casa?.sem_sofrer_pct)} textoFora={fmtPct(fora?.sem_sofrer_pct)} />
+        <div role="tablist" aria-label="Tipo de comparação" className="my-2 grid grid-cols-4 rounded-lg bg-background/55 p-1 text-xs">
+          {(
+            [
+              ["geral", "Geral"],
+              ["ataque", "Ataque"],
+              ["defesa", "Defesa"],
+              ["disciplina", "Cartões"],
+            ] as const
+          ).map(([v, r]) => (
+            <button
+              key={v}
+              type="button"
+              role="tab"
+              aria-selected={aba === v}
+              onClick={() => setAba(v)}
+              className={cn(
+                "rounded-md py-1.5 transition-colors",
+                aba === v ? "bg-card font-semibold text-foreground" : "text-muted-foreground",
+              )}
+            >
+              {r}
+            </button>
+          ))}
+        </div>
+        {aba === "geral" ? (
+          <>
+            <LinhaEspelho rotulo="pontos" casa={casa?.pontos} fora={fora?.pontos} textoCasa={fmtInt(casa?.pontos)} textoFora={fmtInt(fora?.pontos)} />
+            <LinhaEspelho rotulo="mais de 2,5 gols" casa={casa?.over25_pct} fora={fora?.over25_pct} textoCasa={fmtPct(casa?.over25_pct)} textoFora={fmtPct(fora?.over25_pct)} />
+            <LinhaEspelho rotulo="ambas marcam" casa={casa?.btts_pct} fora={fora?.btts_pct} textoCasa={fmtPct(casa?.btts_pct)} textoFora={fmtPct(fora?.btts_pct)} />
+          </>
+        ) : null}
+        {aba === "ataque" ? (
+          <>
+            <LinhaEspelho rotulo="gols pró" casa={casa?.gols_pro} fora={fora?.gols_pro} textoCasa={fmtNum(casa?.gols_pro)} textoFora={fmtNum(fora?.gols_pro)} />
+            <LinhaEspelho rotulo="gols no 1º tempo" casa={casa?.gols_1t} fora={fora?.gols_1t} textoCasa={fmtNum(casa?.gols_1t)} textoFora={fmtNum(fora?.gols_1t)} />
+            <LinhaEspelho rotulo="chutes no gol" casa={casa?.chutes_no_gol} fora={fora?.chutes_no_gol} textoCasa={fmtNum(casa?.chutes_no_gol)} textoFora={fmtNum(fora?.chutes_no_gol)} />
+            <LinhaEspelho rotulo="escanteios a favor" casa={casa?.escanteios_pro} fora={fora?.escanteios_pro} textoCasa={fmtNum(casa?.escanteios_pro)} textoFora={fmtNum(fora?.escanteios_pro)} />
+          </>
+        ) : null}
+        {aba === "defesa" ? (
+          <>
+            <LinhaEspelho rotulo="gols contra" casa={casa?.gols_contra} fora={fora?.gols_contra} textoCasa={fmtNum(casa?.gols_contra)} textoFora={fmtNum(fora?.gols_contra)} />
+            <LinhaEspelho rotulo="sem sofrer gol" casa={casa?.sem_sofrer_pct} fora={fora?.sem_sofrer_pct} textoCasa={fmtPct(casa?.sem_sofrer_pct)} textoFora={fmtPct(fora?.sem_sofrer_pct)} />
+            <LinhaEspelho rotulo="escanteios contra" casa={casa?.escanteios_contra} fora={fora?.escanteios_contra} textoCasa={fmtNum(casa?.escanteios_contra)} textoFora={fmtNum(fora?.escanteios_contra)} />
+          </>
+        ) : null}
+        {aba === "disciplina" ? (
+          <>
+            <LinhaEspelho rotulo="cartões por jogo" casa={casa?.cartoes} fora={fora?.cartoes} textoCasa={fmtNum(casa?.cartoes)} textoFora={fmtNum(fora?.cartoes)} />
+            <LinhaEspelho rotulo="cartões esperados hoje" casa={prev?.cartoes_mandante} fora={prev?.cartoes_visitante} textoCasa={fmtNum(prev?.cartoes_mandante)} textoFora={fmtNum(prev?.cartoes_visitante)} />
+          </>
+        ) : null}
         <p className="mt-2 text-xs text-muted-foreground">Médias por jogo nesta temporada.</p>
       </Section>
 

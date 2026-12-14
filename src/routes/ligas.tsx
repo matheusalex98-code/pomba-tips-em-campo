@@ -34,12 +34,16 @@ function LigasPage() {
   }
   const ligas = data.ligas ?? [];
   if (ligas.length === 0) return <EmptyState>Nenhuma liga disponível agora.</EmptyState>;
-  const liga = ligas.find((l) => l.codigo === escolhida) ?? ligas[0]!;
+  // Sem escolha, abre a liga com mais jogos nos próximos dias.
+  const jogosPorLiga = new Map<string, number>();
+  for (const j of data.jogos ?? []) jogosPorLiga.set(j.liga ?? "", (jogosPorLiga.get(j.liga ?? "") ?? 0) + 1);
+  const padrao = [...ligas].sort((a, b) => (jogosPorLiga.get(b.codigo) ?? 0) - (jogosPorLiga.get(a.codigo) ?? 0))[0]!;
+  const liga = ligas.find((l) => l.codigo === escolhida) ?? padrao;
   const m = liga.medias;
   const tabela = liga.classificacao ?? [];
 
   return (
-    <div className="pt-3">
+    <div className="mx-auto max-w-2xl pt-3">
       <div role="tablist" aria-label="Escolher a liga" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4">
         {ligas.map((l) => {
           const on = l.codigo === liga.codigo;
@@ -58,6 +62,11 @@ function LigasPage() {
               )}
             >
               {l.nome ?? l.codigo}
+              {jogosPorLiga.get(l.codigo) ? (
+                <span className={cn("ml-1.5 text-xs", on ? "text-primary" : "text-muted-foreground/80")}>
+                  {jogosPorLiga.get(l.codigo)}
+                </span>
+              ) : null}
             </button>
           );
         })}
@@ -69,6 +78,7 @@ function LigasPage() {
       <p className="mt-2 px-1 text-sm text-muted-foreground">
         {liga.pais ? `${liga.pais}, ` : ""}temporada {data.temporada ?? "atual"},{" "}
         {fmtInt(liga.jogos_disputados)} jogos disputados
+        {m?.gols_1t_pct != null ? `, ${fmtPct(m.gols_1t_pct)} dos gols no 1º tempo` : ""}
       </p>
 
       <Panel className="mt-5 grid grid-cols-3 gap-x-4 gap-y-6 p-5">

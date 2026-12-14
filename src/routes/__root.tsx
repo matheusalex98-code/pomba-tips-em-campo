@@ -83,6 +83,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
       { name: "theme-color", content: "#0F3B2C" },
+      { name: "apple-mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-title", content: "PombaTips" },
+      { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
       { title: "Painel PombaTips" },
       { name: "description", content: "Jogos das grandes ligas europeias com tendências e dicas estatísticas de aposta." },
       { name: "author", content: "Lovable" },
@@ -98,6 +101,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/icon.svg", type: "image/svg+xml" },
+      { rel: "manifest", href: "/manifest.webmanifest" },
+      { rel: "apple-touch-icon", href: "/icon-192.png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
@@ -132,7 +138,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col pb-24">
+      <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col pb-24 lg:max-w-5xl">
         <TopBar />
         <main className="flex-1 px-4 pb-4">
           <Outlet />

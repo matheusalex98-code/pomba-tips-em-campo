@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, Search } from "lucide-react";
 import type { ReactNode } from "react";
 
 import {
@@ -14,7 +14,6 @@ import {
 import {
   agruparJogos,
   diaMes,
-  ehAlta,
   filtrarJogos,
   fmtOdd,
   fmtPosicao,
@@ -24,6 +23,8 @@ import {
   painelQueryOptions,
   rotuloDia,
   somarDias,
+  tempoAte,
+  type Dica,
   type Jogo,
   type TimeInfo,
 } from "@/lib/painel";
@@ -34,6 +35,8 @@ interface JogosSearch {
   liga?: string;
   dica?: boolean;
   alta?: boolean;
+  mercado?: string;
+  q?: string;
 }
 
 interface Filtros {
@@ -41,6 +44,8 @@ interface Filtros {
   liga: string | null;
   dica: boolean;
   alta: boolean;
+  mercado: string | null;
+  q: string | null;
 }
 
 function paraSearch(f: Filtros): JogosSearch {
@@ -49,8 +54,18 @@ function paraSearch(f: Filtros): JogosSearch {
     ...(f.liga ? { liga: f.liga } : {}),
     ...(f.dica ? { dica: true } : {}),
     ...(f.alta ? { alta: true } : {}),
+    ...(f.mercado ? { mercado: f.mercado } : {}),
+    ...(f.q ? { q: f.q } : {}),
   };
 }
+
+const FAMILIAS = [
+  { valor: "gols", rotulo: "Gols" },
+  { valor: "1º tempo", rotulo: "1º tempo" },
+  { valor: "resultado", rotulo: "Resultado" },
+  { valor: "escanteios", rotulo: "Escanteios" },
+  { valor: "cartões", rotulo: "Cartões" },
+];
 
 const ligado = (v: unknown) => v === true || v === "true";
 const texto = (v: unknown) => (typeof v === "string" && v !== "" ? v : null);
@@ -64,6 +79,8 @@ export const Route = createFileRoute("/")({
       liga: texto(search["liga"]),
       dica: ligado(search["dica"]),
       alta: ligado(search["alta"]),
+      mercado: texto(search["mercado"]),
+      q: texto(search["q"]),
     }),
   head: () => ({
     meta: [
@@ -194,19 +211,19 @@ function Segmentado({ modo, onChange }: { modo: Modo; onChange: (m: Modo) => voi
   );
 }
 
-/** A dica mais forte do recorte atual, num cartão amarelo. */
+/** Odd da dica ou, sem odd na fonte, a odd mínima que a casa precisa pagar. */
+function textoOdd(d: Dica): string {
+  return d.odd != null ? `odd ${fmtOdd(d.odd)}` : `sem odd, mín. ${fmtOdd(d.odd_minima ?? null)}`;
+}
+
+/** A dica mais forte do recorte atual (maior pontuação: valor da odd + vantagem sobre a liga). */
 function DicaDoDia({ jogos, titulo }: { jogos: Jogo[]; titulo: string }) {
-  let melhor: { jogo: Jogo; dica: NonNullable<Jogo["dicas"]>[number] } | null = null;
+  let melhor: { jogo: Jogo; dica: Dica } | null = null;
   for (const jogo of jogos) {
     const d = ordenarDicas(jogo.dicas)[0];
     if (!d) continue;
-    if (
-      !melhor ||
-      Number(ehAlta(d)) - Number(ehAlta(melhor.dica)) > 0 ||
-      (ehAlta(d) === ehAlta(melhor.dica) && (d.prob ?? 0) > (melhor.dica.prob ?? 0))
-    ) {
-      melhor = { jogo, dica: d };
-    }
+    const nota = (x: Dica) => x.pontuacao ?? x.prob ?? 0;
+    if (!melhor || nota(d) > nota(melhor.dica)) melhor = { jogo, dica: d };
   }
   if (!melhor) return null;
   const { jogo, dica } = melhor;
@@ -226,11 +243,34 @@ function DicaDoDia({ jogos, titulo }: { jogos: Jogo[]; titulo: string }) {
           {jogo.mandante} x {jogo.visitante}
         </span>
         <span className="shrink-0 text-primary-foreground/75">
-          {jogo.hora}
-          {dica.odd != null ? `, odd ${fmtOdd(dica.odd)}` : ""}
+          {jogo.hora}, {textoOdd(dica)}
         </span>
       </div>
     </Link>
+  );
+}
+
+function ComoLer() {
+  return (
+    <details className="group mt-4 rounded-xl bg-card px-4 py-3 text-sm">
+      <summary className="cursor-pointer list-none text-muted-foreground marker:hidden">
+        <span className="text-foreground">Como ler o painel</span>
+        <span className="ml-1 group-open:hidden">(toque para abrir)</span>
+      </summary>
+      <ul className="mt-3 space-y-2.5 text-muted-foreground">
+        <li className="flex items-center gap-2.5">
+          <CardMarker confianca="alta" /> Cartão cheio: confiança alta. <CardMarker confianca="média" /> Contorno: média.
+        </li>
+        <li className="flex items-center gap-2.5">
+          <FormDots forma="VED" /> Últimos 5 jogos, o mais recente à direita: cheio vitória, contorno empate, vermelho derrota.
+        </li>
+        <li>Siglas como JUV e MON são abreviações dos times, como no placar da TV.</li>
+        <li>
+          A porcentagem é a chance estimada. Com odd, a dica só aparece se a odd for 1,50 ou mais e pagar acima da chance.
+          Sem odd na fonte, mostramos a odd mínima que a casa precisa pagar para valer a pena.
+        </li>
+      </ul>
+    </details>
   );
 }
 
@@ -260,7 +300,14 @@ function LinhaJogo({ jogo }: { jogo: Jogo }) {
       className="block px-4 py-3.5 transition-colors hover:bg-foreground/[0.03]"
     >
       <div className="mb-2.5 flex items-center justify-between">
-        <span className="wide text-sm font-bold text-foreground">{jogo.hora ?? "–"}</span>
+        <span className="wide text-sm font-bold text-foreground">
+          {jogo.hora ?? "–"}
+          {tempoAte(jogo.data, jogo.hora) ? (
+            <span className="ml-2 font-sans text-xs font-normal text-primary" style={{ fontStretch: "100%" }}>
+              {tempoAte(jogo.data, jogo.hora)}
+            </span>
+          ) : null}
+        </span>
         <span className="inline-flex items-center gap-0.5 text-xs text-muted-foreground">
           Ver jogo
           <ChevronRight className="size-3.5" aria-hidden="true" />
@@ -275,11 +322,10 @@ function LinhaJogo({ jogo }: { jogo: Jogo }) {
           <CardMarker confianca={melhor.confianca} />
           <span className="min-w-0 flex-1">
             <span className="block text-sm font-medium leading-snug text-foreground">{melhor.mercado ?? "Dica"}</span>
-            {extras > 0 ? (
-              <span className="block text-xs text-muted-foreground">
-                mais {extras} {extras === 1 ? "dica" : "dicas"} no jogo
-              </span>
-            ) : null}
+            <span className="block text-xs text-muted-foreground">
+              {textoOdd(melhor)}
+              {extras > 0 ? `, mais ${extras} ${extras === 1 ? "dica" : "dicas"}` : ""}
+            </span>
           </span>
           <span className="wide shrink-0 text-lg font-extrabold text-primary">{fmtProb(melhor.prob)}</span>
         </div>
@@ -306,6 +352,8 @@ function JogosPage() {
     liga: search.liga ?? null,
     dica: search.dica ?? false,
     alta: search.alta ?? false,
+    mercado: search.mercado ?? null,
+    q: search.q ?? null,
   };
   const aplicar = (mudanca: Partial<Filtros>) =>
     void navigate({
@@ -334,9 +382,11 @@ function JogosPage() {
     liga: filtros.liga,
     soComDica: filtros.dica,
     soAlta: filtros.alta,
+    familia: filtros.mercado,
+    busca: filtros.q,
   });
   const grupos = agruparJogos(visiveis);
-  const temFiltro = filtros.dia || filtros.liga || filtros.dica || filtros.alta;
+  const temFiltro = filtros.dia || filtros.liga || filtros.dica || filtros.alta || filtros.mercado || filtros.q;
   const totalDicas = visiveis.reduce((n, j) => n + (j.dicas?.length ?? 0), 0);
   const tituloDestaque =
     filtros.dia === hoje
@@ -364,12 +414,34 @@ function JogosPage() {
       </Rolagem>
 
       <DicaDoDia jogos={visiveis} titulo={tituloDestaque} />
+      <ComoLer />
 
       <div className="mt-6 space-y-3">
         <Segmentado
           modo={modo}
           onChange={(m) => aplicar({ dica: m === "dica", alta: m === "alta" })}
         />
+        <label className="flex items-center gap-2 rounded-xl bg-card px-3 py-2.5">
+          <Search className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+          <span className="sr-only">Buscar time</span>
+          <input
+            type="search"
+            value={filtros.q ?? ""}
+            onChange={(e) => aplicar({ q: e.target.value || null })}
+            placeholder="Buscar time"
+            className="min-w-0 flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-foreground focus:outline-none"
+          />
+        </label>
+        <Rolagem rotulo="Escolher o mercado">
+          <Chip ativo={!filtros.mercado} onClick={() => aplicar({ mercado: null })}>
+            Todos os mercados
+          </Chip>
+          {FAMILIAS.map((f) => (
+            <Chip key={f.valor} ativo={filtros.mercado === f.valor} onClick={() => aplicar({ mercado: f.valor })}>
+              {f.rotulo}
+            </Chip>
+          ))}
+        </Rolagem>
         <Rolagem rotulo="Escolher a liga">
           <Chip ativo={!filtros.liga} onClick={() => aplicar({ liga: null })} contagem={doDia.length}>
             Todas
@@ -401,7 +473,7 @@ function JogosPage() {
           {temFiltro ? (
             <button
               type="button"
-              onClick={() => aplicar({ dia: null, liga: null, dica: false, alta: false })}
+              onClick={() => aplicar({ dia: null, liga: null, dica: false, alta: false, mercado: null, q: null })}
               className="mt-3 text-sm font-semibold text-primary underline-offset-4 hover:underline"
             >
               Limpar filtros
@@ -419,7 +491,7 @@ function JogosPage() {
                 <span className="ml-2 text-base font-medium text-muted-foreground">{diaMes(dia.data)}</span>
               ) : null}
             </h2>
-            <div className="mt-3 space-y-4">
+            <div className="mt-3 grid items-start gap-4 lg:grid-cols-2">
               {dia.ligas.map((liga) => (
                 <Panel key={liga.codigo} className="overflow-hidden">
                   <div className="flex items-baseline justify-between gap-3 border-b border-border px-4 py-3">

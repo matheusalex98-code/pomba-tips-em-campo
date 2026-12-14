@@ -2,7 +2,16 @@ import { useQuery } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
 
 import { EmptyState, ErrorState, LoadingState, Meter, Panel } from "@/components/painel/ui";
-import { fmtInt, fmtProb, painelQueryOptions } from "@/lib/painel";
+import {
+  dataCompleta,
+  diaMes,
+  fmtInt,
+  fmtOdd,
+  fmtProb,
+  fmtRoi,
+  fmtUnidades,
+  painelQueryOptions,
+} from "@/lib/painel";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/desempenho")({
@@ -11,12 +20,12 @@ export const Route = createFileRoute("/desempenho")({
       { title: "Acertos das dicas — PombaTips" },
       {
         name: "description",
-        content: "Taxa de acerto das dicas no teste da temporada, no geral e por mercado.",
+        content: "Dicas publicadas com green e red, lucro em unidades e o teste da temporada por mercado.",
       },
       { property: "og:title", content: "Acertos das dicas — PombaTips" },
       {
         property: "og:description",
-        content: "Taxa de acerto das dicas no teste da temporada, no geral e por mercado.",
+        content: "Dicas publicadas com green e red, lucro em unidades e o teste da temporada por mercado.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -25,73 +34,133 @@ export const Route = createFileRoute("/desempenho")({
   component: DesempenhoPage,
 });
 
+function Numero({ valor, rotulo, destaque = false }: { valor: string; rotulo: string; destaque?: boolean }) {
+  return (
+    <div className="min-w-0">
+      <div className={cn("wide text-2xl font-extrabold leading-none", destaque ? "text-primary" : "text-foreground")}>
+        {valor}
+      </div>
+      <div className="mt-1.5 text-xs leading-snug text-muted-foreground">{rotulo}</div>
+    </div>
+  );
+}
+
 function DesempenhoPage() {
   const { data, isPending, refetch } = useQuery(painelQueryOptions);
   if (!data) {
     return isPending ? <LoadingState /> : <ErrorState onRetry={() => void refetch()} />;
   }
+  const h = data.historico;
   const d = data.desempenho;
-  if (!d) return <EmptyState>O teste das dicas ainda não foi calculado.</EmptyState>;
-
-  const desligados = new Set(d.mercados_desligados ?? []);
-  const mercados = d.por_mercado ?? [];
-  const ativos = mercados.filter((m) => !(m.ativo === false || (m.mercado_id != null && desligados.has(m.mercado_id))));
+  const desligados = new Set(d?.mercados_desligados ?? []);
+  const mercados = d?.por_mercado ?? [];
+  const ativos = mercados.filter((m) => m.ativo !== false && !(m.mercado_id != null && desligados.has(m.mercado_id)));
   const inativos = mercados.filter((m) => !ativos.includes(m));
 
   return (
-    <div className="pt-4">
-      <Panel className="p-5">
-      <p className="text-sm text-muted-foreground">Acerto das dicas na temporada</p>
-      <p className="wide mt-1 text-7xl font-extrabold leading-none tracking-tight text-primary">
-        {fmtProb(d.taxa)}
-      </p>
-      <p className="mt-3 text-sm text-foreground">
-        {fmtInt(d.acertos)} acertos em {fmtInt(d.dicas)} dicas
-      </p>
-      {d.descricao ? (
-        <p className="mt-3 max-w-prose text-sm leading-relaxed text-muted-foreground">{d.descricao}</p>
-      ) : null}
-      </Panel>
-
-      <h2 className="mt-8 px-1 text-base font-semibold text-foreground">Por mercado</h2>
+    <div className="mx-auto max-w-2xl pt-4">
+      <h1 className="px-1 text-base font-semibold text-foreground">Dicas publicadas</h1>
       <p className="mt-1 px-1 text-xs text-muted-foreground">
-        A barra é o acerto real. O risco branco é a chance que o modelo previa em média: barra
-        passando do risco quer dizer que o modelo foi conservador.
+        Cada dica fica registrada antes do jogo e é conferida quando o resultado sai.
+        {h?.inicio ? ` Registro desde ${dataCompleta(h.inicio)}.` : ""}
       </p>
-      {mercados.length === 0 ? (
-        <EmptyState>Sem dados por mercado.</EmptyState>
-      ) : (
-        <Panel className="mt-3 px-4">
-        <ul className="divide-y divide-border">
-          {[...ativos, ...inativos].map((m, i) => {
-            const off = inativos.includes(m);
-            return (
-              <li key={m.mercado_id ?? m.mercado ?? i} className="py-3">
-                <div className="flex items-baseline gap-3">
-                  <span className={cn("min-w-0 flex-1 text-sm", off ? "text-muted-foreground" : "text-foreground")}>
-                    {m.mercado ?? "–"}
-                    {off ? <span className="ml-2 text-xs">desligado</span> : null}
-                  </span>
-                  <span
-                    className={cn(
-                      "wide shrink-0 text-base font-bold",
-                      off ? "text-muted-foreground" : "text-foreground",
-                    )}
-                  >
-                    {fmtProb(m.taxa)}
-                  </span>
-                </div>
-                <div className="mt-2">
-                  <Meter value={m.taxa} destaque={!off} marca={m.chance_media_prevista} />
-                </div>
-                <p className="mt-1.5 text-xs text-muted-foreground">
-                  {fmtInt(m.acertos)} de {fmtInt(m.dicas)} dicas, previsto {fmtProb(m.chance_media_prevista)}
-                </p>
-              </li>
-            );
-          })}
-        </ul>
+      {!h || !h.publicadas ? (
+        <Panel className="mt-3 p-5 text-sm text-muted-foreground">
+          Ainda não há dicas registradas. Elas aparecem aqui a partir da próxima atualização.
         </Panel>
+      ) : (
+        <>
+          <Panel className="mt-3 grid grid-cols-3 gap-4 p-5">
+            <Numero valor={fmtProb(h.taxa)} rotulo={`acerto em ${fmtInt(h.fechadas)} conferidas`} destaque />
+            <Numero valor={`${fmtInt(h.greens)}/${fmtInt(h.reds)}`} rotulo="greens e reds" />
+            <Numero valor={fmtInt(h.pendentes)} rotulo="aguardando o jogo" />
+            <Numero valor={fmtUnidades(h.lucro_unidades)} rotulo={`lucro em ${fmtInt(h.com_odd)} dicas com odd`} />
+            <Numero valor={fmtRoi(h.roi)} rotulo="retorno sobre o apostado" />
+            <Numero valor={fmtInt(h.publicadas)} rotulo="dicas publicadas" />
+          </Panel>
+          {h.ultimas && h.ultimas.length > 0 ? (
+            <Panel className="mt-3 px-4">
+              <ul className="divide-y divide-border">
+                {h.ultimas.slice(0, 30).map((u, i) => (
+                  <li key={i} className="flex items-center gap-3 py-3">
+                    <span
+                      className={cn(
+                        "w-14 shrink-0 rounded-md py-1 text-center text-[11px] font-bold",
+                        u.resultado === "green" && "bg-foreground text-background",
+                        u.resultado === "red" && "bg-destructive text-destructive-foreground",
+                        (u.resultado == null || u.resultado === "sem dado") && "border border-border text-muted-foreground",
+                      )}
+                    >
+                      {u.resultado === "green" ? "GREEN" : u.resultado === "red" ? "RED" : u.resultado ?? "aguarda"}
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <p className="truncate text-sm font-medium text-foreground">{u.mercado}</p>
+                      <p className="truncate text-xs text-muted-foreground">
+                        {u.mandante} {u.placar ?? "x"} {u.visitante}, {diaMes(u.data)}
+                      </p>
+                    </div>
+                    <div className="shrink-0 text-right text-xs text-muted-foreground">
+                      <p className="wide text-sm font-bold text-foreground">{fmtProb(u.prob)}</p>
+                      {u.odd != null ? <p>odd {fmtOdd(u.odd)}</p> : <p>sem odd</p>}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </Panel>
+          ) : null}
+        </>
+      )}
+
+      <h2 className="mt-9 px-1 text-base font-semibold text-foreground">Teste da temporada</h2>
+      {!d ? (
+        <EmptyState>O teste das dicas ainda não foi calculado.</EmptyState>
+      ) : (
+        <>
+          <Panel className="mt-3 p-5">
+            <div className="grid grid-cols-3 gap-4">
+              <Numero valor={fmtProb(d.taxa)} rotulo={`acerto em ${fmtInt(d.dicas)} dicas`} destaque />
+              <Numero valor={fmtUnidades(d.lucro_unidades)} rotulo={`lucro em ${fmtInt(d.com_odd)} dicas com odd`} />
+              <Numero valor={fmtRoi(d.roi)} rotulo="retorno" />
+            </div>
+            {d.descricao ? <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{d.descricao}</p> : null}
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Acertar muito não quer dizer lucrar: com odd baixa, um acerto de 70% ainda pode perder dinheiro. Por isso o
+              lucro aparece separado. Mercados sem odd na fonte entram só na taxa de acerto.
+            </p>
+          </Panel>
+
+          <h3 className="mt-6 px-1 text-sm font-semibold text-foreground">Por mercado</h3>
+          <p className="mt-1 px-1 text-xs text-muted-foreground">
+            A barra é o acerto real. O risco branco é a chance que o modelo previa em média.
+          </p>
+          <Panel className="mt-3 px-4">
+            <ul className="divide-y divide-border">
+              {[...ativos, ...inativos].map((m, i) => {
+                const off = inativos.includes(m);
+                return (
+                  <li key={m.mercado_id ?? m.mercado ?? i} className="py-3">
+                    <div className="flex items-baseline gap-3">
+                      <span className={cn("min-w-0 flex-1 text-sm", off ? "text-muted-foreground" : "text-foreground")}>
+                        {m.mercado ?? "–"}
+                        {off ? <span className="ml-2 text-xs">desligado</span> : null}
+                      </span>
+                      <span className={cn("wide shrink-0 text-base font-bold", off ? "text-muted-foreground" : "text-foreground")}>
+                        {fmtProb(m.taxa)}
+                      </span>
+                    </div>
+                    <div className="mt-2">
+                      <Meter value={m.taxa} destaque={!off} marca={m.chance_media_prevista} />
+                    </div>
+                    <p className="mt-1.5 text-xs text-muted-foreground">
+                      {fmtInt(m.acertos)} de {fmtInt(m.dicas)}, previsto {fmtProb(m.chance_media_prevista)}
+                      {m.com_odd ? `, retorno ${fmtRoi(m.roi)} (${fmtUnidades(m.lucro_unidades)})` : ", sem odd na fonte"}
+                    </p>
+                  </li>
+                );
+              })}
+            </ul>
+          </Panel>
+        </>
       )}
     </div>
   );

@@ -13,6 +13,7 @@ export interface Medias {
   over25_pct?: Num;
   btts_pct?: Num;
   mandante_vence_pct?: Num;
+  gols_1t_pct?: Num;
 }
 
 export interface LinhaClassificacao {
@@ -42,6 +43,11 @@ export interface Dica {
   valor?: Num;
   confianca?: Txt;
   motivos?: string[] | null;
+  riscos?: string[] | null;
+  odd_justa?: Num;
+  odd_minima?: Num;
+  sem_odd?: boolean | null;
+  pontuacao?: Num;
 }
 
 export interface TimeInfo {
@@ -63,6 +69,7 @@ export interface TimeInfo {
   over25_pct?: Num;
   btts_pct?: Num;
   sem_sofrer_pct?: Num;
+  gols_1t?: Num;
 }
 
 export interface Previsao {
@@ -81,6 +88,14 @@ export interface Previsao {
   prob_escanteios?: { over85?: Num; over95?: Num; over105?: Num } | null;
   cartoes_esperados?: Num;
   prob_cartoes?: { over35?: Num; over45?: Num; over55?: Num } | null;
+  gols_1t_esperados?: Num;
+  prob_1t?: { over05?: Num; over15?: Num } | null;
+  escanteios_mandante?: Num;
+  escanteios_visitante?: Num;
+  prob_escanteios_times?: { mandante_over45?: Num; visitante_over35?: Num } | null;
+  cartoes_mandante?: Num;
+  cartoes_visitante?: Num;
+  prob_cartoes_times?: { mandante_over15?: Num; visitante_over15?: Num } | null;
 }
 
 export interface ArbitroInfo {
@@ -129,6 +144,9 @@ export interface MercadoDesempenho {
   taxa?: Num;
   chance_media_prevista?: Num;
   ativo?: boolean | null;
+  com_odd?: Num;
+  lucro_unidades?: Num;
+  roi?: Num;
 }
 
 export interface Desempenho {
@@ -138,6 +156,38 @@ export interface Desempenho {
   descricao?: Txt;
   mercados_desligados?: string[] | null;
   por_mercado?: MercadoDesempenho[] | null;
+  com_odd?: Num;
+  lucro_unidades?: Num;
+  roi?: Num;
+}
+
+export interface DicaPublicada {
+  data?: Txt;
+  hora?: Txt;
+  liga_nome?: Txt;
+  mandante?: Txt;
+  visitante?: Txt;
+  mercado?: Txt;
+  prob?: Num;
+  odd?: Num;
+  confianca?: Txt;
+  resultado?: Txt;
+  placar?: Txt;
+}
+
+export interface Historico {
+  inicio?: Txt;
+  publicadas?: Num;
+  fechadas?: Num;
+  pendentes?: Num;
+  greens?: Num;
+  reds?: Num;
+  taxa?: Num;
+  com_odd?: Num;
+  lucro_unidades?: Num;
+  roi?: Num;
+  por_mercado?: { mercado?: Txt; dicas?: Num; greens?: Num; taxa?: Num }[] | null;
+  ultimas?: DicaPublicada[] | null;
 }
 
 export interface Painel {
@@ -148,6 +198,10 @@ export interface Painel {
   ligas?: Liga[] | null;
   jogos?: Jogo[] | null;
   desempenho?: Desempenho | null;
+  historico?: Historico | null;
+  dados_ate?: Txt;
+  odd_minima?: Num;
+  xg_jogos?: Num;
 }
 
 export const DEZ_MINUTOS = 10 * 60 * 1000;
@@ -277,11 +331,91 @@ export function ehAlta(dica: Dica): boolean {
   return (dica.confianca ?? "").toLowerCase() === "alta";
 }
 
-/** Melhor dica primeiro: confiança alta antes de média, depois a maior chance. */
+/**
+ * Melhor dica primeiro. Com `pontuacao` (valor da odd + vantagem sobre a liga, calculada nos dados),
+ * ordena por ela; sem pontuação, confiança alta antes de média e depois a maior chance.
+ */
 export function ordenarDicas(dicas: Dica[] | null | undefined): Dica[] {
-  return [...(dicas ?? [])].sort(
-    (a, b) => Number(ehAlta(b)) - Number(ehAlta(a)) || (b.prob ?? 0) - (a.prob ?? 0),
-  );
+  const lista = [...(dicas ?? [])];
+  if (lista.some((d) => ehNumero(d.pontuacao))) {
+    return lista.sort((a, b) => (b.pontuacao ?? -Infinity) - (a.pontuacao ?? -Infinity));
+  }
+  return lista.sort((a, b) => Number(ehAlta(b)) - Number(ehAlta(a)) || (b.prob ?? 0) - (a.prob ?? 0));
+}
+
+/** "+3,2 u" / "−1,0 u" */
+export function fmtUnidades(v: number | null | undefined): string {
+  if (!ehNumero(v)) return VAZIO;
+  const t = Math.abs(v).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  return `${v > 0 ? "+" : v < 0 ? "−" : ""}${t} u`;
+}
+
+/** Retorno sobre o apostado: 0.123 -> "+12%" */
+export function fmtRoi(v: number | null | undefined): string {
+  if (!ehNumero(v)) return VAZIO;
+  const p = Math.round(v * 100);
+  return `${p > 0 ? "+" : p < 0 ? "−" : ""}${Math.abs(p)}%`;
+}
+
+function semAcento(t: string): string {
+  return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
+/** Quanto falta para o jogo: "em 40 min", "em 3 h"; null se já começou ou falta mais de 1 dia. */
+export function tempoAte(data: string | null | undefined, hora: string | null | undefined, agora: Date = new Date()): string | null {
+  if (!data || !hora) return null;
+  const inicio = new Date(`${data}T${hora}:00-03:00`);
+  if (Number.isNaN(inicio.getTime())) return null;
+  const min = Math.round((inicio.getTime() - agora.getTime()) / 60000);
+  if (min <= 0) return "começou";
+  if (min < 60) return `em ${min} min`;
+  if (min < 24 * 60) return `em ${Math.floor(min / 60)} h`;
+  return null;
+}
+
+/** Dados velhos: gerados há mais de `horas`. */
+export function dadosVelhos(geradoEm: string | null | undefined, agora: Date = new Date(), horas = 36): boolean {
+  if (!geradoEm) return false;
+  const t = new Date(geradoEm).getTime();
+  return !Number.isNaN(t) && agora.getTime() - t > horas * 3600 * 1000;
+}
+
+export interface ItemBilhete {
+  chave: string;
+  jogo_id: string;
+  mandante: string;
+  visitante: string;
+  data: string;
+  hora: string;
+  mercado: string;
+  prob: number | null;
+  odd: number | null;
+  odd_minima: number | null;
+}
+
+/** Múltipla: chance e odd combinadas. A odd só sai quando todas as seleções têm odd. */
+export function combinarBilhete(itens: ItemBilhete[]): {
+  prob: number | null;
+  odd: number | null;
+  mesmoJogo: boolean;
+} {
+  if (itens.length === 0) return { prob: null, odd: null, mesmoJogo: false };
+  const prob = itens.every((i) => ehNumero(i.prob)) ? itens.reduce((p, i) => p * (i.prob ?? 1), 1) : null;
+  const odd = itens.every((i) => ehNumero(i.odd)) ? itens.reduce((p, i) => p * (i.odd ?? 1), 1) : null;
+  const ids = itens.map((i) => i.jogo_id);
+  return { prob, odd, mesmoJogo: new Set(ids).size !== ids.length };
+}
+
+/** Texto pronto para colar no Telegram/WhatsApp. */
+export function textoDica(jogo: Jogo, dica: Dica): string {
+  const odd = ehNumero(dica.odd) ? `Odd ${fmtOdd(dica.odd)}` : `Odd mínima ${fmtOdd(dica.odd_minima ?? null)}`;
+  return [
+    `⚽ ${jogo.mandante ?? ""} x ${jogo.visitante ?? ""}`,
+    `🏆 ${jogo.liga_nome ?? ""}, ${diaMes(jogo.data)} às ${jogo.hora ?? ""}`,
+    `🎯 ${dica.mercado ?? ""}`,
+    `📊 Chance ${fmtProb(dica.prob)}, ${odd}`,
+    "PombaTips. +18, aposte com responsabilidade.",
+  ].join("\n");
 }
 
 export interface FiltrosJogos {
@@ -289,6 +423,10 @@ export interface FiltrosJogos {
   liga?: string | null;
   soComDica?: boolean;
   soAlta?: boolean;
+  /** só jogos com alguma dica desta família (gols, escanteios, cartões...) */
+  familia?: string | null;
+  /** parte do nome de um dos times, sem diferenciar acento ou maiúscula */
+  busca?: string | null;
 }
 
 export function filtrarJogos(jogos: Jogo[] | null | undefined, f: FiltrosJogos): Jogo[] {
@@ -298,6 +436,11 @@ export function filtrarJogos(jogos: Jogo[] | null | undefined, f: FiltrosJogos):
     if (f.liga && j.liga !== f.liga) return false;
     if (f.soComDica && dicas.length === 0) return false;
     if (f.soAlta && !dicas.some(ehAlta)) return false;
+    if (f.familia && !dicas.some((d) => (d.familia ?? "").startsWith(f.familia ?? ""))) return false;
+    if (f.busca) {
+      const q = semAcento(f.busca.trim());
+      if (q && !semAcento(`${j.mandante ?? ""} ${j.visitante ?? ""}`).includes(q)) return false;
+    }
     return true;
   });
 }
