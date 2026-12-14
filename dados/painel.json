@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T03:50-03:00",
+ "gerado_em": "2026-12-14T17:20-03:00",
  "dados_ate": "2026-12-09",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -1247,7 +1247,7 @@
    "hora": "14:30",
    "mandante": "Atalanta",
    "visitante": "Genoa",
-   "arbitro": null,
+   "arbitro": "Luca Pairetto",
    "odds": {
     "casa": 1.79,
     "empate": 3.81,
@@ -1352,7 +1352,13 @@
     "btts_pct": 33,
     "sem_sofrer_pct": 17
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Luca Pairetto",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.8,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-05-02",
@@ -1433,7 +1439,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Luca Pairetto com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -1457,7 +1463,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Luca Pairetto com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -1598,7 +1604,7 @@
    "hora": "16:45",
    "mandante": "Juventus",
    "visitante": "Monza",
-   "arbitro": null,
+   "arbitro": "Matteo Marchetti",
    "odds": {
     "casa": 1.41,
     "empate": 4.73,
@@ -1703,7 +1709,13 @@
     "btts_pct": 86,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Matteo Marchetti",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.8,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2025-04-27",
@@ -1768,7 +1780,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Matteo Marchetti com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -2239,7 +2251,7 @@
    "hora": "17:00",
    "mandante": "Espanol",
    "visitante": "Celta",
-   "arbitro": null,
+   "arbitro": "César Soto Grado",
    "odds": {
     "casa": 2.55,
     "empate": 3.15,
@@ -2344,7 +2356,13 @@
     "btts_pct": 43,
     "sem_sofrer_pct": 43
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "César Soto Grado",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.7,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-02-14",
@@ -2449,7 +2467,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,65 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro César Soto Grado com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -2473,7 +2491,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro César Soto Grado com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -2590,7 +2608,7 @@
    "hora": "17:15",
    "mandante": "Benfica",
    "visitante": "Sp Braga",
-   "arbitro": null,
+   "arbitro": "David Silva",
    "odds": {
     "casa": 1.44,
     "empate": 4.48,
@@ -2695,7 +2713,13 @@
     "btts_pct": 57,
     "sem_sofrer_pct": 29
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "David Silva",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 5.1,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-05-11",
@@ -2776,7 +2800,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,57 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro David Silva com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -3720,50 +3744,5 @@
    }
   ]
  },
- "bilhete_do_dia": {
-  "data": "2026-12-14",
-  "itens": [
-   {
-    "jogo_id": "I1-2026-12-14-Atalanta-Genoa",
-    "mercado_id": "gols_1t|under|1.5",
-    "mandante": "Atalanta",
-    "visitante": "Genoa",
-    "liga_nome": "Serie A",
-    "data": "2026-12-14",
-    "hora": "14:30",
-    "mercado": "Menos de 1,5 gols no 1º tempo",
-    "prob": 0.595,
-    "odd": null,
-    "odd_justa": 1.68
-   },
-   {
-    "jogo_id": "I1-2026-12-14-Juventus-Monza",
-    "mercado_id": "gols_1t|under|1.5",
-    "mandante": "Juventus",
-    "visitante": "Monza",
-    "liga_nome": "Serie A",
-    "data": "2026-12-14",
-    "hora": "16:45",
-    "mercado": "Menos de 1,5 gols no 1º tempo",
-    "prob": 0.661,
-    "odd": null,
-    "odd_justa": 1.51
-   },
-   {
-    "jogo_id": "E0-2026-12-14-Hull-Tottenham",
-    "mercado_id": "gols_1t|over|0.5",
-    "mandante": "Hull",
-    "visitante": "Tottenham",
-    "liga_nome": "Premier League",
-    "data": "2026-12-14",
-    "hora": "17:00",
-    "mercado": "Mais de 0,5 gols no 1º tempo",
-    "prob": 0.671,
-    "odd": null,
-    "odd_justa": 1.49
-   }
-  ],
-  "prob": 0.264,
-  "odd_justa": 3.78
- }
+ "bilhete_do_dia": null
 }
