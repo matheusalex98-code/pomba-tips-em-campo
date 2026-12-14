@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { CalendarDays, RefreshCw, TrendingUp, Trophy } from "lucide-react";
+import { Target, ListOrdered, RefreshCw, Shirt } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 import { atualizadoEm, painelQueryOptions } from "@/lib/painel";
@@ -9,30 +9,31 @@ export function TopBar() {
   const { data, isFetching, isError, refetch } = useQuery(painelQueryOptions);
   const quando = atualizadoEm(data?.gerado_em);
   return (
-    <header className="sticky top-0 z-20 border-b border-border bg-background/90 backdrop-blur-md">
-      <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-4 py-3">
+    <header className="sticky top-0 z-20 bg-background/95 pt-[env(safe-area-inset-top)] backdrop-blur-md">
+      <div className="flex items-center justify-between gap-3 px-4 pb-3 pt-4">
         <div className="min-w-0">
-          <h1 className="truncate font-display text-2xl font-bold uppercase leading-none tracking-wide">
-            Painel <span className="text-primary">PombaTips</span>
-          </h1>
-          <p className="mt-1 truncate text-xs text-muted-foreground" aria-live="polite">
+          <p className="wide truncate text-xl font-extrabold leading-none tracking-tight text-foreground">
+            PombaTips
+          </p>
+          <p className="mt-1.5 truncate text-xs text-muted-foreground" aria-live="polite">
             {quando
-              ? `Atualizado em ${quando}`
+              ? `Dados de ${quando}`
               : isError
-                ? "Falha ao atualizar"
-                : "Carregando…"}
+                ? "Não foi possível atualizar"
+                : "Carregando os jogos"}
           </p>
         </div>
         <button
           type="button"
           onClick={() => void refetch()}
           disabled={isFetching}
-          className="inline-flex shrink-0 items-center gap-2 rounded-full border border-border bg-card px-3.5 py-2 text-sm font-semibold text-foreground transition-colors hover:border-primary/60 hover:text-primary disabled:opacity-60"
+          aria-label="Atualizar os dados"
+          className="grid size-10 shrink-0 place-items-center rounded-full text-muted-foreground transition-colors hover:text-foreground disabled:opacity-60"
         >
-          <RefreshCw className={cn("size-4", isFetching && "animate-spin")} aria-hidden="true" />
-          Atualizar
+          <RefreshCw className={cn("size-5", isFetching && "animate-spin")} aria-hidden="true" />
         </button>
       </div>
+      <div className="mx-4 h-px bg-foreground/25" aria-hidden="true" />
     </header>
   );
 }
@@ -40,17 +41,17 @@ export function TopBar() {
 export function Footer() {
   const { data } = useQuery(painelQueryOptions);
   return (
-    <footer className="mt-8 border-t border-border px-4 py-5 text-xs leading-relaxed text-muted-foreground">
+    <footer className="mx-4 mt-12 border-t border-border py-5 text-xs leading-relaxed text-muted-foreground">
       {data?.aviso ? <p>{data.aviso}</p> : null}
-      <p className={cn(data?.aviso && "mt-2")}>Fonte: football-data.co.uk</p>
+      <p className={cn(data?.aviso && "mt-2")}>Dados: football-data.co.uk</p>
     </footer>
   );
 }
 
 const ABAS = [
-  { to: "/", rotulo: "Jogos", Icone: CalendarDays },
-  { to: "/ligas", rotulo: "Ligas", Icone: Trophy },
-  { to: "/desempenho", rotulo: "Desempenho", Icone: TrendingUp },
+  { to: "/", rotulo: "Jogos", Icone: Shirt },
+  { to: "/ligas", rotulo: "Ligas", Icone: ListOrdered },
+  { to: "/desempenho", rotulo: "Acertos", Icone: Target },
 ] as const;
 
 export function BottomNav() {
@@ -60,7 +61,7 @@ export function BottomNav() {
   return (
     <nav
       aria-label="Navegação principal"
-      className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md"
+      className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md"
     >
       <ul className="mx-auto grid max-w-2xl grid-cols-3">
         {ABAS.map(({ to, rotulo, Icone }) => {
@@ -71,10 +72,13 @@ export function BottomNav() {
                 to={to}
                 aria-current={on ? "page" : undefined}
                 className={cn(
-                  "flex flex-col items-center gap-1 py-2.5 text-xs font-semibold transition-colors",
+                  "relative flex flex-col items-center gap-1 py-2.5 text-xs font-medium transition-colors",
                   on ? "text-primary" : "text-muted-foreground hover:text-foreground",
                 )}
               >
+                {on ? (
+                  <span className="absolute inset-x-8 top-0 h-0.5 rounded-full bg-primary" aria-hidden="true" />
+                ) : null}
                 <Icone className="size-5" aria-hidden="true" />
                 {rotulo}
               </Link>

@@ -1,9 +1,8 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { ChevronRight } from "lucide-react";
 import type { ReactNode } from "react";
 
-import { ConfidenceBadge, EmptyState, ErrorState, FormDots, LoadingState } from "@/components/painel/ui";
+import { CardMarker, EmptyState, ErrorState, FormDots, LoadingState } from "@/components/painel/ui";
 import {
   agruparJogos,
   diaMes,
@@ -58,13 +57,13 @@ export const Route = createFileRoute("/")({
     }),
   head: () => ({
     meta: [
-      { title: "Jogos e dicas — Painel PombaTips" },
+      { title: "Jogos e dicas — PombaTips" },
       {
         name: "description",
         content:
           "Jogos dos próximos dias das grandes ligas europeias com tendências e dicas estatísticas de cada partida.",
       },
-      { property: "og:title", content: "Jogos e dicas — Painel PombaTips" },
+      { property: "og:title", content: "Jogos e dicas — PombaTips" },
       {
         property: "og:description",
         content:
@@ -77,7 +76,55 @@ export const Route = createFileRoute("/")({
   component: JogosPage,
 });
 
-function Chip({
+/** "qua 16/12" -> ["qua", "16/12"]; Hoje/Amanhã ganham a data embaixo. */
+function partesDia(data: string, hoje: string): [string, string] {
+  const rotulo = rotuloDia(data, hoje);
+  if (rotulo === "Hoje" || rotulo === "Amanhã") return [rotulo, diaMes(data)];
+  const [semana, ...resto] = rotulo.split(" ");
+  return [semana ?? rotulo, resto.join(" ") || diaMes(data)];
+}
+
+function Rolagem({ rotulo, children }: { rotulo: string; children: ReactNode }) {
+  return (
+    <div role="group" aria-label={rotulo} className="no-scrollbar -mx-4 flex overflow-x-auto px-4">
+      {children}
+    </div>
+  );
+}
+
+function BotaoDia({
+  ativo,
+  onClick,
+  cima,
+  baixo,
+  quantidade,
+}: {
+  ativo: boolean;
+  onClick: () => void;
+  cima: string;
+  baixo: string;
+  quantidade: number;
+}) {
+  return (
+    <button
+      type="button"
+      aria-pressed={ativo}
+      onClick={onClick}
+      className={cn(
+        "relative mr-1 flex shrink-0 flex-col items-start rounded-md px-3 py-2 text-left transition-colors",
+        ativo ? "bg-foreground text-background" : "text-foreground hover:bg-foreground/8",
+      )}
+    >
+      <span className="text-sm font-semibold leading-tight">{cima}</span>
+      <span className={cn("text-xs leading-tight", ativo ? "text-background/70" : "text-muted-foreground")}>
+        {baixo}
+        {quantidade > 0 ? `, ${quantidade} ${quantidade === 1 ? "jogo" : "jogos"}` : ""}
+      </span>
+    </button>
+  );
+}
+
+function BotaoTexto({
   ativo,
   onClick,
   children,
@@ -92,10 +139,10 @@ function Chip({
       aria-pressed={ativo}
       onClick={onClick}
       className={cn(
-        "shrink-0 whitespace-nowrap rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors",
+        "shrink-0 whitespace-nowrap border-b-2 px-2.5 py-2 text-sm transition-colors",
         ativo
-          ? "border-primary bg-primary text-primary-foreground"
-          : "border-border bg-card text-muted-foreground hover:text-foreground",
+          ? "border-primary font-semibold text-foreground"
+          : "border-transparent text-muted-foreground hover:text-foreground",
       )}
     >
       {children}
@@ -103,35 +150,59 @@ function Chip({
   );
 }
 
-function ChipRow({ rotulo, children }: { rotulo: string; children: ReactNode }) {
+function Interruptor({
+  ativo,
+  onClick,
+  children,
+}: {
+  ativo: boolean;
+  onClick: () => void;
+  children: ReactNode;
+}) {
   return (
-    <div
-      role="group"
-      aria-label={rotulo}
-      className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4"
+    <button
+      type="button"
+      role="switch"
+      aria-checked={ativo}
+      onClick={onClick}
+      className="inline-flex items-center gap-2 text-sm text-foreground"
     >
+      <span
+        aria-hidden="true"
+        className={cn(
+          "relative h-5 w-9 rounded-full transition-colors",
+          ativo ? "bg-primary" : "bg-foreground/20",
+        )}
+      >
+        <span
+          className={cn(
+            "absolute top-0.5 size-4 rounded-full bg-foreground transition-[left]",
+            ativo ? "left-[1.125rem] bg-primary-foreground" : "left-0.5",
+          )}
+        />
+      </span>
       {children}
-    </div>
+    </button>
   );
 }
 
 function TimeLinha({ nome, info }: { nome: string | null | undefined; info: TimeInfo | null | undefined }) {
   return (
-    <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
-      <div className="flex min-w-0 items-baseline gap-2">
-        <span className="truncate text-base font-semibold text-foreground">{nome ?? "–"}</span>
+    <div className="flex items-center gap-3">
+      <span className="min-w-0 flex-1 truncate text-[15px] font-semibold text-foreground">
+        {nome ?? "–"}
         {info?.posicao != null ? (
-          <span className="shrink-0 text-xs tabular-nums text-muted-foreground">
+          <span className="ml-1.5 text-xs font-normal text-muted-foreground">
             {fmtPosicao(info.posicao)}
           </span>
         ) : null}
-      </div>
+      </span>
       <FormDots forma={info?.forma} />
     </div>
   );
 }
 
-function JogoCard({ jogo }: { jogo: Jogo }) {
+function LinhaJogo({ jogo }: { jogo: Jogo }) {
   const dicas = ordenarDicas(jogo.dicas);
   const melhor = dicas[0];
   const extras = dicas.length - 1;
@@ -139,47 +210,33 @@ function JogoCard({ jogo }: { jogo: Jogo }) {
     <Link
       to="/jogo/$id"
       params={{ id: jogo.id }}
-      className="block rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50"
+      className="grid grid-cols-[3.75rem_minmax(0,1fr)] gap-x-3 border-b border-border py-3.5 transition-colors hover:bg-foreground/[0.03]"
     >
-      <div className="grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3">
-        <span className="font-display text-2xl font-semibold leading-none tabular-nums text-foreground">
-          {jogo.hora ?? "–"}
-        </span>
-        <span className="truncate text-xs font-medium uppercase tracking-wide text-muted-foreground">
-          {jogo.liga_nome ?? jogo.liga ?? ""}
-        </span>
-        <ChevronRight className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
-      </div>
-
-      <div className="mt-3 space-y-1.5">
+      <span className="wide pt-0.5 text-base font-bold leading-none text-foreground">
+        {jogo.hora ?? "–"}
+      </span>
+      <div className="min-w-0 space-y-1">
         <TimeLinha nome={jogo.mandante} info={jogo.mandante_info} />
         <TimeLinha nome={jogo.visitante} info={jogo.visitante_info} />
-      </div>
-
-      {melhor ? (
-        <div className="mt-3 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 rounded-lg border border-primary/25 bg-primary/10 p-3">
-          <div className="min-w-0">
-            <p className="text-sm font-semibold leading-snug text-foreground">
+        {melhor ? (
+          <div className="flex items-center gap-2 pt-1.5">
+            <CardMarker confianca={melhor.confianca} />
+            <span className="min-w-0 flex-1 truncate text-sm text-foreground">
               {melhor.mercado ?? "Dica"}
-            </p>
-            <div className="mt-1.5 flex flex-wrap items-center gap-2">
-              <ConfidenceBadge confianca={melhor.confianca} />
               {extras > 0 ? (
-                <span className="text-xs font-medium text-muted-foreground">
-                  +{extras} {extras === 1 ? "dica" : "dicas"}
+                <span className="ml-1.5 text-xs text-muted-foreground">
+                  e mais {extras}
                 </span>
               ) : null}
-            </div>
+            </span>
+            <span className="wide shrink-0 text-base font-bold text-primary">
+              {fmtProb(melhor.prob)}
+            </span>
           </div>
-          <span className="font-display text-4xl font-bold leading-none tabular-nums text-primary">
-            {fmtProb(melhor.prob)}
-          </span>
-        </div>
-      ) : (
-        <p className="mt-3 rounded-lg bg-muted/50 px-3 py-2.5 text-sm text-muted-foreground">
-          Sem dica forte
-        </p>
-      )}
+        ) : (
+          <p className="pt-1.5 text-sm text-muted-foreground">Sem dica forte</p>
+        )}
+      </div>
     </Link>
   );
 }
@@ -210,10 +267,12 @@ function JogosPage() {
   const jogos = data.jogos ?? [];
   const hoje = hojeBrasilia();
   const amanha = somarDias(hoje, 1);
+  const contagem = new Map<string, number>();
+  for (const j of jogos) contagem.set(j.data ?? "", (contagem.get(j.data ?? "") ?? 0) + 1);
   const dias = [
     hoje,
     amanha,
-    ...Array.from(new Set(jogos.map((j) => j.data ?? "")))
+    ...Array.from(contagem.keys())
       .filter((d) => d !== "" && d !== hoje && d !== amanha)
       .sort(),
   ];
@@ -231,67 +290,87 @@ function JogosPage() {
   });
   const grupos = agruparJogos(visiveis);
   const temFiltro = filtros.dia || filtros.liga || filtros.dica || filtros.alta;
+  const totalDicas = visiveis.reduce((n, j) => n + (j.dicas?.length ?? 0), 0);
 
   return (
     <div>
-      <div className="space-y-2.5">
-        <ChipRow rotulo="Filtrar por dia">
-          <Chip ativo={!filtros.dia} onClick={() => aplicar({ dia: null })}>
-            Todos os dias
-          </Chip>
-          {dias.map((d) => (
-            <Chip key={d} ativo={filtros.dia === d} onClick={() => aplicar({ dia: d })}>
-              {rotuloDia(d, hoje)}
-            </Chip>
-          ))}
-        </ChipRow>
-        <ChipRow rotulo="Filtrar por liga">
-          <Chip ativo={!filtros.liga} onClick={() => aplicar({ liga: null })}>
-            Todas
-          </Chip>
+      <div className="space-y-1 pt-3">
+        <Rolagem rotulo="Escolher o dia">
+          <BotaoDia
+            ativo={!filtros.dia}
+            onClick={() => aplicar({ dia: null })}
+            cima="Todos"
+            baixo="7 dias"
+            quantidade={0}
+          />
+          {dias.map((d) => {
+            const [cima, baixo] = partesDia(d, hoje);
+            return (
+              <BotaoDia
+                key={d}
+                ativo={filtros.dia === d}
+                onClick={() => aplicar({ dia: d })}
+                cima={cima}
+                baixo={baixo}
+                quantidade={contagem.get(d) ?? 0}
+              />
+            );
+          })}
+        </Rolagem>
+        <Rolagem rotulo="Escolher a liga">
+          <BotaoTexto ativo={!filtros.liga} onClick={() => aplicar({ liga: null })}>
+            Todas as ligas
+          </BotaoTexto>
           {ligas.map((l) => (
-            <Chip
+            <BotaoTexto
               key={l.codigo}
               ativo={filtros.liga === l.codigo}
               onClick={() => aplicar({ liga: l.codigo })}
             >
               {l.nome}
-            </Chip>
+            </BotaoTexto>
           ))}
-        </ChipRow>
-        <ChipRow rotulo="Filtrar por dica">
-          <Chip ativo={filtros.dica} onClick={() => aplicar({ dica: !filtros.dica })}>
+        </Rolagem>
+        <div className="flex flex-wrap gap-x-6 gap-y-2 pt-2">
+          <Interruptor ativo={filtros.dica} onClick={() => aplicar({ dica: !filtros.dica })}>
             Só com dica
-          </Chip>
-          <Chip ativo={filtros.alta} onClick={() => aplicar({ alta: !filtros.alta })}>
-            Confiança alta
-          </Chip>
-        </ChipRow>
+          </Interruptor>
+          <Interruptor ativo={filtros.alta} onClick={() => aplicar({ alta: !filtros.alta })}>
+            Só confiança alta
+          </Interruptor>
+        </div>
       </div>
 
-      <p className="mt-4 text-xs text-muted-foreground" aria-live="polite">
-        {visiveis.length} {visiveis.length === 1 ? "jogo" : "jogos"}
+      <p className="mt-5 flex items-center gap-4 text-xs text-muted-foreground" aria-live="polite">
+        <span>
+          {visiveis.length} {visiveis.length === 1 ? "jogo" : "jogos"}, {totalDicas}{" "}
+          {totalDicas === 1 ? "dica" : "dicas"}
+        </span>
+        <span className="ml-auto inline-flex items-center gap-3">
+          <CardMarker confianca="alta" comTexto />
+          <CardMarker confianca="média" comTexto />
+        </span>
       </p>
 
       {grupos.length === 0 ? (
-        <div className="mt-3">
-          <EmptyState>
-            <p>Nenhum jogo encontrado{temFiltro ? " com esses filtros" : ""}.</p>
-            {temFiltro ? (
-              <button
-                type="button"
-                onClick={() => aplicar({ dia: null, liga: null, dica: false, alta: false })}
-                className="mt-3 font-semibold text-primary underline-offset-4 hover:underline"
-              >
-                Limpar filtros
-              </button>
-            ) : null}
-          </EmptyState>
-        </div>
+        <EmptyState>
+          <p>Nenhum jogo {temFiltro ? "com esses filtros" : "nos próximos dias"}.</p>
+          {temFiltro ? (
+            <button
+              type="button"
+              onClick={() => aplicar({ dia: null, liga: null, dica: false, alta: false })}
+              className="mt-3 font-semibold text-primary underline-offset-4 hover:underline"
+            >
+              Limpar filtros
+            </button>
+          ) : (
+            <p className="mt-1">A lista é atualizada às 6h e às 12h.</p>
+          )}
+        </EmptyState>
       ) : (
         grupos.map((dia) => (
-          <section key={dia.data} className="mt-4">
-            <h2 className="font-display text-2xl font-bold uppercase tracking-wide text-foreground">
+          <section key={dia.data} className="mt-6">
+            <h2 className="wide text-2xl font-extrabold tracking-tight text-foreground">
               {rotuloDia(dia.data, hoje)}
               {dia.data === hoje || dia.data === amanha ? (
                 <span className="ml-2 text-base font-medium text-muted-foreground">
@@ -300,17 +379,17 @@ function JogosPage() {
               ) : null}
             </h2>
             {dia.ligas.map((liga) => (
-              <div key={liga.codigo} className="mt-3">
-                <h3 className="mb-2 flex items-baseline gap-2 text-sm font-semibold text-primary">
+              <div key={liga.codigo} className="mt-4">
+                <h3 className="flex items-baseline gap-2 border-b border-foreground/30 pb-1.5 text-sm font-semibold text-foreground">
                   {liga.nome}
                   {liga.pais ? (
                     <span className="text-xs font-normal text-muted-foreground">{liga.pais}</span>
                   ) : null}
                 </h3>
-                <ul className="space-y-3">
+                <ul>
                   {liga.jogos.map((jogo) => (
                     <li key={jogo.id}>
-                      <JogoCard jogo={jogo} />
+                      <LinhaJogo jogo={jogo} />
                     </li>
                   ))}
                 </ul>

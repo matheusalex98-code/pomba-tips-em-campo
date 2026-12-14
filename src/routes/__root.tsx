@@ -81,7 +81,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     // twitter:image here: every page without its own would inherit the root's preview image.
     meta: [
       { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
+      { name: "theme-color", content: "#0F3B2C" },
       { title: "Painel PombaTips" },
       { name: "description", content: "Jogos das grandes ligas europeias com tendências e dicas estatísticas de aposta." },
       { name: "author", content: "Lovable" },
@@ -101,7 +102,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap",
       },
     ],
   }),
@@ -131,9 +132,9 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col pb-20">
+      <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col pb-24">
         <TopBar />
-        <main className="flex-1 px-4 py-4">
+        <main className="flex-1 px-4 pb-4">
           <Outlet />
         </main>
         <Footer />

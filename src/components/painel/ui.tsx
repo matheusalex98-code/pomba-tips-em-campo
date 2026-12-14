@@ -1,11 +1,11 @@
-import { RefreshCw, TriangleAlert } from "lucide-react";
+import { RefreshCw } from "lucide-react";
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
-import { fmtProb } from "@/lib/painel";
 
 const NOME_RESULTADO: Record<string, string> = { V: "vitória", E: "empate", D: "derrota" };
 
+/** Forma recente: vitória = giz cheio, empate = só o contorno, derrota = vermelho. */
 export function FormDots({
   forma,
   size = "sm",
@@ -21,8 +21,8 @@ export function FormDots({
   return (
     <span
       role="img"
-      aria-label={`Forma: ${letras.map((l) => NOME_RESULTADO[l] ?? l).join(", ")}`}
-      className="inline-flex shrink-0 items-center gap-1"
+      aria-label={`Últimos jogos: ${letras.map((l) => NOME_RESULTADO[l] ?? l).join(", ")}`}
+      className={cn("inline-flex shrink-0 items-center", size === "lg" ? "gap-1.5" : "gap-1")}
     >
       {letras.map((l, i) => (
         <span
@@ -30,79 +30,67 @@ export function FormDots({
           aria-hidden="true"
           className={cn(
             "rounded-full",
-            size === "lg"
-              ? "grid size-5 place-items-center text-[10px] font-bold leading-none"
-              : "size-2.5",
-            l === "V" && "bg-success text-success-foreground",
-            l === "E" && "bg-draw text-background",
-            l === "D" && "bg-destructive text-destructive-foreground",
+            size === "lg" ? "size-3" : "size-2",
+            l === "V" && "bg-foreground",
+            l === "E" && "border border-foreground/70",
+            l === "D" && "bg-destructive",
           )}
-        >
-          {size === "lg" ? l : null}
-        </span>
+        />
       ))}
     </span>
   );
 }
 
-export function ConfidenceBadge({
+/** Confiança como cartão do árbitro: amarelo cheio = alta, contorno = média. */
+export function CardMarker({
   confianca,
-  curto = false,
+  comTexto = false,
 }: {
   confianca: string | null | undefined;
-  curto?: boolean;
+  comTexto?: boolean;
 }) {
   if (!confianca) return null;
   const alta = confianca.toLowerCase() === "alta";
   return (
-    <span
-      className={cn(
-        "inline-flex shrink-0 items-center rounded-full border px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide",
-        alta
-          ? "border-success/40 bg-success/15 text-success"
-          : "border-warning/40 bg-warning/15 text-warning",
-      )}
-    >
-      {curto ? "" : "Confiança "}
-      {alta ? "alta" : "média"}
+    <span className="inline-flex shrink-0 items-center gap-1.5">
+      <span
+        aria-hidden="true"
+        className={cn(
+          "inline-block h-3.5 w-2.5 -rotate-6 rounded-[2px]",
+          alta ? "bg-primary shadow-[0_1px_0_oklch(0_0_0/0.25)]" : "border-[1.5px] border-primary/80",
+        )}
+      />
+      <span className={cn(comTexto ? "text-xs text-muted-foreground" : "sr-only")}>
+        {alta ? "Confiança alta" : "Confiança média"}
+      </span>
     </span>
   );
 }
 
-export function ProbBar({
-  label,
+/** Traço fino de 0 a 1. `marca` desenha um risco de referência (ex.: chance prevista). */
+export function Meter({
   value,
   destaque = false,
-  nota,
+  marca,
 }: {
-  label: string;
   value: number | null | undefined;
   destaque?: boolean;
-  nota?: string | null;
+  marca?: number | null;
 }) {
-  const largura = typeof value === "number" ? Math.max(0, Math.min(1, value)) * 100 : 0;
+  const pct = (v: number | null | undefined) =>
+    typeof v === "number" && Number.isFinite(v) ? Math.max(0, Math.min(1, v)) * 100 : 0;
   return (
-    <div>
-      <div className="flex items-baseline justify-between gap-3">
-        <span className="min-w-0 text-sm text-muted-foreground">
-          {label}
-          {nota ? <span className="ml-2 text-xs text-muted-foreground/70">{nota}</span> : null}
-        </span>
+    <div className="relative h-1 w-full rounded-full bg-foreground/12" aria-hidden="true">
+      <div
+        className={cn("h-full rounded-full", destaque ? "bg-primary" : "bg-foreground/70")}
+        style={{ width: `${pct(value)}%` }}
+      />
+      {typeof marca === "number" ? (
         <span
-          className={cn(
-            "shrink-0 font-display text-xl font-semibold tabular-nums",
-            destaque ? "text-primary" : "text-foreground",
-          )}
-        >
-          {fmtProb(value)}
-        </span>
-      </div>
-      <div className="mt-1 h-2 overflow-hidden rounded-full bg-muted">
-        <div
-          className={cn("h-full rounded-full", destaque ? "bg-primary" : "bg-foreground/45")}
-          style={{ width: `${largura}%` }}
+          className="absolute -top-1 h-3 w-px bg-foreground"
+          style={{ left: `${pct(marca)}%` }}
         />
-      </div>
+      ) : null}
     </div>
   );
 }
@@ -117,44 +105,36 @@ export function Section({
   aside?: ReactNode;
 }) {
   return (
-    <section className="mt-6">
-      <div className="mb-2 flex items-baseline justify-between gap-3">
-        <h2 className="font-display text-xl font-semibold uppercase tracking-wide text-foreground">
-          {titulo}
-        </h2>
-        {aside}
+    <section className="mt-9">
+      <div className="mb-3 flex items-baseline justify-between gap-3 border-b border-border pb-2">
+        <h2 className="text-lg font-semibold text-foreground">{titulo}</h2>
+        {aside ? <div className="text-xs text-muted-foreground">{aside}</div> : null}
       </div>
       {children}
     </section>
   );
 }
 
-export function Card({ children, className }: { children: ReactNode; className?: string }) {
+/** Número grande com rótulo embaixo, sem caixa em volta. */
+export function Stat({ valor, rotulo }: { valor: string; rotulo: string }) {
   return (
-    <div className={cn("rounded-xl border border-border bg-card p-4", className)}>{children}</div>
-  );
-}
-
-export function StatTile({ valor, rotulo }: { valor: string; rotulo: string }) {
-  return (
-    <div className="rounded-lg bg-muted/60 px-3 py-2.5">
-      <div className="font-display text-2xl font-semibold leading-none tabular-nums text-foreground">
-        {valor}
-      </div>
-      <div className="mt-1 text-xs leading-tight text-muted-foreground">{rotulo}</div>
+    <div className="min-w-0">
+      <div className="wide text-2xl font-bold leading-none text-foreground">{valor}</div>
+      <div className="mt-1.5 text-xs leading-snug text-muted-foreground">{rotulo}</div>
     </div>
   );
 }
 
 export function LoadingState() {
   return (
-    <div role="status" aria-live="polite" className="space-y-3">
-      <span className="sr-only">Carregando dados…</span>
-      <p className="text-sm text-muted-foreground" aria-hidden="true">
-        Carregando dados…
-      </p>
-      {[0, 1, 2].map((i) => (
-        <div key={i} className="h-36 animate-pulse rounded-xl border border-border bg-card" />
+    <div role="status" aria-live="polite" className="mt-6 space-y-5">
+      <span className="sr-only">Carregando os jogos</span>
+      {[0, 1, 2, 3].map((i) => (
+        <div key={i} className="space-y-2" aria-hidden="true">
+          <div className="h-4 w-2/3 animate-pulse rounded bg-foreground/10" />
+          <div className="h-4 w-1/2 animate-pulse rounded bg-foreground/10" />
+          <div className="h-3 w-1/3 animate-pulse rounded bg-foreground/10" />
+        </div>
       ))}
     </div>
   );
@@ -162,30 +142,23 @@ export function LoadingState() {
 
 export function ErrorState({ onRetry }: { onRetry: () => void }) {
   return (
-    <div role="alert" className="rounded-xl border border-destructive/40 bg-destructive/10 p-5">
-      <div className="flex items-center gap-2 text-destructive">
-        <TriangleAlert className="size-5 shrink-0" aria-hidden="true" />
-        <h2 className="font-semibold">Não foi possível carregar os dados</h2>
-      </div>
-      <p className="mt-2 text-sm text-muted-foreground">
-        A fonte de dados do painel não respondeu. Tente de novo em instantes.
+    <div role="alert" className="mt-8 border-l-2 border-destructive pl-4">
+      <h2 className="font-semibold text-foreground">Os dados não carregaram</h2>
+      <p className="mt-1 text-sm text-muted-foreground">
+        O arquivo de jogos não respondeu. Verifique a internet e tente de novo.
       </p>
       <button
         type="button"
         onClick={onRetry}
-        className="mt-4 inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+        className="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
       >
         <RefreshCw className="size-4" aria-hidden="true" />
-        Tentar novamente
+        Tentar de novo
       </button>
     </div>
   );
 }
 
 export function EmptyState({ children }: { children: ReactNode }) {
-  return (
-    <div className="rounded-xl border border-dashed border-border p-6 text-center text-sm text-muted-foreground">
-      {children}
-    </div>
-  );
+  return <div className="py-6 text-sm text-muted-foreground">{children}</div>;
 }

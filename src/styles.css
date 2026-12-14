@@ -75,51 +75,51 @@
   --color-warning: var(--warning);
   --color-warning-foreground: var(--warning-foreground);
   --color-draw: var(--draw);
-  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Barlow Condensed", "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
-  /* Tema único: escuro esportivo, verde-limão como destaque. */
+  /* Quadro tático: gramado escuro, traço de giz, cartão amarelo e vermelho. */
   color-scheme: dark;
-  --radius: 0.75rem;
-  --background: oklch(0.145 0.006 140);
-  --foreground: oklch(0.965 0.006 120);
-  --card: oklch(0.205 0.008 140);
-  --card-foreground: oklch(0.965 0.006 120);
-  --popover: oklch(0.205 0.008 140);
-  --popover-foreground: oklch(0.965 0.006 120);
-  --primary: oklch(0.89 0.21 128);
-  --primary-foreground: oklch(0.19 0.04 130);
-  --secondary: oklch(0.265 0.009 140);
-  --secondary-foreground: oklch(0.965 0.006 120);
-  --muted: oklch(0.265 0.009 140);
-  --muted-foreground: oklch(0.74 0.014 140);
-  --accent: oklch(0.29 0.012 140);
-  --accent-foreground: oklch(0.965 0.006 120);
-  --destructive: oklch(0.66 0.21 25);
+  --radius: 0.5rem;
+  --background: oklch(0.315 0.058 166);
+  --foreground: oklch(0.962 0.008 130);
+  --card: oklch(0.355 0.062 166);
+  --card-foreground: oklch(0.962 0.008 130);
+  --popover: oklch(0.355 0.062 166);
+  --popover-foreground: oklch(0.962 0.008 130);
+  --primary: oklch(0.84 0.155 88);
+  --primary-foreground: oklch(0.26 0.05 166);
+  --secondary: oklch(0.385 0.064 166);
+  --secondary-foreground: oklch(0.962 0.008 130);
+  --muted: oklch(0.385 0.064 166);
+  --muted-foreground: oklch(0.79 0.03 160);
+  --accent: oklch(0.385 0.064 166);
+  --accent-foreground: oklch(0.962 0.008 130);
+  --destructive: oklch(0.65 0.19 32);
   --destructive-foreground: oklch(0.99 0 0);
-  --success: oklch(0.77 0.19 150);
-  --success-foreground: oklch(0.18 0.04 150);
-  --warning: oklch(0.83 0.16 82);
-  --warning-foreground: oklch(0.2 0.04 82);
-  --draw: oklch(0.62 0.01 140);
-  --border: oklch(0.31 0.01 140);
-  --input: oklch(0.31 0.01 140);
-  --ring: oklch(0.89 0.21 128);
-  --chart-1: oklch(0.89 0.21 128);
-  --chart-2: oklch(0.77 0.19 150);
-  --chart-3: oklch(0.83 0.16 82);
-  --chart-4: oklch(0.66 0.21 25);
-  --chart-5: oklch(0.62 0.01 140);
-  --sidebar: oklch(0.205 0.008 140);
-  --sidebar-foreground: oklch(0.965 0.006 120);
-  --sidebar-primary: oklch(0.89 0.21 128);
-  --sidebar-primary-foreground: oklch(0.19 0.04 130);
-  --sidebar-accent: oklch(0.29 0.012 140);
-  --sidebar-accent-foreground: oklch(0.965 0.006 120);
-  --sidebar-border: oklch(0.31 0.01 140);
-  --sidebar-ring: oklch(0.89 0.21 128);
+  --success: oklch(0.962 0.008 130);
+  --success-foreground: oklch(0.26 0.05 166);
+  --warning: oklch(0.84 0.155 88);
+  --warning-foreground: oklch(0.26 0.05 166);
+  --draw: oklch(0.79 0.03 160);
+  --border: oklch(0.962 0.008 130 / 0.14);
+  --input: oklch(0.962 0.008 130 / 0.22);
+  --ring: oklch(0.84 0.155 88);
+  --chart-1: oklch(0.962 0.008 130);
+  --chart-2: oklch(0.84 0.155 88);
+  --chart-3: oklch(0.79 0.03 160);
+  --chart-4: oklch(0.65 0.19 32);
+  --chart-5: oklch(0.55 0.04 166);
+  --sidebar: oklch(0.355 0.062 166);
+  --sidebar-foreground: oklch(0.962 0.008 130);
+  --sidebar-primary: oklch(0.84 0.155 88);
+  --sidebar-primary-foreground: oklch(0.26 0.05 166);
+  --sidebar-accent: oklch(0.385 0.064 166);
+  --sidebar-accent-foreground: oklch(0.962 0.008 130);
+  --sidebar-border: oklch(0.962 0.008 130 / 0.14);
+  --sidebar-ring: oklch(0.84 0.155 88);
 }
 
 @utility no-scrollbar {
@@ -127,6 +127,16 @@
   &::-webkit-scrollbar {
     display: none;
   }
+}
+
+/* Largura da Archivo: placar (expandida) e rótulos compactos. */
+@utility wide {
+  font-stretch: 125%;
+  font-variant-numeric: tabular-nums;
+}
+
+@utility narrow {
+  font-stretch: 85%;
 }
 
 @layer base {
@@ -138,5 +148,20 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
