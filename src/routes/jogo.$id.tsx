@@ -315,6 +315,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                       <h3 className="text-base font-semibold leading-snug text-foreground">{d.mercado ?? "Dica"}</h3>
                       <p className="mt-0.5 text-xs text-muted-foreground">
                         {(d.confianca ?? "").toLowerCase() === "alta" ? "Confiança alta" : "Confiança média"}
+                        {d.acerto_teste != null ? `, esse tipo acertou ${fmtProb(d.acerto_teste)} no teste` : ""}
                       </p>
                     </div>
                     <span className="wide shrink-0 text-3xl font-extrabold leading-none text-primary">
@@ -324,7 +325,9 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                   <div className="mt-4">
                     <Meter value={d.prob} destaque marca={d.frequencia_liga} />
                     <p className="mt-1.5 text-[11px] text-muted-foreground">
-                      O risco marca quanto esse mercado acontece na liga: {fmtProb(d.frequencia_liga)}
+                      {d.frequencia_liga != null
+                        ? `O risco marca quanto essa linha acontece na liga: ${fmtProb(d.frequencia_liga)}`
+                        : "Sem histórico suficiente dessa linha na liga"}
                     </p>
                   </div>
                   <div className="mt-3 grid grid-cols-2 gap-2 text-xs">

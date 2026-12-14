@@ -266,8 +266,8 @@ function ComoLer() {
         </li>
         <li>Siglas como JUV e MON são abreviações dos times, como no placar da TV.</li>
         <li>
-          A porcentagem é a chance estimada. Com odd na fonte, a dica só aparece se a odd for 1,50 ou mais e pagar acima da chance.
-          Sem odd na fonte, mostramos a odd justa: se a casa pagar mais que ela, a aposta tem valor.
+          Para cada jogo, o painel procura em cada tipo de mercado a linha com chance perto de 62%, ou seja, odd justa
+          perto de 1,60. A porcentagem é essa chance. Se a casa pagar mais que a odd justa, a aposta tem valor.
         </li>
       </ul>
     </details>

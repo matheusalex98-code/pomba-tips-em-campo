@@ -119,13 +119,13 @@ function DesempenhoPage() {
           <Panel className="mt-3 p-5">
             <div className="grid grid-cols-3 gap-4">
               <Numero valor={fmtProb(d.taxa)} rotulo={`acerto em ${fmtInt(d.dicas)} dicas`} destaque />
-              <Numero valor={fmtUnidades(d.lucro_unidades)} rotulo={`lucro em ${fmtInt(d.com_odd)} dicas com odd`} />
-              <Numero valor={fmtRoi(d.roi)} rotulo="retorno" />
+              <Numero valor={fmtRoi(d.roi_160)} rotulo={`retorno apostando tudo a ${fmtOdd(d.odd_alvo ?? 1.6)}`} />
+              <Numero valor={fmtRoi(d.roi)} rotulo={`retorno nas ${fmtInt(d.com_odd)} dicas com odd real`} />
             </div>
             {d.descricao ? <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{d.descricao}</p> : null}
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Acertar muito não quer dizer lucrar: com odd baixa, um acerto de 70% ainda pode perder dinheiro. Por isso o
-              lucro aparece separado. Mercados sem odd na fonte entram só na taxa de acerto.
+              Apostando a 1,60, só dá lucro quem acerta mais de 62,5% das vezes. O primeiro retorno simula todas as dicas
+              a 1,60; o segundo usa a odd real de fechamento, quando a fonte tem.
             </p>
           </Panel>
 
@@ -153,7 +153,8 @@ function DesempenhoPage() {
                     </div>
                     <p className="mt-1.5 text-xs text-muted-foreground">
                       {fmtInt(m.acertos)} de {fmtInt(m.dicas)}, previsto {fmtProb(m.chance_media_prevista)}
-                      {m.com_odd ? `, retorno ${fmtRoi(m.roi)} (${fmtUnidades(m.lucro_unidades)})` : ", sem odd na fonte"}
+                      {`, retorno a 1,60: ${fmtRoi(m.roi_160)}`}
+                      {m.com_odd ? `, com odd real: ${fmtRoi(m.roi)}` : ""}
                     </p>
                   </li>
                 );

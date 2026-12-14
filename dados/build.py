@@ -435,6 +435,11 @@ def predict(model: LeagueModel, home, away, ref_name):
     return pred, probs, ref, e
 
 
+def predict_all(model, home, away, ref_name):
+    pred, probs, ref, e = predict(model, home, away, ref_name)
+    return pred, candidates(probs, e, model, ref), ref
+
+
 def _tot(a, b):
     return None if a is None or b is None else a + b
 
@@ -443,85 +448,130 @@ def _ht(m):
     return _tot(m["hthg"], m["htag"])
 
 
-# id -> (rótulo, chance a partir de probs, resultado a partir do jogo, família, chave da odd)
-MARKETS = {
-    "over15": ("Mais de 1,5 gols", lambda p: p["over15"], lambda m: m["hg"] + m["ag"] > 1.5, "gols", None),
-    "over25": ("Mais de 2,5 gols", lambda p: p["over25"], lambda m: m["hg"] + m["ag"] > 2.5, "gols", "over25"),
-    "under25": ("Menos de 2,5 gols", lambda p: 1 - p["over25"], lambda m: m["hg"] + m["ag"] < 2.5, "gols", "under25"),
-    "under35": ("Menos de 3,5 gols", lambda p: 1 - p["over35"], lambda m: m["hg"] + m["ag"] < 3.5, "gols", None),
-    "btts": ("Ambas marcam: Sim", lambda p: p["btts"], lambda m: m["hg"] > 0 and m["ag"] > 0, "gols", None),
-    "nobtts": ("Ambas marcam: Não", lambda p: 1 - p["btts"], lambda m: not (m["hg"] > 0 and m["ag"] > 0), "gols", None),
-    "ht_over05": ("Gol no 1º tempo", lambda p: p.get("ht_over05"),
-                  lambda m: None if _ht(m) is None else _ht(m) > 0.5, "1º tempo", None),
-    "ht_over15": ("Mais de 1,5 gols no 1º tempo", lambda p: p.get("ht_over15"),
-                  lambda m: None if _ht(m) is None else _ht(m) > 1.5, "1º tempo", None),
-    "ht_under15": ("Menos de 1,5 gols no 1º tempo", lambda p: None if p.get("ht_over15") is None else 1 - p["ht_over15"],
-                   lambda m: None if _ht(m) is None else _ht(m) < 1.5, "1º tempo", None),
-    "casa": ("Vitória do mandante", lambda p: p["casa"], lambda m: m["hg"] > m["ag"], "resultado", "casa"),
-    "fora": ("Vitória do visitante", lambda p: p["fora"], lambda m: m["ag"] > m["hg"], "resultado", "fora"),
-    "1x": ("Dupla chance: mandante ou empate", lambda p: p["casa"] + p["empate"], lambda m: m["hg"] >= m["ag"],
-           "resultado", "1x"),
-    "x2": ("Dupla chance: visitante ou empate", lambda p: p["fora"] + p["empate"], lambda m: m["ag"] >= m["hg"],
-           "resultado", "x2"),
-    "esc_over85": ("Mais de 8,5 escanteios", lambda p: p.get("esc_over85"),
-                   lambda m: None if m["hc"] is None else m["hc"] + m["ac"] > 8.5, "escanteios", None),
-    "esc_over95": ("Mais de 9,5 escanteios", lambda p: p.get("esc_over95"),
-                   lambda m: None if m["hc"] is None else m["hc"] + m["ac"] > 9.5, "escanteios", None),
-    "esc_under95": ("Menos de 9,5 escanteios", lambda p: None if p.get("esc_over95") is None else 1 - p["esc_over95"],
-                    lambda m: None if m["hc"] is None else m["hc"] + m["ac"] < 9.5, "escanteios", None),
-    "esc_under105": ("Menos de 10,5 escanteios", lambda p: None if p.get("esc_over105") is None else 1 - p["esc_over105"],
-                     lambda m: None if m["hc"] is None else m["hc"] + m["ac"] < 10.5, "escanteios", None),
-    "esc_casa_over45": ("Mandante: mais de 4,5 escanteios", lambda p: p.get("esc_casa_over45"),
-                        lambda m: None if m["hc"] is None else m["hc"] > 4.5, "escanteios do time", None),
-    "esc_fora_over35": ("Visitante: mais de 3,5 escanteios", lambda p: p.get("esc_fora_over35"),
-                        lambda m: None if m["ac"] is None else m["ac"] > 3.5, "escanteios do time", None),
-    "card_over35": ("Mais de 3,5 cartões", lambda p: p.get("card_over35"),
-                    lambda m: None if m["hcards"] is None else m["hcards"] + m["acards"] > 3.5, "cartões", None),
-    "card_over45": ("Mais de 4,5 cartões", lambda p: p.get("card_over45"),
-                    lambda m: None if m["hcards"] is None else m["hcards"] + m["acards"] > 4.5, "cartões", None),
-    "card_under45": ("Menos de 4,5 cartões", lambda p: None if p.get("card_over45") is None else 1 - p["card_over45"],
-                     lambda m: None if m["hcards"] is None else m["hcards"] + m["acards"] < 4.5, "cartões", None),
-    "card_casa_over15": ("Mandante: mais de 1,5 cartões", lambda p: p.get("card_casa_over15"),
-                         lambda m: None if m["hcards"] is None else m["hcards"] > 1.5, "cartões do time", None),
-    "card_fora_over15": ("Visitante: mais de 1,5 cartões", lambda p: p.get("card_fora_over15"),
-                         lambda m: None if m["acards"] is None else m["acards"] > 1.5, "cartões do time", None),
+# ---------------------------------------------------------------- mercados por linha (alvo: odd justa ~1,60)
+
+TARGET_ODD = 1.60
+TARGET_P = 1 / TARGET_ODD          # 62,5%
+WINDOW = (0.57, 0.70)              # chance aceita: odd justa entre ~1,43 e ~1,75
+
+# estatística -> (família, rótulo-base, valor real no jogo, linhas)
+STATS = {
+    "gols_total": ("gols", "gols", lambda m: m["hg"] + m["ag"], (0.5, 1.5, 2.5, 3.5, 4.5)),
+    "gols_1t": ("1º tempo", "gols no 1º tempo", _ht, (0.5, 1.5, 2.5)),
+    "esc_total": ("escanteios", "escanteios", lambda m: _tot(m["hc"], m["ac"]), tuple(x + 0.5 for x in range(5, 14))),
+    "esc_casa": ("escanteios do time", "escanteios", lambda m: m["hc"], tuple(x + 0.5 for x in range(1, 9))),
+    "esc_fora": ("escanteios do time", "escanteios", lambda m: m["ac"], tuple(x + 0.5 for x in range(1, 8))),
+    "card_total": ("cartões", "cartões", lambda m: _tot(m["hcards"], m["acards"]), tuple(x + 0.5 for x in range(1, 8))),
+    "card_casa": ("cartões do time", "cartões", lambda m: m["hcards"], (0.5, 1.5, 2.5, 3.5)),
+    "card_fora": ("cartões do time", "cartões", lambda m: m["acards"], (0.5, 1.5, 2.5, 3.5)),
 }
-MIN_PROB = 0.60
-MIN_EDGE = 0.08     # p acima da frequência real do mercado na liga
-MIN_BT_TIPS = 40    # mercado com pelo menos isso de dicas no teste...
-MIN_BT_RATE = 0.55  # ...e acerto abaixo disso deixa de ser sugerido
+SPECIAL = {
+    "btts|sim": ("ambas marcam", "Ambas marcam: Sim", lambda m: m["hg"] > 0 and m["ag"] > 0),
+    "btts|nao": ("ambas marcam", "Ambas marcam: Não", lambda m: not (m["hg"] > 0 and m["ag"] > 0)),
+    "res|casa": ("resultado", "Vitória do mandante", lambda m: m["hg"] > m["ag"]),
+    "res|fora": ("resultado", "Vitória do visitante", lambda m: m["ag"] > m["hg"]),
+    "res|1x": ("resultado", "Dupla chance: mandante ou empate", lambda m: m["hg"] >= m["ag"]),
+    "res|x2": ("resultado", "Dupla chance: visitante ou empate", lambda m: m["ag"] >= m["hg"]),
+}
+ODD_KEY = {"res|casa": "casa", "res|fora": "fora", "res|1x": "1x", "res|x2": "x2",
+           "gols_total|over|2.5": "over25", "gols_total|under|2.5": "under25"}
+LEGACY = {"over15": "gols_total|over|1.5", "over25": "gols_total|over|2.5", "under25": "gols_total|under|2.5",
+          "under35": "gols_total|under|3.5", "btts": "btts|sim", "nobtts": "btts|nao", "ht_over05": "gols_1t|over|0.5",
+          "ht_over15": "gols_1t|over|1.5", "ht_under15": "gols_1t|under|1.5", "casa": "res|casa", "fora": "res|fora",
+          "1x": "res|1x", "x2": "res|x2", "esc_over85": "esc_total|over|8.5", "esc_over95": "esc_total|over|9.5",
+          "esc_under95": "esc_total|under|9.5", "esc_under105": "esc_total|under|10.5",
+          "esc_casa_over45": "esc_casa|over|4.5", "esc_fora_over35": "esc_fora|over|3.5",
+          "card_over35": "card_total|over|3.5", "card_over45": "card_total|over|4.5",
+          "card_under45": "card_total|under|4.5", "card_casa_over15": "card_casa|over|1.5",
+          "card_fora_over15": "card_fora|over|1.5"}
+FAMILY_LABEL = {"gols": "Gols (total)", "1º tempo": "Gols no 1º tempo", "escanteios": "Escanteios (total)",
+                "escanteios do time": "Escanteios de um time", "cartões": "Cartões (total)",
+                "cartões do time": "Cartões de um time", "ambas marcam": "Ambas marcam", "resultado": "Resultado"}
+MIN_BT_TIPS = 60     # família com pelo menos isso de dicas no teste...
+MIN_BT_RATE = 0.55   # ...e acerto abaixo disso deixa de ser sugerida
 
 
-def base_rates(matches):
-    rates = {}
-    for mid, spec in MARKETS.items():
-        vals = [spec[2](m) for m in matches]
-        vals = [v for v in vals if v is not None]
-        rates[mid] = sum(vals) / len(vals) if len(vals) >= 15 else None
-    return rates
+def linha_txt(x: float) -> str:
+    return f"{x:.1f}".replace(".", ",")
 
 
-def pick_tips(probs, rates, odds=None, limit=3, disabled=(), calib=None):
-    """Escolhe até 3 dicas, uma por família.
+def market_label(mid: str) -> str:
+    if mid in SPECIAL:
+        return SPECIAL[mid][1]
+    stat, kind, line = mid.split("|")
+    base = STATS[stat][1]
+    txt = f"{'Mais' if kind == 'over' else 'Menos'} de {linha_txt(float(line))} {base}"
+    if stat.endswith("_casa"):
+        return f"Mandante: {txt[0].lower() + txt[1:]}"
+    if stat.endswith("_fora"):
+        return f"Visitante: {txt[0].lower() + txt[1:]}"
+    return txt
 
-    Com odd conhecida: só entra se a odd for >= 1,50 e pagar mais do que a chance estimada (valor > 0),
-    e o valor pesa na ordem. Sem odd na fonte: entra pela chance; o tipster confere a odd na casa.
+
+def market_family(mid: str) -> str:
+    return SPECIAL[mid][0] if mid in SPECIAL else STATS[mid.split("|")[0]][0]
+
+
+def outcome(mid: str, m: dict):
+    mid = LEGACY.get(mid, mid)
+    if mid in SPECIAL:
+        return SPECIAL[mid][2](m)
+    try:
+        stat, kind, line = mid.split("|")
+        v = STATS[stat][2](m)
+    except (ValueError, KeyError):
+        return None
+    if v is None:
+        return None
+    return v > float(line) if kind == "over" else v < float(line)
+
+
+def candidates(probs_base: dict, e: dict, model, ref) -> dict:
+    """Todas as linhas com sua chance pelo modelo: id -> chance."""
+    out = {}
+    lam = {"gols_total": e["lh"] + e["la"]}
+    if model.ht_ratio:
+        lam["gols_1t"] = (e["lh"] + e["la"]) * model.ht_ratio
+    if "corners" in e:
+        lam.update({"esc_total": e["corners"], "esc_casa": e["corners_h"], "esc_fora": e["corners_a"]})
+    if "cards_h" in e:
+        fator = ref["fator"] if ref and ref.get("usado") else 1.0
+        kh, ka = e["cards_h"] * fator, e["cards_a"] * fator
+        lam.update({"card_total": kh + ka, "card_casa": kh, "card_fora": ka})
+    for stat, mu in lam.items():
+        for line in STATS[stat][3]:
+            po = pois_over(mu, line)
+            out[f"{stat}|over|{line}"] = po
+            out[f"{stat}|under|{line}"] = 1 - po
+    out["btts|sim"], out["btts|nao"] = probs_base["btts"], 1 - probs_base["btts"]
+    out["res|casa"], out["res|fora"] = probs_base["casa"], probs_base["fora"]
+    out["res|1x"] = probs_base["casa"] + probs_base["empate"]
+    out["res|x2"] = probs_base["fora"] + probs_base["empate"]
+    return out
+
+
+def league_freq(mid: str, matches: list[dict]) -> float | None:
+    vals = [outcome(mid, m) for m in matches]
+    vals = [v for v in vals if v is not None]
+    return sum(vals) / len(vals) if len(vals) >= 15 else None
+
+
+def pick_tips(cands: dict, odds=None, limit=3, disabled=(), calib=None, reliability=None, matches=None):
+    """Para cada família, a linha cuja chance fica mais perto de 62,5% (odd justa ~1,60).
+
+    Com odd real na fonte: a odd precisa ser >= 1,50 e pagar acima da chance (valor).
+    As famílias que acertaram mais no teste da temporada passada vêm primeiro.
     """
-    cands = []
-    for mid, (label, pf, _, fam, okey) in MARKETS.items():
-        if mid in disabled:
+    best = {}
+    for mid, p in cands.items():
+        fam = market_family(mid)
+        if fam in disabled:
             continue
-        p = pf(probs)
-        if p is None:
+        if calib and fam in calib:
+            p = min(0.97, p * calib[fam])
+        if not (WINDOW[0] <= p <= WINDOW[1]):
             continue
-        if calib and mid in calib:
-            p = min(0.97, p * calib[mid])
-        base = rates.get(mid)
-        if base is None:
-            continue
-        edge = p - base
-        if p < MIN_PROB or edge < MIN_EDGE:
-            continue
+        okey = ODD_KEY.get(mid)
         o = (odds or {}).get(okey) if okey else None
         value = None
         if o is not None:
@@ -530,23 +580,24 @@ def pick_tips(probs, rates, odds=None, limit=3, disabled=(), calib=None):
             value = p * o - 1
             if value < 0:
                 continue
-        score = (value if value is not None else 0) + 0.5 * edge
-        cands.append({"mercado_id": mid, "mercado": label, "familia": fam, "prob": round(p, 3),
-                      "frequencia_liga": round(base, 3), "odd": o, "valor": r1(value, 3) if value is not None else None,
-                      "odd_justa": round(1 / p, 2), "odd_minima": round(1 / p, 2),
-                      "sem_odd": o is None, "pontuacao": round(score, 3)})
-    cands.sort(key=lambda c: c["pontuacao"], reverse=True)
-    out, seen = [], set()
-    for c in cands:
-        if c["familia"] in seen:
-            continue
-        seen.add(c["familia"])
-        alta = (c["prob"] >= 0.70 and c["prob"] - c["frequencia_liga"] >= 0.15) or \
-               (c["valor"] is not None and c["valor"] >= 0.10 and c["prob"] >= 0.55)
-        c["confianca"] = "alta" if alta else "média"
+        score = -abs(p - TARGET_P) + (0.5 * value if value else 0)
+        if fam not in best or score > best[fam]["_s"]:
+            best[fam] = {"_s": score, "mercado_id": mid, "mercado": market_label(mid), "familia": fam,
+                         "prob": round(p, 3), "odd": o, "valor": r1(value, 3) if value is not None else None,
+                         "odd_justa": round(1 / p, 2), "odd_minima": round(1 / p, 2), "sem_odd": o is None}
+    rel = reliability or {}
+    escolhidas = sorted(best.values(), key=lambda c: (rel.get(c["familia"], 0.0), c["_s"]), reverse=True)[:limit]
+    out = []
+    for c in escolhidas:
+        c.pop("_s")
+        taxa = rel.get(c["familia"])
+        c["confianca"] = "alta" if taxa is not None and taxa >= 0.64 else "média"
+        c["pontuacao"] = round((taxa or 0.5) + (c["valor"] or 0), 3)
+        c["acerto_teste"] = round(taxa, 3) if taxa is not None else None
+        if matches is not None:
+            fr = league_freq(c["mercado_id"], matches)
+            c["frequencia_liga"] = round(fr, 3) if fr is not None else None
         out.append(c)
-        if len(out) >= limit:
-            break
     return out
 
 
@@ -609,13 +660,13 @@ def reasons(tip, pred, hi, ai, ref, model):
     f, mid = tip["familia"], tip["mercado_id"]
     out = []
     gm, gv = pred["gols_mandante"], pred["gols_visitante"]
-    if f == "gols":
+    if f in ("gols", "ambas marcam"):
         out.append(f"Gols esperados: {f1(gm)} x {f1(gv)}")
         if hi["gols_pro"] is not None:
             out.append(f"{hi['nome']} em casa: {f1(hi['gols_pro'])} gols pró e {f1(hi['gols_contra'])} contra por jogo")
         if ai["gols_pro"] is not None:
             out.append(f"{ai['nome']} fora: {f1(ai['gols_pro'])} gols pró e {f1(ai['gols_contra'])} contra por jogo")
-        if mid in ("over25", "under25") and hi["over25_pct"] is not None and ai["over25_pct"] is not None:
+        if mid.startswith("gols_total") and hi["over25_pct"] is not None and ai["over25_pct"] is not None:
             out.append(f"Mais de 2,5 gols em {hi['over25_pct']}% dos jogos do mandante em casa e "
                        f"{ai['over25_pct']}% do visitante fora")
     elif f == "1º tempo":
@@ -656,21 +707,21 @@ def risks(tip, hi, ai, ref):
     out = []
     if tip["sem_odd"]:
         minima = f"{tip['odd_minima']:.2f}"
-        out.append(f"A fonte não tem odd para este mercado: confira na casa; acima de {minima} (odd justa) a aposta tem valor")
+        out.append(f"A fonte não tem odd para este mercado: procure na casa a odd perto de {minima} ou maior")
     for t, lado in ((hi, "em casa"), (ai, "fora")):
         if t["jogos_lado"] is not None and t["jogos_lado"] < 6:
             out.append(f"Poucos jogos de {t['nome']} {lado} na temporada ({t['jogos_lado']}): a média ainda oscila")
             break
-    if f == "gols" and mid in ("over15", "over25", "btts"):
+    if f in ("gols", "ambas marcam") and ("|over|" in mid or mid == "btts|sim"):
         fraco = min((hi, ai), key=lambda t: t["gols_pro"] if t["gols_pro"] is not None else 9)
         if fraco["gols_pro"] is not None and fraco["gols_pro"] < 1.1:
             out.append(f"{fraco['nome']} marca pouco: {f1(fraco['gols_pro'])} gol por jogo")
-    if f == "gols" and mid in ("under25", "under35", "nobtts"):
+    if f in ("gols", "ambas marcam") and ("|under|" in mid or mid == "btts|nao"):
         alto = max((hi, ai), key=lambda t: t["over25_pct"] if t["over25_pct"] is not None else -1)
         if alto["over25_pct"] is not None and alto["over25_pct"] >= 55:
             out.append(f"{alto['nome']} teve mais de 2,5 gols em {alto['over25_pct']}% dos jogos")
     if f == "resultado":
-        fav_home = mid in ("casa", "1x")
+        fav_home = mid in ("res|casa", "res|1x")
         rival = ai if fav_home else hi
         if rival["momento"] is not None and rival["momento"] >= 0.5:
             out.append(f"{rival['nome']} vem em alta: {rival['pontos_ultimos5']} pontos nos últimos 5 jogos")
@@ -714,7 +765,7 @@ def highlights(hi, ai, ref):
 
 # ---------------------------------------------------------------- teste (backtest)
 
-def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=()):
+def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), reliability=None):
     """Para cada jogo, usa só os jogos anteriores, escolhe as dicas como faria no dia e confere."""
     stats = defaultdict(lambda: {"n": 0, "ok": 0, "psum": 0.0, "n_odd": 0, "lucro": 0.0})
     for code, matches in matches_by_league.items():
@@ -728,19 +779,19 @@ def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=()):
                     cache[m["date"]] = None
                 else:
                     prev_ref = [x for x in refs if x["date"] < m["date"]]
-                    cache[m["date"]] = (LeagueModel(past, prev_ref), base_rates(past))
+                    cache[m["date"]] = (LeagueModel(past, prev_ref), None)
             got = cache[m["date"]]
             if got is None:
                 continue
-            model, rates = got
+            model, _ = got
             if model.games(m["home"]) < MIN_GAMES or model.games(m["away"]) < MIN_GAMES:
                 continue
-            _, probs, _, _ = predict(model, m["home"], m["away"], m["ref"])
-            for t in pick_tips(probs, rates, m["odds"], disabled=disabled, calib=calib):
-                res = MARKETS[t["mercado_id"]][2](m)
+            _, cands, _ = predict_all(model, m["home"], m["away"], m["ref"])
+            for t in pick_tips(cands, m["odds"], disabled=disabled, calib=calib, reliability=reliability):
+                res = outcome(t["mercado_id"], m)
                 if res is None:
                     continue
-                s = stats[t["mercado_id"]]
+                s = stats[t["familia"]]
                 s["n"] += 1
                 s["ok"] += int(bool(res))
                 s["psum"] += t["prob"]
@@ -754,24 +805,28 @@ def summarize(stats):
     por, n, ok, n_odd, lucro = [], 0, 0, 0, 0.0
     for mid, s in sorted(stats.items(), key=lambda kv: -kv[1]["n"]):
         n += s["n"]; ok += s["ok"]; n_odd += s["n_odd"]; lucro += s["lucro"]
-        por.append({"mercado_id": mid, "mercado": MARKETS[mid][0], "dicas": s["n"], "acertos": s["ok"],
+        por.append({"mercado_id": mid, "mercado": FAMILY_LABEL.get(mid, mid), "dicas": s["n"], "acertos": s["ok"],
                     "taxa": round(s["ok"] / s["n"], 3) if s["n"] else None,
                     "chance_media_prevista": round(s["psum"] / s["n"], 3) if s["n"] else None,
                     "com_odd": s["n_odd"], "lucro_unidades": round(s["lucro"], 2),
-                    "roi": round(s["lucro"] / s["n_odd"], 3) if s["n_odd"] else None})
+                    "roi": round(s["lucro"] / s["n_odd"], 3) if s["n_odd"] else None,
+                    "roi_160": round((s["ok"] * (TARGET_ODD - 1) - (s["n"] - s["ok"])) / s["n"], 3) if s["n"] else None})
     return {"dicas": n, "acertos": ok, "taxa": round(ok / n, 3) if n else None,
+            "roi_160": round((ok * (TARGET_ODD - 1) - (n - ok)) / n, 3) if n else None,
             "com_odd": n_odd, "lucro_unidades": round(lucro, 2), "roi": round(lucro / n_odd, 3) if n_odd else None,
             "por_mercado": por}
 
 
 def calibration_from(stats):
-    calib, disabled = {}, []
-    for mid, s in stats.items():
+    calib, disabled, reliability = {}, [], {}
+    for fam, s in stats.items():
         if s["n"] >= 30 and s["psum"] > 0:
-            calib[mid] = max(0.6, min(1.1, s["ok"] / s["psum"]))
+            calib[fam] = max(0.75, min(1.15, s["ok"] / s["psum"]))
+        if s["n"]:
+            reliability[fam] = s["ok"] / s["n"]
         if s["n"] >= MIN_BT_TIPS and s["ok"] / s["n"] < MIN_BT_RATE:
-            disabled.append(mid)
-    return calib, disabled
+            disabled.append(fam)
+    return calib, disabled, reliability
 
 
 def find_domestic(team: str, cur_by_league: dict) -> tuple[str | None, str | None]:
@@ -846,12 +901,12 @@ def update_history(hist: list[dict], games: list[dict], cur_by_league: dict, now
                          "publicado_em": agora.isoformat(timespec="minutes"),
                          "resultado": None, "placar": None})
     for h in hist:
-        if h["resultado"] is not None or h["mercado_id"] not in MARKETS:
+        if h["resultado"] is not None:
             continue
         d = date.fromisoformat(h["data"])
         for m in cur_by_league.get(h["liga"], []):
             if m["home"] == h["mandante"] and m["away"] == h["visitante"] and abs((m["date"] - d).days) <= 1:
-                res = MARKETS[h["mercado_id"]][2](m)
+                res = outcome(h["mercado_id"], m)
                 h["placar"] = f"{int(m['hg'])} x {int(m['ag'])}"
                 h["resultado"] = "sem dado" if res is None else ("green" if res else "red")
                 break
@@ -898,10 +953,11 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
 
     # 1) calibra na temporada passada (fora da amostra) ...
     prev_stats = backtest(prev_by_league, refhist_by_league)
-    calib, disabled_list = calibration_from(prev_stats)
+    calib, disabled_list, reliability = calibration_from(prev_stats)
     disabled = set(disabled_list)
     # 2) ... e avalia na temporada atual já com a correção, como o painel publica hoje
-    perf = summarize(backtest(cur_by_league, refhist_by_league, calib=calib, disabled=disabled))
+    perf = summarize(backtest(cur_by_league, refhist_by_league, calib=calib, disabled=disabled,
+                              reliability=reliability))
     prev_summary = summarize(prev_stats)
     for item in perf["por_mercado"]:
         item["ativo"] = item["mercado_id"] not in disabled
@@ -917,7 +973,8 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
         cur_matches, hist = cur_by_league[code], refhist_by_league[code]
         xg_jogos += sum(1 for m in cur_matches if m["xg"])
         model = LeagueModel(cur_matches, hist)
-        rates = base_rates(cur_matches)
+        rates = {k: league_freq(v, cur_matches) for k, v in
+                 (("over25", "gols_total|over|2.5"), ("btts", "btts|sim"), ("casa", "res|casa"))}
         table = standings(cur_matches)
         out_leagues.append({
             "codigo": code, "nome": name, "pais": COUNTRY[code], "jogos_disputados": len(cur_matches),
@@ -953,12 +1010,13 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
             if not ref_name and fd_matches:
                 fdm = find_fdorg(fd_matches, code, d, home, away)
                 ref_name = fdorg_referee(fdm) if fdm else None
-            pred, probs, ref, _ = predict(model, home, away, ref_name)
+            pred, cands, ref = predict_all(model, home, away, ref_name)
             hi = team_info(model, table, home, "casa")
             ai = team_info(model, table, away, "fora")
             odds = row_odds(row, closing_first=False)
             enough = model.games(home) >= MIN_GAMES and model.games(away) >= MIN_GAMES
-            tips = pick_tips(probs, rates, odds, disabled=disabled, calib=calib) if enough else []
+            tips = pick_tips(cands, odds, disabled=disabled, calib=calib, reliability=reliability,
+                             matches=cur_matches) if enough else []
             for t in tips:
                 t["motivos"] = reasons(t, pred, hi, ai, ref, model)
                 t["riscos"] = risks(t, hi, ai, ref)
@@ -998,11 +1056,11 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
         "aviso": AVISO,
         "ligas": out_leagues,
         "jogos": games,
-        "desempenho": dict(perf, mercados_desligados=sorted(disabled), descricao=(
-            "Teste nos jogos já disputados desta temporada: para cada jogo, o modelo usou só os jogos anteriores a ele "
-            "e escolheu as dicas como faria hoje, com odd mínima de 1,50. A correção das chances e os mercados "
-            "desligados foram definidos na temporada passada, então este teste não usa as próprias respostas. "
-            "O lucro conta 1 unidade por dica, só nas dicas que tinham odd de fechamento.")),
+        "desempenho": dict(perf, mercados_desligados=sorted(disabled), odd_alvo=TARGET_ODD, descricao=(
+            "Para cada jogo e cada tipo de mercado, o painel escolhe a linha cuja chance fica perto de 62,5%, "
+            "ou seja, odd justa perto de 1,60. O teste refaz isso em cada jogo já disputado desta temporada, "
+            "usando só os jogos anteriores. A correção das chances e os tipos de mercado desligados vêm da temporada "
+            "passada. Para dar lucro apostando a 1,60, o acerto precisa passar de 62,5%.")),
         "historico": history_summary(history),
     }
     validate(painel)

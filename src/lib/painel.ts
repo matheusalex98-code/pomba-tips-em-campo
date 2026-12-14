@@ -48,6 +48,8 @@ export interface Dica {
   odd_minima?: Num;
   sem_odd?: boolean | null;
   pontuacao?: Num;
+  /** acerto desse tipo de mercado no teste da temporada passada */
+  acerto_teste?: Num;
 }
 
 export interface TimeInfo {
@@ -151,6 +153,7 @@ export interface MercadoDesempenho {
   com_odd?: Num;
   lucro_unidades?: Num;
   roi?: Num;
+  roi_160?: Num;
 }
 
 export interface Desempenho {
@@ -163,6 +166,9 @@ export interface Desempenho {
   com_odd?: Num;
   lucro_unidades?: Num;
   roi?: Num;
+  /** retorno se todas as dicas fossem apostadas na odd-alvo (1,60) */
+  roi_160?: Num;
+  odd_alvo?: Num;
 }
 
 export interface DicaPublicada {
