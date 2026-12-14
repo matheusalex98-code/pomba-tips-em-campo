@@ -69,6 +69,26 @@ export function alternarNoBilhete(jogo: Jogo, dica: Dica) {
   ]);
 }
 
+/** Junta várias seleções de uma vez, sem repetir as que já estão no bilhete. */
+export function adicionarVarios(pares: { jogo: Jogo; dica: Dica }[]) {
+  const atual = ler();
+  const novos = pares
+    .filter(({ jogo, dica }) => !atual.some((i) => i.chave === chaveDica(jogo, dica)))
+    .map(({ jogo, dica }) => ({
+      chave: chaveDica(jogo, dica),
+      jogo_id: jogo.id,
+      mandante: jogo.mandante ?? "",
+      visitante: jogo.visitante ?? "",
+      data: jogo.data ?? "",
+      hora: jogo.hora ?? "",
+      mercado: dica.mercado ?? "",
+      prob: dica.prob ?? null,
+      odd: dica.odd ?? null,
+      odd_minima: dica.odd_minima ?? null,
+    }));
+  if (novos.length) gravar([...atual, ...novos]);
+}
+
 export function removerDoBilhete(chave: string) {
   gravar(ler().filter((i) => i.chave !== chave));
 }

@@ -129,6 +129,34 @@ function DesempenhoPage() {
             </p>
           </Panel>
 
+          {d.principal ? (
+            <Panel className="mt-3 p-4 text-sm text-muted-foreground">
+              Só a dica principal de cada jogo (a que aparece na lista):{" "}
+              <span className="font-semibold text-foreground">{fmtProb(d.principal.taxa)}</span> de acerto em{" "}
+              {fmtInt(d.principal.dicas)}, retorno a 1,60 de{" "}
+              <span className="font-semibold text-foreground">{fmtRoi(d.principal.roi_160)}</span>.
+            </Panel>
+          ) : null}
+
+          {d.por_liga && d.por_liga.length > 0 ? (
+            <>
+              <h3 className="mt-6 px-1 text-sm font-semibold text-foreground">Por liga</h3>
+              <Panel className="mt-3 px-4">
+                <ul className="divide-y divide-border">
+                  {d.por_liga.map((l, i) => (
+                    <li key={i} className="flex items-baseline gap-3 py-2.5">
+                      <span className="min-w-0 flex-1 text-sm text-foreground">{l.liga}</span>
+                      <span className="text-xs text-muted-foreground">
+                        {fmtInt(l.dicas)} dicas, a 1,60: {fmtRoi(l.roi_160)}
+                      </span>
+                      <span className="wide w-12 shrink-0 text-right text-sm font-bold text-foreground">{fmtProb(l.taxa)}</span>
+                    </li>
+                  ))}
+                </ul>
+              </Panel>
+            </>
+          ) : null}
+
           <h3 className="mt-6 px-1 text-sm font-semibold text-foreground">Por mercado</h3>
           <p className="mt-1 px-1 text-xs text-muted-foreground">
             A barra é o acerto real. O risco branco é a chance que o modelo previa em média.

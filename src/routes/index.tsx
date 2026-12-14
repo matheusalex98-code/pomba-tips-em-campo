@@ -26,8 +26,10 @@ import {
   tempoAte,
   type Dica,
   type Jogo,
+  type Painel,
   type TimeInfo,
 } from "@/lib/painel";
+import { adicionarVarios } from "@/lib/bilhete";
 import { cn } from "@/lib/utils";
 
 interface JogosSearch {
@@ -252,6 +254,58 @@ function DicaDoDia({ jogos, titulo }: { jogos: Jogo[]; titulo: string }) {
   );
 }
 
+function BilheteDoDiaPainel({ bilhete, jogos }: { bilhete: NonNullable<Painel["bilhete_do_dia"]>; jogos: Jogo[] }) {
+  const itens = bilhete.itens ?? [];
+  if (itens.length < 2) return null;
+  const pares = itens
+    .map((i) => {
+      const jogo = jogos.find((j) => j.id === i.jogo_id);
+      const dica = jogo?.dicas?.find((d) => d.mercado_id === i.mercado_id);
+      return jogo && dica ? { jogo, dica } : null;
+    })
+    .filter((x): x is { jogo: Jogo; dica: Dica } => x !== null);
+  return (
+    <Panel className="mt-4 overflow-hidden">
+      <div className="flex items-baseline justify-between border-b border-border px-4 py-3">
+        <h2 className="text-sm font-semibold text-foreground">Bilhete do dia</h2>
+        <span className="text-xs text-muted-foreground">{rotuloDia(bilhete.data ?? "", hojeBrasilia())}</span>
+      </div>
+      <ul className="divide-y divide-border">
+        {itens.map((i, k) => (
+          <li key={k} className="flex items-center gap-3 px-4 py-2.5">
+            <div className="min-w-0 flex-1">
+              <p className="truncate text-sm font-medium text-foreground">{i.mercado}</p>
+              <p className="truncate text-xs text-muted-foreground">
+                {i.mandante} x {i.visitante}, {i.hora}
+              </p>
+            </div>
+            <span className="wide shrink-0 text-sm font-bold text-foreground">{fmtOdd(i.odd ?? i.odd_justa ?? null)}</span>
+          </li>
+        ))}
+      </ul>
+      <div className="flex items-center justify-between gap-3 bg-primary px-4 py-3 text-primary-foreground">
+        <div>
+          <p className="text-[11px] text-primary-foreground/75">Odd justa total</p>
+          <p className="wide text-xl font-extrabold leading-none">{fmtOdd(bilhete.odd_justa ?? null)}</p>
+        </div>
+        <div className="text-right">
+          <p className="text-[11px] text-primary-foreground/75">Chance de bater tudo</p>
+          <p className="wide text-xl font-extrabold leading-none">{fmtProb(bilhete.prob)}</p>
+        </div>
+      </div>
+      {pares.length > 0 ? (
+        <button
+          type="button"
+          onClick={() => adicionarVarios(pares)}
+          className="w-full border-t border-border px-4 py-2.5 text-sm font-semibold text-primary hover:bg-foreground/5"
+        >
+          Usar no meu bilhete
+        </button>
+      ) : null}
+    </Panel>
+  );
+}
+
 function ComoLer() {
   return (
     <details className="group mt-4 rounded-xl bg-card px-4 py-3 text-sm">
@@ -419,6 +473,7 @@ function JogosPage() {
       </Rolagem>
 
       <DicaDoDia jogos={visiveis} titulo={tituloDestaque} />
+      {data.bilhete_do_dia ? <BilheteDoDiaPainel bilhete={data.bilhete_do_dia} jogos={jogos} /> : null}
       <ComoLer />
 
       <div className="mt-6 space-y-3">

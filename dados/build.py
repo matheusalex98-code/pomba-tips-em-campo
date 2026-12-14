@@ -794,7 +794,8 @@ def highlights(hi, ai, ref):
 
 # ---------------------------------------------------------------- teste (backtest)
 
-def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), reliability=None):
+def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), reliability=None, extra=None):
+    """extra (opcional): dict que recebe acerto por liga ("liga:<código>") e da dica principal ("principal")."""
     """Para cada jogo, usa só os jogos anteriores, escolhe as dicas como faria no dia e confere."""
     stats = defaultdict(lambda: {"n": 0, "ok": 0, "psum": 0.0, "n_odd": 0, "lucro": 0.0})
     for code, matches in matches_by_league.items():
@@ -816,10 +817,15 @@ def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), rel
             if model.games(m["home"]) < MIN_GAMES or model.games(m["away"]) < MIN_GAMES:
                 continue
             _, cands, _ = predict_all(model, m["home"], m["away"], m["ref"])
-            for t in pick_tips(cands, m["odds"], disabled=disabled, calib=calib, reliability=reliability):
+            for i, t in enumerate(pick_tips(cands, m["odds"], disabled=disabled, calib=calib, reliability=reliability)):
                 res = outcome(t["mercado_id"], m)
                 if res is None:
                     continue
+                if extra is not None:
+                    for chave in ([f"liga:{code}"] + (["principal"] if i == 0 else [])):
+                        e2 = extra.setdefault(chave, {"n": 0, "ok": 0})
+                        e2["n"] += 1
+                        e2["ok"] += int(bool(res))
                 s = stats[t["familia"]]
                 s["n"] += 1
                 s["ok"] += int(bool(res))
@@ -985,8 +991,19 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
     calib, disabled_list, reliability = calibration_from(prev_stats)
     disabled = set(disabled_list)
     # 2) ... e avalia na temporada atual já com a correção, como o painel publica hoje
+    extra = {}
     perf = summarize(backtest(cur_by_league, refhist_by_league, calib=calib, disabled=disabled,
-                              reliability=reliability))
+                              reliability=reliability, extra=extra))
+    perf["por_liga"] = sorted(
+        [{"liga": LEAGUES[k.split(":", 1)[1]], "dicas": v["n"], "acertos": v["ok"],
+          "taxa": round(v["ok"] / v["n"], 3) if v["n"] else None,
+          "roi_160": round((v["ok"] * (TARGET_ODD - 1) - (v["n"] - v["ok"])) / v["n"], 3) if v["n"] else None}
+         for k, v in extra.items() if k.startswith("liga:")],
+        key=lambda x: -(x["taxa"] or 0))
+    pr = extra.get("principal")
+    if pr and pr["n"]:
+        perf["principal"] = {"dicas": pr["n"], "acertos": pr["ok"], "taxa": round(pr["ok"] / pr["n"], 3),
+                             "roi_160": round((pr["ok"] * (TARGET_ODD - 1) - (pr["n"] - pr["ok"])) / pr["n"], 3)}
     prev_summary = summarize(prev_stats)
     for item in perf["por_mercado"]:
         item["ativo"] = item["mercado_id"] not in disabled
@@ -1073,6 +1090,7 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
     games.extend(extra_competitions(fd_matches, cur_by_league, refhist_by_league, now_utc))
     games.sort(key=lambda g: (g["data"], g["hora"], g["liga"]))
     history = update_history(history, games, cur_by_league, now_utc)
+    bilhete = bilhete_do_dia(games, now_utc)
     dados_ate = max((m["date"] for ms in cur_by_league.values() for m in ms), default=None)
     painel = {
         "gerado_em": now_utc.astimezone(BRT).isoformat(timespec="minutes"),
@@ -1092,9 +1110,37 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
             "passada; resultado e gols ficam sempre ligados. Para dar lucro apostando a 1,60, o acerto precisa passar "
             "de 62,5%.")),
         "historico": history_summary(history),
+        "bilhete_do_dia": bilhete,
     }
     validate(painel)
     return painel, history
+
+
+def bilhete_do_dia(games: list[dict], now_utc: datetime, tamanho: int = 3) -> dict | None:
+    """Múltipla automática: a dica principal de jogos diferentes do primeiro dia com jogos ainda por começar,
+    escolhendo as de tipo de mercado que mais acertou no teste."""
+    agora = now_utc.astimezone(BRT)
+    futuros = [g for g in games if g["dicas"]
+               and datetime.fromisoformat(f"{g['data']}T{g['hora']}").replace(tzinfo=BRT) > agora]
+    if len(futuros) < 2:
+        return None
+    dia = min(g["data"] for g in futuros)
+    do_dia = [g for g in futuros if g["data"] == dia]
+    if len(do_dia) < 2:
+        do_dia = futuros
+    opcoes = []
+    for g in do_dia:
+        t = g["dicas"][0]
+        opcoes.append(((t.get("acerto_teste") or 0) + (t.get("valor") or 0), g, t))
+    opcoes.sort(key=lambda x: x[0], reverse=True)
+    itens, prob, odd_justa = [], 1.0, 1.0
+    for _, g, t in opcoes[:tamanho]:
+        itens.append({"jogo_id": g["id"], "mercado_id": t["mercado_id"], "mandante": g["mandante"],
+                      "visitante": g["visitante"], "liga_nome": g["liga_nome"], "data": g["data"], "hora": g["hora"],
+                      "mercado": t["mercado"], "prob": t["prob"], "odd": t["odd"], "odd_justa": t["odd_justa"]})
+        prob *= t["prob"]
+        odd_justa *= t["odd_justa"]
+    return {"data": dia, "itens": itens, "prob": round(prob, 3), "odd_justa": round(odd_justa, 2)}
 
 
 def validate(p: dict):

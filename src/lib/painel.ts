@@ -161,6 +161,25 @@ export interface MercadoDesempenho {
   roi_160?: Num;
 }
 
+export interface BilheteDoDia {
+  data?: Txt;
+  prob?: Num;
+  odd_justa?: Num;
+  itens?: {
+    jogo_id?: Txt;
+    mercado_id?: Txt;
+    mandante?: Txt;
+    visitante?: Txt;
+    liga_nome?: Txt;
+    data?: Txt;
+    hora?: Txt;
+    mercado?: Txt;
+    prob?: Num;
+    odd?: Num;
+    odd_justa?: Num;
+  }[] | null;
+}
+
 export interface Desempenho {
   dicas?: Num;
   acertos?: Num;
@@ -171,6 +190,9 @@ export interface Desempenho {
   com_odd?: Num;
   lucro_unidades?: Num;
   roi?: Num;
+  por_liga?: { liga?: Txt; dicas?: Num; acertos?: Num; taxa?: Num; roi_160?: Num }[] | null;
+  /** só a primeira dica de cada jogo (a que aparece na lista) */
+  principal?: { dicas?: Num; acertos?: Num; taxa?: Num; roi_160?: Num } | null;
   /** retorno se todas as dicas fossem apostadas na odd-alvo (1,60) */
   roi_160?: Num;
   odd_alvo?: Num;
@@ -214,6 +236,7 @@ export interface Painel {
   jogos?: Jogo[] | null;
   desempenho?: Desempenho | null;
   historico?: Historico | null;
+  bilhete_do_dia?: BilheteDoDia | null;
   dados_ate?: Txt;
   odd_minima?: Num;
   xg_jogos?: Num;
