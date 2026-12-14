@@ -487,6 +487,7 @@ LEGACY = {"over15": "gols_total|over|1.5", "over25": "gols_total|over|2.5", "und
 FAMILY_LABEL = {"gols": "Gols (total)", "1º tempo": "Gols no 1º tempo", "escanteios": "Escanteios (total)",
                 "escanteios do time": "Escanteios de um time", "cartões": "Cartões (total)",
                 "cartões do time": "Cartões de um time", "ambas marcam": "Ambas marcam", "resultado": "Resultado"}
+SEMPRE_ATIVAS = {"resultado", "gols", "ambas marcam"}  # pedido do Matheus: nunca desligar automaticamente
 MIN_BT_TIPS = 60     # família com pelo menos isso de dicas no teste...
 MIN_BT_RATE = 0.55   # ...e acerto abaixo disso deixa de ser sugerida
 
@@ -556,7 +557,7 @@ def league_freq(mid: str, matches: list[dict]) -> float | None:
     return sum(vals) / len(vals) if len(vals) >= 15 else None
 
 
-def pick_tips(cands: dict, odds=None, limit=3, disabled=(), calib=None, reliability=None, matches=None):
+def pick_tips(cands: dict, odds=None, limit=4, disabled=(), calib=None, reliability=None, matches=None):
     """Para cada família, a linha cuja chance fica mais perto de 62,5% (odd justa ~1,60).
 
     Com odd real na fonte: a odd precisa ser >= 1,50 e pagar acima da chance (valor).
@@ -824,7 +825,7 @@ def calibration_from(stats):
             calib[fam] = max(0.75, min(1.15, s["ok"] / s["psum"]))
         if s["n"]:
             reliability[fam] = s["ok"] / s["n"]
-        if s["n"] >= MIN_BT_TIPS and s["ok"] / s["n"] < MIN_BT_RATE:
+        if s["n"] >= MIN_BT_TIPS and s["ok"] / s["n"] < MIN_BT_RATE and fam not in SEMPRE_ATIVAS:
             disabled.append(fam)
     return calib, disabled, reliability
 
@@ -1060,7 +1061,8 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
             "Para cada jogo e cada tipo de mercado, o painel escolhe a linha cuja chance fica perto de 62,5%, "
             "ou seja, odd justa perto de 1,60. O teste refaz isso em cada jogo já disputado desta temporada, "
             "usando só os jogos anteriores. A correção das chances e os tipos de mercado desligados vêm da temporada "
-            "passada. Para dar lucro apostando a 1,60, o acerto precisa passar de 62,5%.")),
+            "passada; resultado e gols ficam sempre ligados. Para dar lucro apostando a 1,60, o acerto precisa passar "
+            "de 62,5%.")),
         "historico": history_summary(history),
     }
     validate(painel)
