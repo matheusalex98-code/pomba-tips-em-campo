@@ -70,6 +70,8 @@ export interface TimeInfo {
   btts_pct?: Num;
   sem_sofrer_pct?: Num;
   gols_1t?: Num;
+  /** liga nacional de onde vêm os números (jogos de copa) */
+  liga_origem?: Txt;
 }
 
 export interface Previsao {
@@ -134,6 +136,8 @@ export interface Jogo {
   dicas?: Dica[] | null;
   destaques?: string[] | null;
   dados_suficientes?: boolean | null;
+  /** explicação quando o jogo não recebe dica automática (ex.: Champions League) */
+  observacao?: Txt;
 }
 
 export interface MercadoDesempenho {

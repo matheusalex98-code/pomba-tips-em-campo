@@ -266,7 +266,11 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                 <TeamBadge nome={t.nome} size="lg" />
                 <h1 className="mt-2 w-full text-base font-bold leading-tight text-foreground">{t.nome}</h1>
                 <p className="mt-0.5 text-xs text-muted-foreground">
-                  {fmtPosicao(t.info?.posicao)} {t.lado}
+                  {t.info?.liga_origem
+                    ? `${fmtPosicao(t.info.posicao)} na ${t.info.liga_origem}`
+                    : jogo.observacao
+                      ? "liga não acompanhada"
+                      : `${fmtPosicao(t.info?.posicao)} ${t.lado}`}
                 </p>
                 <div className="mt-2">
                   <FormDots forma={t.info?.forma} />
@@ -284,7 +288,11 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
           Árbitro: <span className="text-foreground">{nomeArbitro ?? "a definir"}</span>
           {arb?.usado ? `, ${fmtNum(arb.cartoes_media)} cartões por jogo` : ""}
         </p>
-        {jogo.dados_suficientes === false ? (
+        {jogo.observacao ? (
+          <p className="mt-3 rounded-xl border border-dashed border-border px-3 py-2.5 text-xs leading-relaxed text-muted-foreground">
+            {jogo.observacao}
+          </p>
+        ) : jogo.dados_suficientes === false ? (
           <p className="mt-3 text-center text-xs text-muted-foreground">
             Um dos times tem poucos jogos na temporada: números menos confiáveis.
           </p>

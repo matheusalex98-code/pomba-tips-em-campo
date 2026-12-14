@@ -331,7 +331,7 @@ function LinhaJogo({ jogo }: { jogo: Jogo }) {
         </div>
       ) : (
         <p className="mt-3 rounded-xl border border-dashed border-border px-3 py-2.5 text-sm text-muted-foreground">
-          Sem dica forte neste jogo
+          {jogo.observacao ? "Jogo de copa: sem dica automática" : "Sem dica forte neste jogo"}
         </p>
       )}
     </Link>
@@ -373,8 +373,11 @@ function JogosPage() {
   const doDia = filtrarJogos(jogos, { dia: filtros.dia });
   const contagemLiga = new Map<string, number>();
   for (const j of doDia) contagemLiga.set(j.liga ?? "", (contagemLiga.get(j.liga ?? "") ?? 0) + 1);
-  const ligas = (data.ligas ?? [])
-    .map((l) => ({ codigo: l.codigo, nome: l.nome ?? l.codigo, n: contagemLiga.get(l.codigo) ?? 0 }))
+  const conhecidas = new Set((data.ligas ?? []).map((l) => l.codigo));
+  const copas = [...new Map(jogos.filter((j) => j.liga && !conhecidas.has(j.liga)).map((j) => [j.liga ?? "", j.liga_nome ?? j.liga ?? ""]))]
+    .map(([codigo, nome]) => ({ codigo, nome }));
+  const ligas = [...copas, ...(data.ligas ?? []).map((l) => ({ codigo: l.codigo, nome: l.nome ?? l.codigo }))]
+    .map((l) => ({ ...l, n: contagemLiga.get(l.codigo) ?? 0 }))
     .filter((l) => l.n > 0 || l.codigo === filtros.liga);
 
   const visiveis = filtrarJogos(jogos, {
