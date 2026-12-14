@@ -533,7 +533,7 @@ def pick_tips(probs, rates, odds=None, limit=3, disabled=(), calib=None):
         score = (value if value is not None else 0) + 0.5 * edge
         cands.append({"mercado_id": mid, "mercado": label, "familia": fam, "prob": round(p, 3),
                       "frequencia_liga": round(base, 3), "odd": o, "valor": r1(value, 3) if value is not None else None,
-                      "odd_justa": round(1 / p, 2), "odd_minima": round(max(MIN_ODD, 1 / p), 2),
+                      "odd_justa": round(1 / p, 2), "odd_minima": round(1 / p, 2),
                       "sem_odd": o is None, "pontuacao": round(score, 3)})
     cands.sort(key=lambda c: c["pontuacao"], reverse=True)
     out, seen = [], set()
@@ -656,7 +656,7 @@ def risks(tip, hi, ai, ref):
     out = []
     if tip["sem_odd"]:
         minima = f"{tip['odd_minima']:.2f}"
-        out.append(f"A fonte não tem odd para este mercado: só vale a pena se a casa pagar {minima} ou mais")
+        out.append(f"A fonte não tem odd para este mercado: confira na casa; acima de {minima} (odd justa) a aposta tem valor")
     for t, lado in ((hi, "em casa"), (ai, "fora")):
         if t["jogos_lado"] is not None and t["jogos_lado"] < 6:
             out.append(f"Poucos jogos de {t['nome']} {lado} na temporada ({t['jogos_lado']}): a média ainda oscila")

@@ -213,7 +213,7 @@ function Segmentado({ modo, onChange }: { modo: Modo; onChange: (m: Modo) => voi
 
 /** Odd da dica ou, sem odd na fonte, a odd mínima que a casa precisa pagar. */
 function textoOdd(d: Dica): string {
-  return d.odd != null ? `odd ${fmtOdd(d.odd)}` : `sem odd, mín. ${fmtOdd(d.odd_minima ?? null)}`;
+  return d.odd != null ? `odd ${fmtOdd(d.odd)}` : `sem odd, justa ${fmtOdd(d.odd_justa ?? d.odd_minima ?? null)}`;
 }
 
 /** A dica mais forte do recorte atual (maior pontuação: valor da odd + vantagem sobre a liga). */
@@ -266,8 +266,8 @@ function ComoLer() {
         </li>
         <li>Siglas como JUV e MON são abreviações dos times, como no placar da TV.</li>
         <li>
-          A porcentagem é a chance estimada. Com odd, a dica só aparece se a odd for 1,50 ou mais e pagar acima da chance.
-          Sem odd na fonte, mostramos a odd mínima que a casa precisa pagar para valer a pena.
+          A porcentagem é a chance estimada. Com odd na fonte, a dica só aparece se a odd for 1,50 ou mais e pagar acima da chance.
+          Sem odd na fonte, mostramos a odd justa: se a casa pagar mais que ela, a aposta tem valor.
         </li>
       </ul>
     </details>

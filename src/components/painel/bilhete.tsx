@@ -91,7 +91,7 @@ export function BilheteDrawer({ aberto, onAbertoChange }: { aberto: boolean; onA
                     </p>
                     <p className="mt-0.5 text-xs text-muted-foreground">
                       Chance {fmtProb(i.prob)},{" "}
-                      {i.odd != null ? `odd ${fmtOdd(i.odd)}` : `sem odd na fonte (mínima ${fmtOdd(i.odd_minima)})`}
+                      {i.odd != null ? `odd ${fmtOdd(i.odd)}` : `sem odd na fonte (justa ${fmtOdd(i.odd_minima)})`}
                     </p>
                   </div>
                   <button

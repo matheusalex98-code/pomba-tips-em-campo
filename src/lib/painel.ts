@@ -412,7 +412,7 @@ export function combinarBilhete(itens: ItemBilhete[]): {
 
 /** Texto pronto para colar no Telegram/WhatsApp. */
 export function textoDica(jogo: Jogo, dica: Dica): string {
-  const odd = ehNumero(dica.odd) ? `Odd ${fmtOdd(dica.odd)}` : `Odd mínima ${fmtOdd(dica.odd_minima ?? null)}`;
+  const odd = ehNumero(dica.odd) ? `Odd ${fmtOdd(dica.odd)}` : `Odd justa ${fmtOdd(dica.odd_justa ?? dica.odd_minima ?? null)}`;
   return [
     `⚽ ${jogo.mandante ?? ""} x ${jogo.visitante ?? ""}`,
     `🏆 ${jogo.liga_nome ?? ""}, ${diaMes(jogo.data)} às ${jogo.hora ?? ""}`,

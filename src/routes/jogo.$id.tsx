@@ -348,8 +348,8 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                           <p className="text-sm font-semibold text-foreground">não tem, confira na casa</p>
                         </div>
                         <div className="rounded-lg bg-background/55 px-3 py-2">
-                          <p className="text-muted-foreground">Só vale a partir de</p>
-                          <p className="wide text-base font-bold text-primary">{fmtOdd(d.odd_minima ?? null)}</p>
+                          <p className="text-muted-foreground">Odd justa (acima dela, tem valor)</p>
+                          <p className="wide text-base font-bold text-primary">{fmtOdd(d.odd_justa ?? d.odd_minima ?? null)}</p>
                         </div>
                       </>
                     )}
