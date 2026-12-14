@@ -1,7 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
 
-import { EmptyState, ErrorState, LoadingState, Meter } from "@/components/painel/ui";
+import { EmptyState, ErrorState, LoadingState, Meter, Panel } from "@/components/painel/ui";
 import { fmtInt, fmtProb, painelQueryOptions } from "@/lib/painel";
 import { cn } from "@/lib/utils";
 
@@ -39,7 +39,8 @@ function DesempenhoPage() {
   const inativos = mercados.filter((m) => !ativos.includes(m));
 
   return (
-    <div className="pt-6">
+    <div className="pt-4">
+      <Panel className="p-5">
       <p className="text-sm text-muted-foreground">Acerto das dicas na temporada</p>
       <p className="wide mt-1 text-7xl font-extrabold leading-none tracking-tight text-primary">
         {fmtProb(d.taxa)}
@@ -50,20 +51,22 @@ function DesempenhoPage() {
       {d.descricao ? (
         <p className="mt-3 max-w-prose text-sm leading-relaxed text-muted-foreground">{d.descricao}</p>
       ) : null}
+      </Panel>
 
-      <h2 className="mt-9 border-b border-border pb-2 text-lg font-semibold text-foreground">Por mercado</h2>
-      <p className="mt-2 text-xs text-muted-foreground">
+      <h2 className="mt-8 px-1 text-base font-semibold text-foreground">Por mercado</h2>
+      <p className="mt-1 px-1 text-xs text-muted-foreground">
         A barra é o acerto real. O risco branco é a chance que o modelo previa em média: barra
         passando do risco quer dizer que o modelo foi conservador.
       </p>
       {mercados.length === 0 ? (
         <EmptyState>Sem dados por mercado.</EmptyState>
       ) : (
-        <ul className="mt-2">
+        <Panel className="mt-3 px-4">
+        <ul className="divide-y divide-border">
           {[...ativos, ...inativos].map((m, i) => {
             const off = inativos.includes(m);
             return (
-              <li key={m.mercado_id ?? m.mercado ?? i} className="border-b border-border py-3">
+              <li key={m.mercado_id ?? m.mercado ?? i} className="py-3">
                 <div className="flex items-baseline gap-3">
                   <span className={cn("min-w-0 flex-1 text-sm", off ? "text-muted-foreground" : "text-foreground")}>
                     {m.mercado ?? "–"}
@@ -88,6 +91,7 @@ function DesempenhoPage() {
             );
           })}
         </ul>
+        </Panel>
       )}
     </div>
   );

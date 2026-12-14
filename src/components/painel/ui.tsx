@@ -95,22 +95,55 @@ export function Meter({
   );
 }
 
+/** Sigla do time como no placar da TV: "Juventus" -> "JUV", "Sp Braga" -> "SPB". */
+export function siglaTime(nome: string | null | undefined): string {
+  const limpo = (nome ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9 ]/g, " ").trim();
+  if (!limpo) return "–";
+  const partes = limpo.split(/\s+/);
+  if (partes.length >= 2 && (partes[0]!.length <= 3 || partes[1]!.length <= 3)) {
+    return (partes[0]!.slice(0, 2) + partes[1]!.slice(0, 1)).toUpperCase();
+  }
+  return partes[0]!.slice(0, 3).toUpperCase();
+}
+
+export function TeamBadge({ nome, size = "sm" }: { nome: string | null | undefined; size?: "sm" | "lg" }) {
+  return (
+    <span
+      aria-hidden="true"
+      className={cn(
+        "wide grid shrink-0 place-items-center rounded-full border border-foreground/25 bg-background/60 font-bold text-foreground",
+        size === "lg" ? "size-14 text-sm" : "size-7 text-[9px]",
+      )}
+    >
+      {siglaTime(nome)}
+    </span>
+  );
+}
+
+/** Bloco de conteúdo: superfície um tom acima do gramado. */
+export function Panel({ children, className }: { children: ReactNode; className?: string }) {
+  return <div className={cn("rounded-2xl bg-card", className)}>{children}</div>;
+}
+
 export function Section({
   titulo,
   children,
   aside,
+  solto = false,
 }: {
   titulo: string;
   children: ReactNode;
   aside?: ReactNode;
+  /** true: os filhos já trazem seus próprios blocos. */
+  solto?: boolean;
 }) {
   return (
-    <section className="mt-9">
-      <div className="mb-3 flex items-baseline justify-between gap-3 border-b border-border pb-2">
-        <h2 className="text-lg font-semibold text-foreground">{titulo}</h2>
+    <section className="mt-8">
+      <div className="mb-3 flex items-baseline justify-between gap-3 px-1">
+        <h2 className="text-base font-semibold text-foreground">{titulo}</h2>
         {aside ? <div className="text-xs text-muted-foreground">{aside}</div> : null}
       </div>
-      {children}
+      {solto ? children : <Panel className="px-4 py-3">{children}</Panel>}
     </section>
   );
 }

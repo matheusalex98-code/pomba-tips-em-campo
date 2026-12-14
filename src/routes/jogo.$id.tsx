@@ -10,7 +10,9 @@ import {
   FormDots,
   LoadingState,
   Meter,
+  Panel,
   Section,
+  TeamBadge,
 } from "@/components/painel/ui";
 import {
   dataCompleta,
@@ -118,6 +120,30 @@ function LinhaChance({
   );
 }
 
+function BlocoMercado({
+  titulo,
+  esperado,
+  children,
+}: {
+  titulo: string;
+  esperado?: string;
+  children: ReactNode;
+}) {
+  return (
+    <Panel className="px-4 pb-2 pt-3.5">
+      <div className="flex items-baseline justify-between">
+        <h3 className="text-sm font-semibold text-foreground">{titulo}</h3>
+        {esperado ? (
+          <span className="text-xs text-muted-foreground">
+            esperados <span className="wide text-base font-bold text-foreground">{esperado}</span>
+          </span>
+        ) : null}
+      </div>
+      <div className="mt-1">{children}</div>
+    </Panel>
+  );
+}
+
 /** Barra única dividida em vitória do mandante, empate e vitória do visitante. */
 function Barra1x2({
   casa,
@@ -177,7 +203,7 @@ function LinhaEspelho({
   const max = Math.max(a ?? 0, b ?? 0) || 1;
   const temBarra = a != null || b != null;
   return (
-    <div className="border-b border-border py-2.5">
+    <div className="border-b border-border py-2.5 last:border-0">
       <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3">
         <span className="wide text-base font-bold text-foreground">{textoCasa}</span>
         <span className="text-center text-xs text-muted-foreground">{rotulo}</span>
@@ -215,132 +241,140 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
     <article className="pt-2">
       <Voltar />
 
-      <header className="mt-2">
-        <p className="text-sm text-muted-foreground">
+      <Panel className="mt-2 px-4 pb-4 pt-3">
+        <p className="text-center text-xs text-muted-foreground">
           {[jogo.liga_nome, jogo.pais].filter(Boolean).join(", ")}
         </p>
-        <div className="mt-3 space-y-1.5">
+        <div className="mt-4 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-start gap-2">
           {[
             { nome: nomeCasa, info: casa, lado: "em casa" },
+            null,
             { nome: nomeFora, info: fora, lado: "fora" },
-          ].map((t) => (
-            <div key={t.lado} className="flex items-center gap-3">
-              <h1 className="wide min-w-0 flex-1 text-[1.65rem] font-extrabold leading-tight tracking-tight text-foreground">
-                {t.nome}
-              </h1>
-              <span className="shrink-0 text-right text-xs leading-tight text-muted-foreground">
-                {fmtPosicao(t.info?.posicao)}
-                <br />
-                {t.lado}
-              </span>
-            </div>
-          ))}
+          ].map((t, i) =>
+            t ? (
+              <div key={t.lado} className="flex min-w-0 flex-col items-center text-center">
+                <TeamBadge nome={t.nome} size="lg" />
+                <h1 className="mt-2 w-full text-base font-bold leading-tight text-foreground">{t.nome}</h1>
+                <p className="mt-0.5 text-xs text-muted-foreground">
+                  {fmtPosicao(t.info?.posicao)} {t.lado}
+                </p>
+                <div className="mt-2">
+                  <FormDots forma={t.info?.forma} />
+                </div>
+              </div>
+            ) : (
+              <div key={i} className="flex flex-col items-center pt-2.5">
+                <span className="wide text-2xl font-extrabold leading-none text-primary">{jogo.hora ?? "–"}</span>
+                <span className="mt-1.5 text-xs text-muted-foreground">{quando}</span>
+              </div>
+            ),
+          )}
         </div>
-        <p className="mt-4 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm">
-          <span className="wide font-bold text-primary">{jogo.hora ?? "–"}</span>
-          <span className="text-muted-foreground">{quando}</span>
-          <span className="text-muted-foreground">
-            Árbitro: <span className="text-foreground">{nomeArbitro ?? "a definir"}</span>
-          </span>
+        <p className="mt-4 rounded-xl bg-background/55 px-3 py-2 text-center text-xs text-muted-foreground">
+          Árbitro: <span className="text-foreground">{nomeArbitro ?? "a definir"}</span>
+          {arb?.usado ? `, ${fmtNum(arb.cartoes_media)} cartões por jogo` : ""}
         </p>
         {jogo.dados_suficientes === false ? (
-          <p className="mt-3 border-l-2 border-primary pl-3 text-xs text-muted-foreground">
-            Um dos times tem poucos jogos na temporada. Os números desta partida são menos confiáveis.
+          <p className="mt-3 text-center text-xs text-muted-foreground">
+            Um dos times tem poucos jogos na temporada: números menos confiáveis.
           </p>
         ) : null}
-      </header>
+      </Panel>
 
-      <Section titulo="Dicas">
+      <Section titulo="Dicas" solto>
         {dicas.length === 0 ? (
           <EmptyState>Nenhum mercado passou no filtro de confiança para este jogo.</EmptyState>
         ) : (
-          <ul className="space-y-6">
+          <ul className="space-y-3">
             {dicas.map((d, i) => (
               <li key={d.mercado_id ?? i}>
-                <div className="flex items-center gap-3">
-                  <CardMarker confianca={d.confianca} />
-                  <h3 className="min-w-0 flex-1 text-base font-semibold leading-snug text-foreground">
-                    {d.mercado ?? "Dica"}
-                  </h3>
-                  <span className="wide shrink-0 text-2xl font-extrabold leading-none text-primary">
-                    {fmtProb(d.prob)}
-                  </span>
-                </div>
-                <p className="mt-1 pl-[1.375rem] text-xs text-muted-foreground">
-                  {(d.confianca ?? "").toLowerCase() === "alta" ? "Confiança alta" : "Confiança média"}
-                  {d.odd != null ? `, odd ${fmtOdd(d.odd)}` : ""}
-                </p>
-                {d.motivos && d.motivos.length > 0 ? (
-                  <ul className="ml-[0.3rem] mt-2.5 space-y-1.5 border-l border-foreground/25 pl-4 text-sm leading-snug text-muted-foreground">
-                    {d.motivos.map((m, k) => (
-                      <li key={k}>{m}</li>
-                    ))}
-                  </ul>
-                ) : null}
+                <Panel className="p-4">
+                  <div className="flex items-start gap-3">
+                    <span className="pt-1">
+                      <CardMarker confianca={d.confianca} />
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <h3 className="text-base font-semibold leading-snug text-foreground">{d.mercado ?? "Dica"}</h3>
+                      <p className="mt-0.5 text-xs text-muted-foreground">
+                        {(d.confianca ?? "").toLowerCase() === "alta" ? "Confiança alta" : "Confiança média"}
+                        {d.odd != null ? `, odd ${fmtOdd(d.odd)}` : ""}
+                      </p>
+                    </div>
+                    <span className="wide shrink-0 text-3xl font-extrabold leading-none text-primary">
+                      {fmtProb(d.prob)}
+                    </span>
+                  </div>
+                  <div className="mt-4">
+                    <Meter value={d.prob} destaque marca={d.frequencia_liga} />
+                    <p className="mt-1.5 text-[11px] text-muted-foreground">
+                      O risco marca quanto esse mercado acontece na liga: {fmtProb(d.frequencia_liga)}
+                    </p>
+                  </div>
+                  {d.motivos && d.motivos.length > 0 ? (
+                    <ul className="mt-4 space-y-2 border-t border-border pt-3 text-sm leading-snug text-muted-foreground">
+                      {d.motivos.slice(0, -1).map((m, k) => (
+                        <li key={k} className="flex gap-2.5">
+                          <span aria-hidden="true" className="mt-[0.45rem] size-1 shrink-0 rounded-full bg-foreground/50" />
+                          {m}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
+                </Panel>
               </li>
             ))}
           </ul>
         )}
       </Section>
 
-      <Section titulo="Previsão">
+      <Section titulo="Previsão" solto>
         {!prev ? (
           <EmptyState>Previsão indisponível para este jogo.</EmptyState>
         ) : (
-          <div>
-            <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-end gap-3">
-              <span className="truncate text-xs text-muted-foreground">{nomeCasa}</span>
-              <span className="wide text-center text-4xl font-extrabold leading-none text-foreground">
-                {fmtNum(prev.gols_mandante, 1)}
-                <span className="mx-2 text-xl font-medium text-muted-foreground">x</span>
-                {fmtNum(prev.gols_visitante, 1)}
-              </span>
-              <span className="truncate text-right text-xs text-muted-foreground">{nomeFora}</span>
-            </div>
-            <p className="mt-1.5 text-center text-xs text-muted-foreground">gols esperados</p>
+          <div className="space-y-3">
+            <Panel className="p-4">
+              <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3">
+                <span className="truncate text-xs text-muted-foreground">{nomeCasa}</span>
+                <span className="wide text-center text-4xl font-extrabold leading-none text-foreground">
+                  {fmtNum(prev.gols_mandante, 1)}
+                  <span className="mx-2 text-xl font-medium text-muted-foreground">x</span>
+                  {fmtNum(prev.gols_visitante, 1)}
+                </span>
+                <span className="truncate text-right text-xs text-muted-foreground">{nomeFora}</span>
+              </div>
+              <p className="mt-1.5 text-center text-xs text-muted-foreground">gols esperados</p>
+              <div className="mt-5">
+                <Barra1x2
+                  casa={prob?.casa}
+                  empate={prob?.empate}
+                  fora={prob?.fora}
+                  nomeCasa={nomeCasa}
+                  nomeFora={nomeFora}
+                />
+              </div>
+            </Panel>
 
-            <div className="mt-6">
-              <Barra1x2
-                casa={prob?.casa}
-                empate={prob?.empate}
-                fora={prob?.fora}
-                nomeCasa={nomeCasa}
-                nomeFora={nomeFora}
-              />
-            </div>
-
-            <h3 className="mt-7 text-sm font-semibold text-foreground">Gols</h3>
-            <LinhaChance rotulo="Mais de 1,5 gols" valor={prob?.over15} />
-            <LinhaChance rotulo="Mais de 2,5 gols" valor={prob?.over25} odd={jogo.odds?.over25} />
-            <LinhaChance rotulo="Mais de 3,5 gols" valor={prob?.over35} />
-            <LinhaChance rotulo="Ambas marcam" valor={prob?.btts} />
+            <BlocoMercado titulo="Gols">
+              <LinhaChance rotulo="Mais de 1,5 gols" valor={prob?.over15} />
+              <LinhaChance rotulo="Mais de 2,5 gols" valor={prob?.over25} odd={jogo.odds?.over25} />
+              <LinhaChance rotulo="Mais de 3,5 gols" valor={prob?.over35} />
+              <LinhaChance rotulo="Ambas marcam" valor={prob?.btts} />
+            </BlocoMercado>
 
             {prev.prob_escanteios ? (
-              <>
-                <h3 className="mt-6 flex items-baseline justify-between text-sm font-semibold text-foreground">
-                  Escanteios
-                  <span className="text-xs font-normal text-muted-foreground">
-                    esperados <span className="wide font-bold text-foreground">{fmtNum(prev.escanteios_esperados)}</span>
-                  </span>
-                </h3>
+              <BlocoMercado titulo="Escanteios" esperado={fmtNum(prev.escanteios_esperados)}>
                 <LinhaChance rotulo="Mais de 8,5" valor={prev.prob_escanteios.over85} />
                 <LinhaChance rotulo="Mais de 9,5" valor={prev.prob_escanteios.over95} />
                 <LinhaChance rotulo="Mais de 10,5" valor={prev.prob_escanteios.over105} />
-              </>
+              </BlocoMercado>
             ) : null}
 
             {prev.prob_cartoes ? (
-              <>
-                <h3 className="mt-6 flex items-baseline justify-between text-sm font-semibold text-foreground">
-                  Cartões
-                  <span className="text-xs font-normal text-muted-foreground">
-                    esperados <span className="wide font-bold text-foreground">{fmtNum(prev.cartoes_esperados)}</span>
-                  </span>
-                </h3>
+              <BlocoMercado titulo="Cartões" esperado={fmtNum(prev.cartoes_esperados)}>
                 <LinhaChance rotulo="Mais de 3,5" valor={prev.prob_cartoes.over35} />
                 <LinhaChance rotulo="Mais de 4,5" valor={prev.prob_cartoes.over45} />
                 <LinhaChance rotulo="Mais de 5,5" valor={prev.prob_cartoes.over55} />
-              </>
+              </BlocoMercado>
             ) : null}
           </div>
         )}
@@ -351,7 +385,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
           <span className="truncate text-foreground">{nomeCasa}</span>
           <span className="truncate text-right text-primary">{nomeFora}</span>
         </div>
-        <div className="border-b border-border py-2.5">
+        <div className="border-b border-border py-2.5 last:border-0">
           <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3">
             <FormDots forma={casa?.forma} size="lg" />
             <span className="text-center text-xs text-muted-foreground">últimos 5</span>
@@ -431,7 +465,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
         ) : (
           <ul>
             {confrontos.map((c, i) => (
-              <li key={i} className="border-b border-border py-3">
+              <li key={i} className="border-b border-border py-3 last:border-0">
                 <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3">
                   <span className="truncate text-sm text-foreground">{c.mandante ?? "–"}</span>
                   <span className="wide text-lg font-bold leading-none text-foreground">
