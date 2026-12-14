@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T03:42-03:00",
+ "gerado_em": "2026-12-14T03:45-03:00",
  "dados_ate": "2026-12-09",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -1295,6 +1295,19 @@
     "prob_cartoes_times": {
      "mandante_over15": 0.311,
      "visitante_over15": 0.352
+    },
+    "chutes_esperados": 9.9,
+    "chutes_mandante": 5.8,
+    "chutes_visitante": 4.1,
+    "prob_chutes": {
+     "over65": 0.866,
+     "over75": 0.774,
+     "over85": 0.66,
+     "over95": 0.534
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.831,
+     "visitante_over35": 0.59
     }
    },
    "mandante_info": {
@@ -1379,15 +1392,15 @@
      "mercado_id": "gols_1t|under|1.5",
      "mercado": "Menos de 1,5 gols no 1º tempo",
      "familia": "1º tempo",
-     "prob": 0.607,
+     "prob": 0.595,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.65,
-     "odd_minima": 1.65,
+     "odd_justa": 1.68,
+     "odd_minima": 1.68,
      "sem_odd": true,
      "confianca": "alta",
-     "pontuacao": 0.692,
-     "acerto_teste": 0.692,
+     "pontuacao": 0.677,
+     "acerto_teste": 0.677,
      "frequencia_liga": 0.6,
      "motivos": [
       "Gols esperados no 1º tempo: 1,5",
@@ -1395,9 +1408,33 @@
       "Gols no 1º tempo por jogo: Atalanta em casa 2,3, Genoa fora 1,7"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,65 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,68 ou maior",
       "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_total|over|1.5",
+     "mercado": "Mais de 1,5 cartões",
+     "familia": "cartões",
+     "prob": 0.671,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.49,
+     "odd_minima": 1.49,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.631,
+     "acerto_teste": 0.631,
+     "frequencia_liga": 0.786,
+     "motivos": [
+      "Cartões esperados: 2,4 no jogo (1,1 do mandante, 1,2 do visitante); média da liga 3,3",
+      "Cartões por jogo: Atalanta em casa 0,7, Genoa fora 1,7"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
     {
@@ -1411,8 +1448,8 @@
      "odd_minima": 1.52,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.627,
-     "acerto_teste": 0.627,
+     "pontuacao": 0.628,
+     "acerto_teste": 0.628,
      "frequencia_liga": 0.479,
      "motivos": [
       "Cartões esperados: 2,4 no jogo (1,1 do mandante, 1,2 do visitante); média da liga 3,3",
@@ -1425,27 +1462,27 @@
      ]
     },
     {
-     "mercado_id": "card_total|over|1.5",
-     "mercado": "Mais de 1,5 cartões",
-     "familia": "cartões",
-     "prob": 0.665,
+     "mercado_id": "chutes_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.626,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
+     "odd_justa": 1.6,
+     "odd_minima": 1.6,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.615,
-     "acerto_teste": 0.615,
-     "frequencia_liga": 0.786,
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.707,
      "motivos": [
-      "Cartões esperados: 2,4 no jogo (1,1 do mandante, 1,2 do visitante); média da liga 3,3",
-      "Cartões por jogo: Atalanta em casa 0,7, Genoa fora 1,7"
+      "Chutes no gol esperados: 9,9 no jogo (5,8 do mandante, 4,1 do visitante)",
+      "Chutes no gol por jogo: Atalanta em casa 7,0, Genoa fora 3,0"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,60 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     },
     {
@@ -1470,6 +1507,81 @@
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,65 ou maior",
       "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.66,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.52,
+     "odd_minima": 1.52,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.607,
+     "acerto_teste": 0.607,
+     "frequencia_liga": 0.721,
+     "motivos": [
+      "Escanteios esperados: 9,0 no jogo (4,7 do mandante, 4,3 do visitante); média da liga 9,9",
+      "Atalanta em casa: 5,3 a favor e 4,9 contra",
+      "Genoa fora: 3,8 a favor e 4,3 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|over|8.5",
+     "mercado": "Mais de 8,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.654,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.53,
+     "odd_minima": 1.53,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.629,
+     "motivos": [
+      "Chutes no gol esperados: 9,9 no jogo (5,8 do mandante, 4,1 do visitante)",
+      "Chutes no gol por jogo: Atalanta em casa 7,0, Genoa fora 3,0"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|over|2.5",
+     "mercado": "Mais de 2,5 gols",
+     "familia": "gols",
+     "prob": 0.595,
+     "odd": 1.65,
+     "valor": -0.019,
+     "odd_justa": 1.68,
+     "odd_minima": 1.68,
+     "sem_odd": false,
+     "confianca": "média",
+     "pontuacao": 0.582,
+     "acerto_teste": 0.601,
+     "frequencia_liga": 0.6,
+     "motivos": [
+      "Gols esperados: 1,9 x 1,4",
+      "Atalanta em casa: 2,1 gols pró e 2,1 contra por jogo",
+      "Genoa fora: 0,8 gols pró e 1,7 contra por jogo",
+      "Mais de 2,5 gols em 86% dos jogos do mandante em casa e 50% do visitante fora"
+     ],
+     "riscos": [
+      "A odd da casa (1,65) está abaixo da justa (1,68): hoje essa aposta não tem valor",
+      "Genoa marca pouco: 0,8 gol por jogo",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     }
@@ -1534,6 +1646,19 @@
     "prob_cartoes_times": {
      "mandante_over15": 0.458,
      "visitante_over15": 0.557
+    },
+    "chutes_esperados": 8.1,
+    "chutes_mandante": 5.3,
+    "chutes_visitante": 2.8,
+    "prob_chutes": {
+     "over65": 0.7,
+     "over75": 0.562,
+     "over85": 0.423,
+     "over95": 0.297
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.773,
+     "visitante_over35": 0.313
     }
    },
    "mandante_info": {
@@ -1602,15 +1727,15 @@
      "mercado_id": "gols_1t|under|1.5",
      "mercado": "Menos de 1,5 gols no 1º tempo",
      "familia": "1º tempo",
-     "prob": 0.674,
+     "prob": 0.661,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.48,
-     "odd_minima": 1.48,
+     "odd_justa": 1.51,
+     "odd_minima": 1.51,
      "sem_odd": true,
      "confianca": "alta",
-     "pontuacao": 0.692,
-     "acerto_teste": 0.692,
+     "pontuacao": 0.677,
+     "acerto_teste": 0.677,
      "frequencia_liga": 0.6,
      "motivos": [
       "Gols esperados no 1º tempo: 1,3",
@@ -1618,7 +1743,7 @@
       "Gols no 1º tempo por jogo: Juventus em casa 0,4, Monza fora 2,1"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,51 ou maior",
       "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
@@ -1627,24 +1752,48 @@
      "mercado_id": "card_total|over|2.5",
      "mercado": "Mais de 2,5 cartões",
      "familia": "cartões",
-     "prob": 0.645,
+     "prob": 0.65,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.55,
-     "odd_minima": 1.55,
+     "odd_justa": 1.54,
+     "odd_minima": 1.54,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.615,
-     "acerto_teste": 0.615,
+     "pontuacao": 0.631,
+     "acerto_teste": 0.631,
      "frequencia_liga": 0.664,
      "motivos": [
       "Cartões esperados: 3,4 no jogo (1,5 do mandante, 1,9 do visitante); média da liga 3,3",
       "Cartões por jogo: Juventus em casa 1,0, Monza fora 1,4"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,55 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
       "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "chutes_casa|over|4.5",
+     "mercado": "Mandante: mais de 4,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.599,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.67,
+     "odd_minima": 1.67,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.571,
+     "motivos": [
+      "Chutes no gol esperados: 8,1 no jogo (5,3 do mandante, 2,8 do visitante)",
+      "Chutes no gol por jogo: Juventus em casa 5,1, Monza fora 5,0"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,67 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     },
     {
@@ -1676,15 +1825,15 @@
      "mercado_id": "esc_total|under|10.5",
      "mercado": "Menos de 10,5 escanteios",
      "familia": "escanteios",
-     "prob": 0.635,
+     "prob": 0.637,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.58,
-     "odd_minima": 1.58,
+     "odd_justa": 1.57,
+     "odd_minima": 1.57,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.604,
-     "acerto_teste": 0.604,
+     "pontuacao": 0.607,
+     "acerto_teste": 0.607,
      "frequencia_liga": 0.571,
      "motivos": [
       "Escanteios esperados: 9,4 no jogo (6,2 do mandante, 3,3 do visitante); média da liga 9,9",
@@ -1692,8 +1841,58 @@
       "Monza fora: 4,0 a favor e 4,4 contra"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,58 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,57 ou maior",
       "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|under|8.5",
+     "mercado": "Menos de 8,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.572,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.75,
+     "odd_minima": 1.75,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.371,
+     "motivos": [
+      "Chutes no gol esperados: 8,1 no jogo (5,3 do mandante, 2,8 do visitante)",
+      "Chutes no gol por jogo: Juventus em casa 5,1, Monza fora 5,0"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,75 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "familia": "gols",
+     "prob": 0.626,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.6,
+     "odd_minima": 1.6,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.601,
+     "acerto_teste": 0.601,
+     "frequencia_liga": 0.671,
+     "motivos": [
+      "Gols esperados: 2,1 x 0,8",
+      "Juventus em casa: 2,1 gols pró e 0,6 contra por jogo",
+      "Monza fora: 1,1 gols pró e 2,9 contra por jogo",
+      "Mais de 2,5 gols em 43% dos jogos do mandante em casa e 86% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,60 ou maior",
+      "Monza teve mais de 2,5 gols em 86% dos jogos",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     }
@@ -1760,6 +1959,19 @@
     "prob_cartoes_times": {
      "mandante_over15": 0.667,
      "visitante_over15": 0.512
+    },
+    "chutes_esperados": 7.9,
+    "chutes_mandante": 3.8,
+    "chutes_visitante": 4.0,
+    "prob_chutes": {
+     "over65": 0.669,
+     "over75": 0.527,
+     "over85": 0.387,
+     "over95": 0.266
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.534,
+     "visitante_over35": 0.57
     }
    },
    "mandante_info": {
@@ -1817,15 +2029,15 @@
      "mercado_id": "gols_1t|over|0.5",
      "mercado": "Mais de 0,5 gols no 1º tempo",
      "familia": "1º tempo",
-     "prob": 0.685,
+     "prob": 0.671,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.46,
-     "odd_minima": 1.46,
+     "odd_justa": 1.49,
+     "odd_minima": 1.49,
      "sem_odd": true,
      "confianca": "alta",
-     "pontuacao": 0.692,
-     "acerto_teste": 0.692,
+     "pontuacao": 0.677,
+     "acerto_teste": 0.677,
      "frequencia_liga": 0.7,
      "motivos": [
       "Gols esperados no 1º tempo: 1,0",
@@ -1833,8 +2045,33 @@
       "Gols no 1º tempo por jogo: Hull em casa 0,9, Tottenham fora 0,5"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
       "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_total|under|4.5",
+     "mercado": "Menos de 4,5 cartões",
+     "familia": "cartões",
+     "prob": 0.615,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.63,
+     "odd_minima": 1.63,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.631,
+     "acerto_teste": 0.631,
+     "frequencia_liga": 0.564,
+     "motivos": [
+      "Cartões esperados: 4,0 no jogo (2,3 do mandante, 1,7 do visitante); média da liga 4,3",
+      "Árbitro T Harrington: 3,8 cartões por jogo em 35 jogos (liga 4,1)",
+      "Cartões por jogo: Hull em casa 2,0, Tottenham fora 2,3"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,63 ou maior",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     },
@@ -1849,8 +2086,8 @@
      "odd_minima": 1.65,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.627,
-     "acerto_teste": 0.627,
+     "pontuacao": 0.628,
+     "acerto_teste": 0.628,
      "frequencia_liga": 0.729,
      "motivos": [
       "Cartões esperados: 4,0 no jogo (2,3 do mandante, 1,7 do visitante); média da liga 4,3",
@@ -1864,27 +2101,26 @@
      ]
     },
     {
-     "mercado_id": "card_total|under|4.5",
-     "mercado": "Menos de 4,5 cartões",
-     "familia": "cartões",
-     "prob": 0.61,
+     "mercado_id": "chutes_fora|under|4.5",
+     "mercado": "Visitante: menos de 4,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.616,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.64,
-     "odd_minima": 1.64,
+     "odd_justa": 1.62,
+     "odd_minima": 1.62,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.615,
-     "acerto_teste": 0.615,
-     "frequencia_liga": 0.564,
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.643,
      "motivos": [
-      "Cartões esperados: 4,0 no jogo (2,3 do mandante, 1,7 do visitante); média da liga 4,3",
-      "Árbitro T Harrington: 3,8 cartões por jogo em 35 jogos (liga 4,1)",
-      "Cartões por jogo: Hull em casa 2,0, Tottenham fora 2,3"
+      "Chutes no gol esperados: 7,9 no jogo (3,8 do mandante, 4,0 do visitante)",
+      "Chutes no gol por jogo: Hull em casa 4,1, Tottenham fora 3,2"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,64 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     },
@@ -1910,6 +2146,81 @@
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,66 ou maior",
       "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|under|10.5",
+     "mercado": "Menos de 10,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.665,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.5,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.607,
+     "acerto_teste": 0.607,
+     "frequencia_liga": 0.629,
+     "motivos": [
+      "Escanteios esperados: 9,2 no jogo (4,2 do mandante, 5,0 do visitante); média da liga 9,6",
+      "Hull em casa: 4,7 a favor e 4,4 contra",
+      "Tottenham fora: 5,3 a favor e 4,0 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|under|8.5",
+     "mercado": "Menos de 8,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.607,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.65,
+     "odd_minima": 1.65,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.486,
+     "motivos": [
+      "Chutes no gol esperados: 7,9 no jogo (3,8 do mandante, 4,0 do visitante)",
+      "Chutes no gol por jogo: Hull em casa 4,1, Tottenham fora 3,2"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,65 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "familia": "gols",
+     "prob": 0.615,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.63,
+     "odd_minima": 1.63,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.601,
+     "acerto_teste": 0.601,
+     "frequencia_liga": 0.786,
+     "motivos": [
+      "Gols esperados: 1,2 x 1,1",
+      "Hull em casa: 1,4 gols pró e 0,9 contra por jogo",
+      "Tottenham fora: 0,8 gols pró e 0,8 contra por jogo",
+      "Mais de 2,5 gols em 29% dos jogos do mandante em casa e 17% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,63 ou maior",
+      "Tottenham marca pouco: 0,8 gol por jogo",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     }
@@ -1976,6 +2287,19 @@
     "prob_cartoes_times": {
      "mandante_over15": 0.693,
      "visitante_over15": 0.79
+    },
+    "chutes_esperados": 6.8,
+    "chutes_mandante": 3.8,
+    "chutes_visitante": 2.9,
+    "prob_chutes": {
+     "over65": 0.513,
+     "over75": 0.365,
+     "over85": 0.239,
+     "over95": 0.145
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.535,
+     "visitante_over35": 0.333
     }
    },
    "mandante_info": {
@@ -2060,15 +2384,15 @@
      "mercado_id": "gols_1t|over|0.5",
      "mercado": "Mais de 0,5 gols no 1º tempo",
      "familia": "1º tempo",
-     "prob": 0.61,
+     "prob": 0.598,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.64,
-     "odd_minima": 1.64,
+     "odd_justa": 1.67,
+     "odd_minima": 1.67,
      "sem_odd": true,
      "confianca": "alta",
-     "pontuacao": 0.692,
-     "acerto_teste": 0.692,
+     "pontuacao": 0.677,
+     "acerto_teste": 0.677,
      "frequencia_liga": 0.658,
      "motivos": [
       "Gols esperados no 1º tempo: 0,8",
@@ -2076,9 +2400,57 @@
       "Gols no 1º tempo por jogo: Espanol em casa 0,9, Celta fora 0,6"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,64 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,67 ou maior",
       "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|under|2.5",
+     "mercado": "Menos de 2,5 gols",
+     "familia": "gols",
+     "prob": 0.645,
+     "odd": 1.7,
+     "valor": 0.097,
+     "odd_justa": 1.55,
+     "odd_minima": 1.55,
+     "sem_odd": false,
+     "confianca": "média",
+     "pontuacao": 0.698,
+     "acerto_teste": 0.601,
+     "frequencia_liga": 0.414,
+     "motivos": [
+      "Gols esperados: 1,2 x 0,8",
+      "Espanol em casa: 0,9 gols pró e 1,0 contra por jogo",
+      "Celta fora: 0,4 gols pró e 1,4 contra por jogo",
+      "Mais de 2,5 gols em 43% dos jogos do mandante em casa e 43% do visitante fora"
+     ],
+     "riscos": [
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_total|over|4.5",
+     "mercado": "Mais de 4,5 cartões",
+     "familia": "cartões",
+     "prob": 0.604,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.65,
+     "odd_minima": 1.65,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.631,
+     "acerto_teste": 0.631,
+     "frequencia_liga": 0.526,
+     "motivos": [
+      "Cartões esperados: 5,3 no jogo (2,4 do mandante, 2,9 do visitante); média da liga 4,8",
+      "Cartões por jogo: Espanol em casa 2,9, Celta fora 2,7"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,65 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
     {
@@ -2092,8 +2464,8 @@
      "odd_minima": 1.49,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.627,
-     "acerto_teste": 0.627,
+     "pontuacao": 0.628,
+     "acerto_teste": 0.628,
      "frequencia_liga": 0.789,
      "motivos": [
       "Cartões esperados: 5,3 no jogo (2,4 do mandante, 2,9 do visitante); média da liga 4,8",
@@ -2106,27 +2478,27 @@
      ]
     },
     {
-     "mercado_id": "card_total|over|4.5",
-     "mercado": "Mais de 4,5 cartões",
-     "familia": "cartões",
-     "prob": 0.599,
+     "mercado_id": "chutes_casa|under|4.5",
+     "mercado": "Mandante: menos de 4,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.65,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.67,
-     "odd_minima": 1.67,
+     "odd_justa": 1.54,
+     "odd_minima": 1.54,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.615,
-     "acerto_teste": 0.615,
-     "frequencia_liga": 0.526,
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.454,
      "motivos": [
-      "Cartões esperados: 5,3 no jogo (2,4 do mandante, 2,9 do visitante); média da liga 4,8",
-      "Cartões por jogo: Espanol em casa 2,9, Celta fora 2,7"
+      "Chutes no gol esperados: 6,8 no jogo (3,8 do mandante, 2,9 do visitante)",
+      "Chutes no gol por jogo: Espanol em casa 3,6, Celta fora 2,4"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,67 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     },
     {
@@ -2151,6 +2523,55 @@
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,56 ou maior",
       "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|over|6.5",
+     "mercado": "Mais de 6,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.594,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.68,
+     "odd_minima": 1.68,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.607,
+     "acerto_teste": 0.607,
+     "frequencia_liga": 0.809,
+     "motivos": [
+      "Escanteios esperados: 7,4 no jogo (3,5 do mandante, 3,9 do visitante); média da liga 10,0",
+      "Espanol em casa: 2,9 a favor e 5,1 contra",
+      "Celta fora: 3,0 a favor e 4,9 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,68 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|under|7.5",
+     "mercado": "Menos de 7,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.629,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.59,
+     "odd_minima": 1.59,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.27,
+     "motivos": [
+      "Chutes no gol esperados: 6,8 no jogo (3,8 do mandante, 2,9 do visitante)",
+      "Chutes no gol por jogo: Espanol em casa 3,6, Celta fora 2,4"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,59 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     }
@@ -2217,6 +2638,19 @@
     "prob_cartoes_times": {
      "mandante_over15": 0.54,
      "visitante_over15": 0.739
+    },
+    "chutes_esperados": 7.4,
+    "chutes_mandante": 4.8,
+    "chutes_visitante": 2.6,
+    "prob_chutes": {
+     "over65": 0.604,
+     "over75": 0.456,
+     "over85": 0.32,
+     "over95": 0.209
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.704,
+     "visitante_over35": 0.26
     }
    },
    "mandante_info": {
@@ -2301,15 +2735,15 @@
      "mercado_id": "gols_1t|over|0.5",
      "mercado": "Mais de 0,5 gols no 1º tempo",
      "familia": "1º tempo",
-     "prob": 0.697,
+     "prob": 0.683,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.43,
-     "odd_minima": 1.43,
+     "odd_justa": 1.46,
+     "odd_minima": 1.46,
      "sem_odd": true,
      "confianca": "alta",
-     "pontuacao": 0.692,
-     "acerto_teste": 0.692,
+     "pontuacao": 0.677,
+     "acerto_teste": 0.677,
      "frequencia_liga": 0.707,
      "motivos": [
       "Gols esperados no 1º tempo: 1,0",
@@ -2317,7 +2751,7 @@
       "Gols no 1º tempo por jogo: Benfica em casa 1,0, Sp Braga fora 1,0"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,43 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
       "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
@@ -2326,24 +2760,48 @@
      "mercado_id": "card_total|over|3.5",
      "mercado": "Mais de 3,5 cartões",
      "familia": "cartões",
-     "prob": 0.63,
+     "prob": 0.635,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.59,
-     "odd_minima": 1.59,
+     "odd_justa": 1.57,
+     "odd_minima": 1.57,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.615,
-     "acerto_teste": 0.615,
+     "pontuacao": 0.631,
+     "acerto_teste": 0.631,
      "frequencia_liga": 0.707,
      "motivos": [
       "Cartões esperados: 4,4 no jogo (1,8 do mandante, 2,6 do visitante); média da liga 4,8",
       "Cartões por jogo: Benfica em casa 1,2, Sp Braga fora 2,3"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,59 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,57 ou maior",
       "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "chutes_casa|under|5.5",
+     "mercado": "Mandante: menos de 5,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.643,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.56,
+     "odd_minima": 1.56,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.672,
+     "motivos": [
+      "Chutes no gol esperados: 7,4 no jogo (4,8 do mandante, 2,6 do visitante)",
+      "Chutes no gol por jogo: Benfica em casa 6,8, Sp Braga fora 3,3"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,56 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     },
     {
@@ -2375,15 +2833,15 @@
      "mercado_id": "esc_total|under|11.5",
      "mercado": "Menos de 11,5 escanteios",
      "familia": "escanteios",
-     "prob": 0.617,
+     "prob": 0.619,
      "odd": null,
      "valor": null,
      "odd_justa": 1.62,
      "odd_minima": 1.62,
      "sem_odd": true,
      "confianca": "média",
-     "pontuacao": 0.604,
-     "acerto_teste": 0.604,
+     "pontuacao": 0.607,
+     "acerto_teste": 0.607,
      "frequencia_liga": 0.81,
      "motivos": [
       "Escanteios esperados: 10,5 no jogo (6,1 do mandante, 4,4 do visitante); média da liga 9,0",
@@ -2393,6 +2851,56 @@
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
       "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|over|6.5",
+     "mercado": "Mais de 6,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.598,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.67,
+     "odd_minima": 1.67,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.741,
+     "motivos": [
+      "Chutes no gol esperados: 7,4 no jogo (4,8 do mandante, 2,6 do visitante)",
+      "Chutes no gol por jogo: Benfica em casa 6,8, Sp Braga fora 3,3"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,67 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "familia": "gols",
+     "prob": 0.658,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.52,
+     "odd_minima": 1.52,
+     "sem_odd": true,
+     "confianca": "média",
+     "pontuacao": 0.601,
+     "acerto_teste": 0.601,
+     "frequencia_liga": 0.733,
+     "motivos": [
+      "Gols esperados: 1,5 x 0,9",
+      "Benfica em casa: 2,3 gols pró e 0,7 contra por jogo",
+      "Sp Braga fora: 1,0 gols pró e 1,0 contra por jogo",
+      "Mais de 2,5 gols em 67% dos jogos do mandante em casa e 43% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
+      "Sp Braga marca pouco: 1,0 gol por jogo",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     }
@@ -2405,38 +2913,90 @@
   }
  ],
  "desempenho": {
-  "dicas": 3239,
-  "acertos": 2025,
-  "taxa": 0.625,
-  "roi_160": 0.0,
-  "com_odd": 2,
-  "lucro_unidades": -2.0,
-  "roi": -1.0,
+  "dicas": 6149,
+  "acertos": 3817,
+  "taxa": 0.621,
+  "roi_160": -0.007,
+  "com_odd": 183,
+  "lucro_unidades": -19.54,
+  "roi": -0.107,
   "por_mercado": [
+   {
+    "mercado_id": "chutes no gol do time",
+    "mercado": "Chutes no gol de um time",
+    "dicas": 810,
+    "acertos": 472,
+    "taxa": 0.583,
+    "chance_media_prevista": 0.625,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "roi_160": -0.068,
+    "ativo": true
+   },
    {
     "mercado_id": "escanteios do time",
     "mercado": "Escanteios de um time",
     "dicas": 810,
-    "acertos": 482,
-    "taxa": 0.595,
+    "acertos": 484,
+    "taxa": 0.598,
     "chance_media_prevista": 0.624,
     "com_odd": 0,
     "lucro_unidades": 0.0,
     "roi": null,
-    "roi_160": -0.048,
+    "roi_160": -0.044,
+    "ativo": true
+   },
+   {
+    "mercado_id": "escanteios",
+    "mercado": "Escanteios (total)",
+    "dicas": 810,
+    "acertos": 509,
+    "taxa": 0.628,
+    "chance_media_prevista": 0.637,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "roi_160": 0.005,
+    "ativo": true
+   },
+   {
+    "mercado_id": "chutes no gol",
+    "mercado": "Chutes no gol (total)",
+    "dicas": 809,
+    "acertos": 499,
+    "taxa": 0.617,
+    "chance_media_prevista": 0.627,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
+    "roi_160": -0.013,
     "ativo": true
    },
    {
     "mercado_id": "cartões",
     "mercado": "Cartões (total)",
-    "dicas": 788,
-    "acertos": 516,
-    "taxa": 0.655,
-    "chance_media_prevista": 0.633,
+    "dicas": 779,
+    "acertos": 511,
+    "taxa": 0.656,
+    "chance_media_prevista": 0.638,
     "com_odd": 0,
     "lucro_unidades": 0.0,
     "roi": null,
-    "roi_160": 0.048,
+    "roi_160": 0.05,
+    "ativo": true
+   },
+   {
+    "mercado_id": "gols",
+    "mercado": "Gols (total)",
+    "dicas": 760,
+    "acertos": 494,
+    "taxa": 0.65,
+    "chance_media_prevista": 0.628,
+    "com_odd": 153,
+    "lucro_unidades": -12.82,
+    "roi": -0.084,
+    "roi_160": 0.04,
     "ativo": true
    },
    {
@@ -2455,53 +3015,40 @@
    {
     "mercado_id": "1º tempo",
     "mercado": "Gols no 1º tempo",
-    "dicas": 528,
-    "acertos": 318,
-    "taxa": 0.602,
-    "chance_media_prevista": 0.644,
+    "dicas": 562,
+    "acertos": 350,
+    "taxa": 0.623,
+    "chance_media_prevista": 0.643,
     "com_odd": 0,
     "lucro_unidades": 0.0,
     "roi": null,
-    "roi_160": -0.036,
-    "ativo": true
-   },
-   {
-    "mercado_id": "escanteios",
-    "mercado": "Escanteios (total)",
-    "dicas": 404,
-    "acertos": 269,
-    "taxa": 0.666,
-    "chance_media_prevista": 0.637,
-    "com_odd": 0,
-    "lucro_unidades": 0.0,
-    "roi": null,
-    "roi_160": 0.065,
-    "ativo": true
-   },
-   {
-    "mercado_id": "gols",
-    "mercado": "Gols (total)",
-    "dicas": 44,
-    "acertos": 28,
-    "taxa": 0.636,
-    "chance_media_prevista": 0.624,
-    "com_odd": 2,
-    "lucro_unidades": -2.0,
-    "roi": -1.0,
-    "roi_160": 0.018,
+    "roi_160": -0.004,
     "ativo": true
    },
    {
     "mercado_id": "ambas marcam",
     "mercado": "Ambas marcam",
-    "dicas": 5,
-    "acertos": 4,
-    "taxa": 0.8,
-    "chance_media_prevista": 0.612,
+    "dicas": 119,
+    "acertos": 76,
+    "taxa": 0.639,
+    "chance_media_prevista": 0.604,
     "com_odd": 0,
     "lucro_unidades": 0.0,
     "roi": null,
-    "roi_160": 0.28,
+    "roi_160": 0.022,
+    "ativo": true
+   },
+   {
+    "mercado_id": "resultado",
+    "mercado": "Resultado",
+    "dicas": 30,
+    "acertos": 14,
+    "taxa": 0.467,
+    "chance_media_prevista": 0.591,
+    "com_odd": 30,
+    "lucro_unidades": -6.72,
+    "roi": -0.224,
+    "roi_160": -0.253,
     "ativo": true
    }
   ],
@@ -2511,9 +3058,9 @@
  },
  "historico": {
   "inicio": "2026-12-14",
-  "publicadas": 27,
+  "publicadas": 45,
   "fechadas": 0,
-  "pendentes": 27,
+  "pendentes": 45,
   "greens": 0,
   "reds": 0,
   "taxa": null,
@@ -2582,6 +3129,45 @@
     "visitante": "Sp Braga",
     "mercado": "Menos de 11,5 escanteios",
     "prob": 0.617,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:15",
+    "liga_nome": "Primeira Liga",
+    "mandante": "Benfica",
+    "visitante": "Sp Braga",
+    "mercado": "Mandante: menos de 5,5 chutes no gol",
+    "prob": 0.643,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:15",
+    "liga_nome": "Primeira Liga",
+    "mandante": "Benfica",
+    "visitante": "Sp Braga",
+    "mercado": "Mais de 6,5 chutes no gol",
+    "prob": 0.598,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:15",
+    "liga_nome": "Primeira Liga",
+    "mandante": "Benfica",
+    "visitante": "Sp Braga",
+    "mercado": "Mais de 1,5 gols",
+    "prob": 0.658,
     "odd": null,
     "confianca": "média",
     "resultado": null,
@@ -2745,6 +3331,110 @@
    },
    {
     "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "Premier League",
+    "mandante": "Hull",
+    "visitante": "Tottenham",
+    "mercado": "Visitante: menos de 4,5 chutes no gol",
+    "prob": 0.616,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "Premier League",
+    "mandante": "Hull",
+    "visitante": "Tottenham",
+    "mercado": "Menos de 10,5 escanteios",
+    "prob": 0.665,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "Premier League",
+    "mandante": "Hull",
+    "visitante": "Tottenham",
+    "mercado": "Menos de 8,5 chutes no gol",
+    "prob": 0.607,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "Premier League",
+    "mandante": "Hull",
+    "visitante": "Tottenham",
+    "mercado": "Mais de 1,5 gols",
+    "prob": 0.615,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Espanol",
+    "visitante": "Celta",
+    "mercado": "Menos de 2,5 gols",
+    "prob": 0.645,
+    "odd": 1.7,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Espanol",
+    "visitante": "Celta",
+    "mercado": "Mandante: menos de 4,5 chutes no gol",
+    "prob": 0.65,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Espanol",
+    "visitante": "Celta",
+    "mercado": "Mais de 6,5 escanteios",
+    "prob": 0.594,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Espanol",
+    "visitante": "Celta",
+    "mercado": "Menos de 7,5 chutes no gol",
+    "prob": 0.629,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
     "hora": "16:45",
     "liga_nome": "Serie A",
     "mandante": "Juventus",
@@ -2803,6 +3493,45 @@
     "visitante": "Monza",
     "mercado": "Menos de 10,5 escanteios",
     "prob": 0.635,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "16:45",
+    "liga_nome": "Serie A",
+    "mandante": "Juventus",
+    "visitante": "Monza",
+    "mercado": "Mandante: mais de 4,5 chutes no gol",
+    "prob": 0.599,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "16:45",
+    "liga_nome": "Serie A",
+    "mandante": "Juventus",
+    "visitante": "Monza",
+    "mercado": "Menos de 8,5 chutes no gol",
+    "prob": 0.572,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "16:45",
+    "liga_nome": "Serie A",
+    "mandante": "Juventus",
+    "visitante": "Monza",
+    "mercado": "Menos de 3,5 gols",
+    "prob": 0.626,
     "odd": null,
     "confianca": "média",
     "resultado": null,
@@ -2869,6 +3598,58 @@
     "mercado": "Visitante: mais de 3,5 escanteios",
     "prob": 0.605,
     "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "14:30",
+    "liga_nome": "Serie A",
+    "mandante": "Atalanta",
+    "visitante": "Genoa",
+    "mercado": "Mandante: menos de 6,5 chutes no gol",
+    "prob": 0.626,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "14:30",
+    "liga_nome": "Serie A",
+    "mandante": "Atalanta",
+    "visitante": "Genoa",
+    "mercado": "Mais de 7,5 escanteios",
+    "prob": 0.66,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "14:30",
+    "liga_nome": "Serie A",
+    "mandante": "Atalanta",
+    "visitante": "Genoa",
+    "mercado": "Mais de 8,5 chutes no gol",
+    "prob": 0.654,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-14",
+    "hora": "14:30",
+    "liga_nome": "Serie A",
+    "mandante": "Atalanta",
+    "visitante": "Genoa",
+    "mercado": "Mais de 2,5 gols",
+    "prob": 0.595,
+    "odd": 1.65,
     "confianca": "média",
     "resultado": null,
     "placar": null
