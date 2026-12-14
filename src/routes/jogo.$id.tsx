@@ -250,7 +250,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
         ) : null}
       </header>
 
-      <Section titulo="Dicas" aside={dicas.length > 0 ? `${dicas.length} de 3` : undefined}>
+      <Section titulo="Dicas">
         {dicas.length === 0 ? (
           <EmptyState>Nenhum mercado passou no filtro de confiança para este jogo.</EmptyState>
         ) : (
