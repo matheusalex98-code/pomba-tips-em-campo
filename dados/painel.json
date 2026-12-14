@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-14T03:15-03:00",
+ "gerado_em": "2026-12-14T03:21-03:00",
  "dados_ate": "2026-12-09",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
  "odd_minima": 1.5,
  "xg_jogos": 1147,
- "fonte_extra": null,
+ "fonte_extra": "football-data.org",
  "aviso": "Proibido para menores de 18 anos. Dicas estatísticas calculadas a partir do histórico da temporada, sem garantia de resultado. Aposte com responsabilidade e só o que pode perder.",
  "ligas": [
   {
@@ -2252,24 +2252,48 @@
     "ativo": true
    },
    {
+    "mercado_id": "fora",
+    "mercado": "Vitória do visitante",
+    "dicas": 63,
+    "acertos": 32,
+    "taxa": 0.508,
+    "chance_media_prevista": 0.667,
+    "com_odd": 63,
+    "lucro_unidades": -3.72,
+    "roi": -0.059,
+    "ativo": false
+   },
+   {
+    "mercado_id": "under25",
+    "mercado": "Menos de 2,5 gols",
+    "dicas": 429,
+    "acertos": 202,
+    "taxa": 0.471,
+    "chance_media_prevista": 0.679,
+    "com_odd": 429,
+    "lucro_unidades": -68.82,
+    "roi": -0.16,
+    "ativo": false
+   },
+   {
+    "mercado_id": "casa",
+    "mercado": "Vitória do mandante",
+    "dicas": 177,
+    "acertos": 83,
+    "taxa": 0.469,
+    "chance_media_prevista": 0.663,
+    "com_odd": 177,
+    "lucro_unidades": -27.57,
+    "roi": -0.156,
+    "ativo": false
+   },
+   {
     "mercado_id": "esc_under95",
     "mercado": "Menos de 9,5 escanteios",
     "dicas": 345,
     "acertos": 179,
     "taxa": 0.519,
     "chance_media_prevista": 0.702,
-    "com_odd": 0,
-    "lucro_unidades": 0.0,
-    "roi": null,
-    "ativo": false
-   },
-   {
-    "mercado_id": "card_over45",
-    "mercado": "Mais de 4,5 cartões",
-    "dicas": 198,
-    "acertos": 80,
-    "taxa": 0.404,
-    "chance_media_prevista": 0.706,
     "com_odd": 0,
     "lucro_unidades": 0.0,
     "roi": null,
@@ -2288,30 +2312,6 @@
     "ativo": false
    },
    {
-    "mercado_id": "fora",
-    "mercado": "Vitória do visitante",
-    "dicas": 63,
-    "acertos": 32,
-    "taxa": 0.508,
-    "chance_media_prevista": 0.667,
-    "com_odd": 63,
-    "lucro_unidades": -3.72,
-    "roi": -0.059,
-    "ativo": false
-   },
-   {
-    "mercado_id": "casa",
-    "mercado": "Vitória do mandante",
-    "dicas": 177,
-    "acertos": 83,
-    "taxa": 0.469,
-    "chance_media_prevista": 0.663,
-    "com_odd": 177,
-    "lucro_unidades": -27.57,
-    "roi": -0.156,
-    "ativo": false
-   },
-   {
     "mercado_id": "x2",
     "mercado": "Dupla chance: visitante ou empate",
     "dicas": 201,
@@ -2324,15 +2324,15 @@
     "ativo": false
    },
    {
-    "mercado_id": "under25",
-    "mercado": "Menos de 2,5 gols",
-    "dicas": 429,
-    "acertos": 202,
-    "taxa": 0.471,
-    "chance_media_prevista": 0.679,
-    "com_odd": 429,
-    "lucro_unidades": -68.82,
-    "roi": -0.16,
+    "mercado_id": "card_over45",
+    "mercado": "Mais de 4,5 cartões",
+    "dicas": 198,
+    "acertos": 80,
+    "taxa": 0.404,
+    "chance_media_prevista": 0.706,
+    "com_odd": 0,
+    "lucro_unidades": 0.0,
+    "roi": null,
     "ativo": false
    }
   ],
