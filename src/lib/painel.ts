@@ -444,6 +444,39 @@ export function combinarBilhete(itens: ItemBilhete[]): {
   return { prob, odd, mesmoJogo: new Set(ids).size !== ids.length };
 }
 
+export interface SelecaoDoDia {
+  jogo: Jogo;
+  dica: Dica;
+}
+
+/**
+ * Bilhete do dia: a dica principal de até `tamanho` jogos diferentes do dia escolhido que ainda não começaram,
+ * preferindo os tipos de mercado que mais acertaram no teste. Sem dia, usa o primeiro dia com jogos por começar.
+ */
+export function montarBilheteDoDia(
+  jogos: Jogo[] | null | undefined,
+  dia: string | null | undefined,
+  agora: Date = new Date(),
+  tamanho = 3,
+): { data: string; itens: SelecaoDoDia[]; prob: number; oddJusta: number } | null {
+  const futuros = (jogos ?? []).filter((j) => {
+    if (!j.data || !j.hora || !(j.dicas && j.dicas.length)) return false;
+    const inicio = new Date(`${j.data}T${j.hora}:00-03:00`).getTime();
+    return !Number.isNaN(inicio) && inicio > agora.getTime();
+  });
+  const alvo = dia ?? futuros.map((j) => j.data ?? "").sort()[0];
+  if (!alvo) return null;
+  const opcoes = futuros
+    .filter((j) => j.data === alvo)
+    .map((jogo) => ({ jogo, dica: ordenarDicas(jogo.dicas)[0]! }))
+    .sort((a, b) => (b.dica.acerto_teste ?? 0) + (b.dica.valor ?? 0) - ((a.dica.acerto_teste ?? 0) + (a.dica.valor ?? 0)));
+  const itens = opcoes.slice(0, tamanho);
+  if (itens.length < 2) return null;
+  const prob = itens.reduce((p, i) => p * (i.dica.prob ?? 1), 1);
+  const oddJusta = itens.reduce((p, i) => p * (i.dica.odd_justa ?? (i.dica.prob ? 1 / i.dica.prob : 1)), 1);
+  return { data: alvo, itens, prob, oddJusta };
+}
+
 /** Texto pronto para colar no Telegram/WhatsApp. */
 export function textoDica(jogo: Jogo, dica: Dica): string {
   const odd = ehNumero(dica.odd) ? `Odd ${fmtOdd(dica.odd)}` : `Odd justa ${fmtOdd(dica.odd_justa ?? dica.odd_minima ?? null)}`;

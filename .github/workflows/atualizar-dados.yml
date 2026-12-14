@@ -2,8 +2,12 @@ name: Atualizar dados
 
 on:
   schedule:
+    # O GitHub às vezes pula horários agendados; vários horários garantem que os dados não fiquem velhos.
     - cron: "17 9 * * *"    # 06:17 em Brasília
-    - cron: "17 15 * * *"   # 12:17 em Brasília
+    - cron: "47 12 * * *"   # 09:47
+    - cron: "17 15 * * *"   # 12:17
+    - cron: "47 18 * * *"   # 15:47
+    - cron: "17 22 * * *"   # 19:17
   workflow_dispatch:
 
 permissions:

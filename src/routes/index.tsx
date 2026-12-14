@@ -19,6 +19,7 @@ import {
   fmtPosicao,
   fmtProb,
   hojeBrasilia,
+  montarBilheteDoDia,
   ordenarDicas,
   painelQueryOptions,
   rotuloDia,
@@ -26,7 +27,6 @@ import {
   tempoAte,
   type Dica,
   type Jogo,
-  type Painel,
   type TimeInfo,
 } from "@/lib/painel";
 import { adicionarVarios } from "@/lib/bilhete";
@@ -225,7 +225,7 @@ function DicaDoDia({ jogos, titulo }: { jogos: Jogo[]; titulo: string }) {
   let melhor: { jogo: Jogo; dica: Dica } | null = null;
   for (const jogo of jogos) {
     const d = ordenarDicas(jogo.dicas)[0];
-    if (!d) continue;
+    if (!d || tempoAte(jogo.data, jogo.hora) === "começou") continue;
     const nota = (x: Dica) => x.pontuacao ?? x.prob ?? 0;
     if (!melhor || nota(d) > nota(melhor.dica)) melhor = { jogo, dica: d };
   }
@@ -254,54 +254,47 @@ function DicaDoDia({ jogos, titulo }: { jogos: Jogo[]; titulo: string }) {
   );
 }
 
-function BilheteDoDiaPainel({ bilhete, jogos }: { bilhete: NonNullable<Painel["bilhete_do_dia"]>; jogos: Jogo[] }) {
-  const itens = bilhete.itens ?? [];
-  if (itens.length < 2) return null;
-  const pares = itens
-    .map((i) => {
-      const jogo = jogos.find((j) => j.id === i.jogo_id);
-      const dica = jogo?.dicas?.find((d) => d.mercado_id === i.mercado_id);
-      return jogo && dica ? { jogo, dica } : null;
-    })
-    .filter((x): x is { jogo: Jogo; dica: Dica } => x !== null);
+function BilheteDoDiaPainel({ jogos, dia }: { jogos: Jogo[]; dia: string | null }) {
+  const bilhete = montarBilheteDoDia(jogos, dia);
+  if (!bilhete) return null;
   return (
     <Panel className="mt-4 overflow-hidden">
       <div className="flex items-baseline justify-between border-b border-border px-4 py-3">
         <h2 className="text-sm font-semibold text-foreground">Bilhete do dia</h2>
-        <span className="text-xs text-muted-foreground">{rotuloDia(bilhete.data ?? "", hojeBrasilia())}</span>
+        <span className="text-xs text-muted-foreground">
+          {rotuloDia(bilhete.data, hojeBrasilia())}, {diaMes(bilhete.data)}
+        </span>
       </div>
       <ul className="divide-y divide-border">
-        {itens.map((i, k) => (
-          <li key={k} className="flex items-center gap-3 px-4 py-2.5">
+        {bilhete.itens.map(({ jogo, dica }) => (
+          <li key={jogo.id} className="flex items-center gap-3 px-4 py-2.5">
             <div className="min-w-0 flex-1">
-              <p className="truncate text-sm font-medium text-foreground">{i.mercado}</p>
+              <p className="truncate text-sm font-medium text-foreground">{dica.mercado}</p>
               <p className="truncate text-xs text-muted-foreground">
-                {i.mandante} x {i.visitante}, {i.hora}
+                {jogo.mandante} x {jogo.visitante}, {jogo.hora}
               </p>
             </div>
-            <span className="wide shrink-0 text-sm font-bold text-foreground">{fmtOdd(i.odd ?? i.odd_justa ?? null)}</span>
+            <span className="wide shrink-0 text-sm font-bold text-foreground">{fmtOdd(dica.odd ?? dica.odd_justa ?? null)}</span>
           </li>
         ))}
       </ul>
       <div className="flex items-center justify-between gap-3 bg-primary px-4 py-3 text-primary-foreground">
         <div>
           <p className="text-[11px] text-primary-foreground/75">Odd justa total</p>
-          <p className="wide text-xl font-extrabold leading-none">{fmtOdd(bilhete.odd_justa ?? null)}</p>
+          <p className="wide text-xl font-extrabold leading-none">{fmtOdd(bilhete.oddJusta)}</p>
         </div>
         <div className="text-right">
           <p className="text-[11px] text-primary-foreground/75">Chance de bater tudo</p>
           <p className="wide text-xl font-extrabold leading-none">{fmtProb(bilhete.prob)}</p>
         </div>
       </div>
-      {pares.length > 0 ? (
-        <button
-          type="button"
-          onClick={() => adicionarVarios(pares)}
-          className="w-full border-t border-border px-4 py-2.5 text-sm font-semibold text-primary hover:bg-foreground/5"
-        >
-          Usar no meu bilhete
-        </button>
-      ) : null}
+      <button
+        type="button"
+        onClick={() => adicionarVarios(bilhete.itens)}
+        className="w-full border-t border-border px-4 py-2.5 text-sm font-semibold text-primary hover:bg-foreground/5"
+      >
+        Usar no meu bilhete
+      </button>
     </Panel>
   );
 }
@@ -473,7 +466,7 @@ function JogosPage() {
       </Rolagem>
 
       <DicaDoDia jogos={visiveis} titulo={tituloDestaque} />
-      {data.bilhete_do_dia ? <BilheteDoDiaPainel bilhete={data.bilhete_do_dia} jogos={jogos} /> : null}
+      <BilheteDoDiaPainel jogos={jogos} dia={filtros.dia} />
       <ComoLer />
 
       <div className="mt-6 space-y-3">

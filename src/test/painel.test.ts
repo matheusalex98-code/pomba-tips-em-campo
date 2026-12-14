@@ -4,6 +4,7 @@ import {
   agruparJogos,
   atualizadoEm,
   combinarBilhete,
+  montarBilheteDoDia,
   dadosVelhos,
   fmtRoi,
   fmtUnidades,
@@ -148,5 +149,33 @@ describe("melhorias para o tipster", () => {
     ]);
     expect(semOdd.odd).toBeNull();
     expect(semOdd.mesmoJogo).toBe(true);
+  });
+});
+
+describe("bilhete do dia", () => {
+  const dica = (prob: number, acerto: number) => ({ mercado_id: `m${prob}`, prob, odd_justa: 1 / prob, acerto_teste: acerto, pontuacao: acerto });
+  const jogos: Jogo[] = [
+    { id: "ja", data: "2026-12-14", hora: "14:30", dicas: [dica(0.62, 0.6)] },
+    { id: "jb", data: "2026-12-14", hora: "20:00", dicas: [dica(0.63, 0.66)] },
+    { id: "jc", data: "2026-12-14", hora: "21:00", dicas: [dica(0.61, 0.62)] },
+    { id: "jd", data: "2026-12-15", hora: "17:00", dicas: [dica(0.64, 0.6)] },
+    { id: "je", data: "2026-12-15", hora: "19:00", dicas: [dica(0.6, 0.65)] },
+  ];
+  const agora = new Date("2026-12-14T17:19:00-03:00");
+
+  it("usa só o dia escolhido", () => {
+    const b = montarBilheteDoDia(jogos, "2026-12-15", agora);
+    expect(b?.data).toBe("2026-12-15");
+    expect(b?.itens.map((i) => i.jogo.id)).toEqual(["je", "jd"]);
+  });
+
+  it("deixa de fora jogo que já começou", () => {
+    const b = montarBilheteDoDia(jogos, "2026-12-14", agora);
+    expect(b?.itens.map((i) => i.jogo.id)).toEqual(["jb", "jc"]);
+  });
+
+  it("sem dia, pega o primeiro dia com jogos por começar; sem 2 jogos, não monta", () => {
+    expect(montarBilheteDoDia(jogos, null, agora)?.data).toBe("2026-12-14");
+    expect(montarBilheteDoDia(jogos, "2026-12-16", agora)).toBeNull();
   });
 });
