@@ -2,6 +2,8 @@ name: Prints
 
 on:
   workflow_dispatch:
+  push:
+    branches: ["visual-*"]
 
 jobs:
   prints:
