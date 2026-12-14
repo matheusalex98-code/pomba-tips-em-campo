@@ -57,7 +57,7 @@ export function CardMarker({
         aria-hidden="true"
         className={cn(
           "inline-block h-3.5 w-2.5 -rotate-6 rounded-[2px]",
-          alta ? "bg-primary shadow-[0_1px_0_oklch(0_0_0/0.25)]" : "border-[1.5px] border-primary/80",
+          alta ? "bg-cartao shadow-[0_1px_0_oklch(0_0_0/0.25)]" : "border-[1.5px] border-cartao/80",
         )}
       />
       <span className={cn(comTexto ? "text-xs text-muted-foreground" : "sr-only")}>

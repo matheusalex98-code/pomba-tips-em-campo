@@ -75,61 +75,55 @@
   --color-warning: var(--warning);
   --color-warning-foreground: var(--warning-foreground);
   --color-draw: var(--draw);
+  --color-cartao: var(--cartao);
   --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
-  /* Quadro tático: gramado escuro, traço de giz, cartão amarelo e vermelho. */
+  /* Marca PombaTips: preto, branco e o verde "GREEN". Cartão amarelo só para confiança. */
   color-scheme: dark;
   --radius: 0.5rem;
-  --background: oklch(0.315 0.058 166);
-  --foreground: oklch(0.962 0.008 130);
-  --card: oklch(0.355 0.062 166);
-  --card-foreground: oklch(0.962 0.008 130);
-  --popover: oklch(0.355 0.062 166);
-  --popover-foreground: oklch(0.962 0.008 130);
-  --primary: oklch(0.84 0.155 88);
-  --primary-foreground: oklch(0.26 0.05 166);
-  --secondary: oklch(0.385 0.064 166);
-  --secondary-foreground: oklch(0.962 0.008 130);
-  --muted: oklch(0.385 0.064 166);
-  --muted-foreground: oklch(0.79 0.03 160);
-  --accent: oklch(0.385 0.064 166);
-  --accent-foreground: oklch(0.962 0.008 130);
-  --destructive: oklch(0.65 0.19 32);
+  --background: oklch(0.165 0.008 150);
+  --foreground: oklch(0.97 0.005 150);
+  --card: oklch(0.215 0.012 150);
+  --card-foreground: oklch(0.97 0.005 150);
+  --popover: oklch(0.215 0.012 150);
+  --popover-foreground: oklch(0.97 0.005 150);
+  --primary: oklch(0.76 0.21 145);
+  --primary-foreground: oklch(0.16 0.01 150);
+  --secondary: oklch(0.255 0.015 150);
+  --secondary-foreground: oklch(0.97 0.005 150);
+  --muted: oklch(0.255 0.015 150);
+  --muted-foreground: oklch(0.73 0.02 150);
+  --accent: oklch(0.255 0.015 150);
+  --accent-foreground: oklch(0.97 0.005 150);
+  --destructive: oklch(0.63 0.2 25);
   --destructive-foreground: oklch(0.99 0 0);
-  --success: oklch(0.962 0.008 130);
-  --success-foreground: oklch(0.26 0.05 166);
+  --success: oklch(0.76 0.21 145);
+  --success-foreground: oklch(0.16 0.01 150);
   --warning: oklch(0.84 0.155 88);
-  --warning-foreground: oklch(0.26 0.05 166);
-  --draw: oklch(0.79 0.03 160);
-  --border: oklch(0.962 0.008 130 / 0.14);
-  --input: oklch(0.962 0.008 130 / 0.22);
-  --ring: oklch(0.84 0.155 88);
-  --chart-1: oklch(0.962 0.008 130);
-  --chart-2: oklch(0.84 0.155 88);
-  --chart-3: oklch(0.79 0.03 160);
-  --chart-4: oklch(0.65 0.19 32);
-  --chart-5: oklch(0.55 0.04 166);
-  --sidebar: oklch(0.355 0.062 166);
-  --sidebar-foreground: oklch(0.962 0.008 130);
-  --sidebar-primary: oklch(0.84 0.155 88);
-  --sidebar-primary-foreground: oklch(0.26 0.05 166);
-  --sidebar-accent: oklch(0.385 0.064 166);
-  --sidebar-accent-foreground: oklch(0.962 0.008 130);
-  --sidebar-border: oklch(0.962 0.008 130 / 0.14);
-  --sidebar-ring: oklch(0.84 0.155 88);
+  --warning-foreground: oklch(0.2 0.03 88);
+  --cartao: oklch(0.86 0.16 92);
+  --draw: oklch(0.73 0.02 150);
+  --border: oklch(0.97 0.005 150 / 0.1);
+  --input: oklch(0.97 0.005 150 / 0.16);
+  --ring: oklch(0.76 0.21 145);
+  --chart-1: oklch(0.76 0.21 145);
+  --chart-2: oklch(0.97 0.005 150);
+  --chart-3: oklch(0.73 0.02 150);
+  --chart-4: oklch(0.63 0.2 25);
+  --chart-5: oklch(0.86 0.16 92);
+  --sidebar: oklch(0.215 0.012 150);
+  --sidebar-foreground: oklch(0.97 0.005 150);
+  --sidebar-primary: oklch(0.76 0.21 145);
+  --sidebar-primary-foreground: oklch(0.16 0.01 150);
+  --sidebar-accent: oklch(0.255 0.015 150);
+  --sidebar-accent-foreground: oklch(0.97 0.005 150);
+  --sidebar-border: oklch(0.97 0.005 150 / 0.1);
+  --sidebar-ring: oklch(0.76 0.21 145);
 }
 
-@utility no-scrollbar {
-  scrollbar-width: none;
-  &::-webkit-scrollbar {
-    display: none;
-  }
-}
-
-/* Largura da Archivo: placar (expandida) e rótulos compactos. */
 @utility wide {
   font-stretch: 125%;
   font-variant-numeric: tabular-nums;

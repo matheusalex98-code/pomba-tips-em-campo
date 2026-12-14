@@ -4,6 +4,7 @@ import { ListOrdered, RefreshCw, Shirt, Target, Ticket } from "lucide-react";
 import { useState } from "react";
 
 import { BilheteDrawer } from "@/components/painel/bilhete";
+import { Logo } from "@/components/painel/logo";
 import { useBilhete } from "@/lib/bilhete";
 import { cn } from "@/lib/utils";
 import { atualizadoEm, dadosVelhos, painelQueryOptions } from "@/lib/painel";
@@ -15,9 +16,10 @@ export function TopBar() {
     <header className="sticky top-0 z-20 bg-background/95 pt-[env(safe-area-inset-top)] backdrop-blur-md">
       <div className="flex items-center justify-between gap-3 px-4 pb-3 pt-4">
         <div className="min-w-0">
-          <p className="wide truncate text-xl font-extrabold leading-none tracking-tight text-foreground">
-            PombaTips
-          </p>
+          <Link to="/" aria-label="PombaTips, início" className="flex items-center gap-2.5">
+            <img src="/mascote.png" alt="" width={40} height={40} className="size-10 rounded-full object-cover ring-2 ring-primary/70" />
+            <Logo className="h-10 w-auto" />
+          </Link>
           <p className="mt-1.5 truncate text-xs text-muted-foreground" aria-live="polite">
             {quando
               ? `Dados de ${quando}`
