@@ -5,6 +5,9 @@ on:
   push:
     branches: ["visual-*"]
 
+permissions:
+  contents: write
+
 jobs:
   prints:
     runs-on: ubuntu-latest
@@ -28,6 +31,7 @@ jobs:
           const p = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
           const logs = [];
           p.on("console", (m) => logs.push(m.type() + ": " + m.text()));
+          p.on("response", (r) => { if (r.status() >= 400) logs.push("HTTP " + r.status() + " " + r.url()); });
           await p.goto("http://localhost:4173/", { waitUntil: "networkidle" });
           await p.waitForTimeout(1500);
           await p.screenshot({ path: "1-jogos.png", fullPage: true });
@@ -41,7 +45,9 @@ jobs:
           await b.close();
           JS
           node shot.mjs
-      - uses: actions/upload-artifact@v4
-        with:
-          name: prints
-          path: prints/*.png
+      - name: Salvar prints na branch prints-ci
+        run: |
+          mkdir /tmp/out && cp prints/*.png /tmp/out/ && cp preview.log /tmp/out/ || true
+          cd /tmp/out && git init -q && git checkout -q -b prints-ci && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -q -m "prints ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" prints-ci
