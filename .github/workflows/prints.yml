@@ -45,8 +45,10 @@ jobs:
           }
           await p.goto("http://127.0.0.1:4173/ligas", { waitUntil: "networkidle" }); await p.waitForTimeout(1000);
           await p.screenshot({ path: "3-ligas.png", fullPage: true });
+          await p.goto("http://127.0.0.1:4173/resultados", { waitUntil: "networkidle" }); await p.waitForTimeout(1000);
+          await p.screenshot({ path: "4-resultados.png", fullPage: true });
           await p.goto("http://127.0.0.1:4173/desempenho", { waitUntil: "networkidle" }); await p.waitForTimeout(1000);
-          await p.screenshot({ path: "4-acertos.png", fullPage: true });
+          await p.screenshot({ path: "6-acertos.png", fullPage: true });
           console.log(logs.join("\n"));
           await b.close();
           JS
