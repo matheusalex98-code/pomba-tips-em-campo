@@ -8,6 +8,8 @@ on:
     - cron: "17 15 * * *"   # 12:17
     - cron: "47 18 * * *"   # 15:47
     - cron: "17 22 * * *"   # 19:17
+    - cron: "37 1 * * *"    # 22:37, confere os jogos da noite
+    - cron: "7 3 * * *"     # 00:07, segunda chance para os jogos da noite
   workflow_dispatch:
 
 permissions:
