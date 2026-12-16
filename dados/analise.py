@@ -126,46 +126,25 @@ def main():
         qt = q if qt is None else qt
         return lambda r, pc: r["ft"] is not None and r["fl"] is not None and r["ft"] >= qt and r["fl"] >= q
 
-    bloco("atual (alvo 62,5%)")
-    for q in (0.60, 0.625, 0.65, 0.66, 0.68, 0.70):
-        bloco(f"times e liga >= {q:.1%}", filtro=concordam(q))
-    for q, qt in ((0.625, 0.70), (0.65, 0.75), (0.60, 0.70)):
-        bloco(f"liga >= {q:.1%} e times >= {qt:.0%}", filtro=concordam(q, qt))
-    for k in (2, 3, 4):
-        bloco(f"times e liga >= 62,5%, só as {k} melhores do jogo", filtro=concordam(0.625), top=k,
-              chave_ordem=lambda r, pc: pc + 0.5 * (r["ft"] or 0) + 0.5 * (r["fl"] or 0))
-    for alvo in (0.60, 0.65):
-        bloco(f"alvo {alvo:.0%} + times e liga >= 62,5%", alvo=alvo, janela=(alvo - 0.05, alvo + 0.07), filtro=concordam(0.625))
-
-    for nome, f in (("times e liga >= 62,5%", concordam(0.625)), ("times e liga >= 65%", concordam(0.65))):
-        st, se = escolher(treino, calib, filtro=f), escolher(teste, calib, filtro=f)
-        print(f"\n== por família, regra {nome} (treino | teste)")
+    for alvo in (0.58, 0.60, 0.625):
+        for q in (0.625, 0.65, 0.68):
+            bloco(f"alvo {alvo:.1%} + times e liga >= {q:.1%}", alvo=alvo, janela=(0.55, 0.70), filtro=concordam(q))
+    for alvo, q in ((0.60, 0.65), (0.60, 0.68)):
+        f = concordam(q)
+        st = escolher(treino, calib, alvo=alvo, janela=(0.55, 0.70), filtro=f)
+        se = escolher(teste, calib, alvo=alvo, janela=(0.55, 0.70), filtro=f)
+        print(f"\n== por família, alvo {alvo:.0%} e times e liga >= {q:.0%} (treino | teste)")
         for fam in sorted({r["fam"] for r in rows}):
             a_ = [x for x in st if x[1]["fam"] == fam]
             c = [x for x in se if x[1]["fam"] == fam]
             if a_ and c:
                 print(f"  {fam:24s} {sum(r['hit'] for _, r in a_) / len(a_):6.1%} ({len(a_):5d}) | "
                       f"{sum(r['hit'] for _, r in c) / len(c):6.1%} ({len(c):5d})")
-        print(f"== por liga, regra {nome} (treino | teste)")
-        for lg in b.LEAGUES:
-            a_ = [x for x in st if x[1]["lg"] == lg]
-            c = [x for x in se if x[1]["lg"] == lg]
-            if a_ and c:
-                print(f"  {lg:5s} {sum(r['hit'] for _, r in a_) / len(a_):6.1%} ({len(a_):5d}) | "
-                      f"{sum(r['hit'] for _, r in c) / len(c):6.1%} ({len(c):5d})")
-        print(f"== por mês no teste, regra {nome}")
         mes = defaultdict(lambda: [0, 0])
         for _, r in se:
-            k = r["j"].split("-")[1][:7] if False else r["j"].split("-", 1)[1][:7]
+            k = r["j"].split("-", 1)[1][:7]
             mes[k][0] += r["hit"]; mes[k][1] += 1
-        for k in sorted(mes):
-            h, n = mes[k]
-            print(f"  {k} {h / n:6.1%} ({n})")
-        com = [x for x in se if x[1]["odd"]]
-        if com:
-            ok = sum(r["hit"] for _, r in com)
-            lucro = sum((r["odd"] - 1) if r["hit"] else -1 for _, r in com)
-            print(f"  com odd real no teste: {len(com)} dicas, acerto {ok / len(com):.1%}, retorno {lucro / len(com):+.1%}")
+        print("  por mês:", {k: f"{h / n:.1%} ({n})" for k, (h, n) in sorted(mes.items())})
     Path("analise.json").write_text(json.dumps({"n": len(rows)}), "utf-8")
 
 
