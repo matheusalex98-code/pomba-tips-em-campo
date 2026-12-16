@@ -19,7 +19,6 @@ import {
 } from "@/components/painel/ui";
 import {
   dataCompleta,
-  diaMes,
   fmtInt,
   fmtNum,
   fmtOdd,
@@ -29,7 +28,7 @@ import {
   hojeBrasilia,
   ordenarDicas,
   painelQueryOptions,
-  rotuloDia,
+  tituloDia,
   tempoAte,
   textoDica,
   type Jogo,
@@ -257,7 +256,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
   const nomeFora = jogo.visitante ?? fora?.nome ?? "Visitante";
   const falta = tempoAte(jogo.data, jogo.hora);
   const quando = jogo.data
-    ? `${rotuloDia(jogo.data, hojeBrasilia())}, ${diaMes(jogo.data)}${falta ? `, ${falta}` : ""}`
+    ? `${tituloDia(jogo.data, hojeBrasilia())}${falta ? `, ${falta}` : ""}`
     : "";
   const bilhete = useBilhete();
   const [aba, setAba] = useState<"geral" | "ataque" | "defesa" | "disciplina">("geral");
@@ -411,7 +410,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                           )}
                         >
                           {no ? <Check className="size-4" aria-hidden="true" /> : <Plus className="size-4" aria-hidden="true" />}
-                          {no ? "No bilhete" : "Adicionar ao bilhete"}
+                          {no ? "No bilhete" : "Adicionar"}
                         </button>
                       );
                     })()}
