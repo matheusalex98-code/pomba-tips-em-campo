@@ -373,12 +373,19 @@ export function dataCompleta(data: string | null | undefined): string {
 export function rotuloDia(data: string, hoje: string): string {
   if (data === hoje) return "Hoje";
   if (data === somarDias(hoje, 1)) return "Amanhã";
+  if (data === somarDias(hoje, -1)) return "Ontem";
   const d = new Date(`${data}T12:00:00Z`);
   if (Number.isNaN(d.getTime())) return data;
   return `${DIAS_SEMANA[d.getUTCDay()] ?? ""} ${diaMes(data)}`.trim();
 }
 
 /** ISO com fuso -> "14/12 às 06:17" (Brasília). */
+/** Dia com a data sempre visível e sem repetir: "Hoje, 15/12", "sex 18/12". */
+export function tituloDia(data: string, hoje: string): string {
+  const r = rotuloDia(data, hoje);
+  return r === "Hoje" || r === "Amanhã" || r === "Ontem" ? `${r}, ${diaMes(data)}` : r;
+}
+
 export function atualizadoEm(iso: string | null | undefined): string | null {
   if (!iso) return null;
   const d = new Date(iso);

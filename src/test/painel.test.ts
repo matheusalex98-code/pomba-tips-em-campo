@@ -16,6 +16,7 @@ import {
   ordenarDicas,
   rotuloDia,
   placarDicas,
+  tituloDia,
   resultadosPorDia,
   type Jogo,
   type JogoResultado,
@@ -197,5 +198,13 @@ describe("resultados", () => {
     const dias = resultadosPorDia(res);
     expect(dias.map((d) => d.data)).toEqual(["2026-12-15", "2026-12-14"]);
     expect(dias[1]!.jogos.map((j) => j.id)).toEqual(["c", "a"]);
+  });
+});
+
+describe("tituloDia", () => {
+  it("mostra a data uma vez só", () => {
+    expect(tituloDia("2026-12-15", "2026-12-15")).toBe("Hoje, 15/12");
+    expect(tituloDia("2026-12-14", "2026-12-15")).toBe("Ontem, 14/12");
+    expect(tituloDia("2026-12-18", "2026-12-15")).toBe("sex 18/12");
   });
 });

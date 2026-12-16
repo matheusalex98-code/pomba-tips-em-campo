@@ -24,6 +24,7 @@ import {
   placarDicas,
   resultadosPorDia,
   rotuloDia,
+  tituloDia,
   somarDias,
   tempoAte,
   type Dica,
@@ -108,14 +109,6 @@ export const Route = createFileRoute("/")({
   }),
   component: JogosPage,
 });
-
-/** "qua 16/12" -> ["qua", "16/12"]; Hoje/Amanhã ganham a data embaixo. */
-function partesDia(data: string, hoje: string): [string, string] {
-  const rotulo = rotuloDia(data, hoje);
-  if (rotulo === "Hoje" || rotulo === "Amanhã") return [rotulo, diaMes(data)];
-  const [semana, ...resto] = rotulo.split(" ");
-  return [semana ?? rotulo, resto.join(" ") || diaMes(data)];
-}
 
 function Rolagem({ rotulo, children }: { rotulo: string; children: ReactNode }) {
   return (
@@ -213,7 +206,7 @@ function UltimosResultados({ resultados, hoje }: { resultados: JogoResultado[]; 
     >
       <div className="min-w-0 flex-1">
         <p className="text-xs text-muted-foreground">
-          Resultado das dicas, {rotuloDia(dia.data, hoje).toLowerCase()} ({diaMes(dia.data)})
+          Resultado das dicas de {tituloDia(dia.data, hoje).toLowerCase()}
         </p>
         <p className="mt-1 text-[15px] font-semibold text-foreground">
           <span className="text-primary">{p.greens} green{p.greens === 1 ? "" : "s"}</span>
@@ -281,7 +274,7 @@ function BilheteDoDiaPainel({ jogos, dia }: { jogos: Jogo[]; dia: string | null 
       <div className="flex items-baseline justify-between border-b border-border px-4 py-3">
         <h2 className="wide text-lg font-bold text-foreground">Bilhete do dia</h2>
         <span className="text-xs text-muted-foreground">
-          {rotuloDia(bilhete.data, hojeBrasilia())}, {diaMes(bilhete.data)}
+          {tituloDia(bilhete.data, hojeBrasilia())}
         </span>
       </div>
       <ul className="divide-y divide-border">
@@ -476,15 +469,15 @@ function JogosPage() {
       <Rolagem rotulo="Escolher o dia">
         <BotaoDia ativo={!filtros.dia} onClick={() => aplicar({ dia: null })} cima="Semana" baixo={`${jogos.length} jogos`} />
         {dias.map((d) => {
-          const [cima, baixo] = partesDia(d, hoje);
           const n = porDia.get(d) ?? 0;
+          const cima = rotuloDia(d, hoje);
           return (
             <BotaoDia
               key={d}
               ativo={filtros.dia === d}
               onClick={() => aplicar({ dia: d })}
               cima={cima}
-              baixo={n ? `${baixo}, ${n}` : `${baixo}, sem jogos`}
+              baixo={cima === "Hoje" || cima === "Amanhã" ? `${diaMes(d)}, ${n ? `${n} jogos` : "sem jogos"}` : n ? `${n} jogos` : "sem jogos"}
               vazio={n === 0}
             />
           );
@@ -595,8 +588,7 @@ function JogosPage() {
         grupos.map((dia) => (
           <section key={dia.data} className="mt-5">
             <h2 className="wide px-1 py-2 text-2xl font-extrabold text-foreground">
-              {rotuloDia(dia.data, hoje)}
-              <span className="ml-2 text-base font-semibold text-muted-foreground">{diaMes(dia.data)}</span>
+              {tituloDia(dia.data, hoje)}
             </h2>
             <div className="mt-1 grid items-start gap-x-4 gap-y-5 lg:grid-cols-2">
               {dia.ligas.map((liga) => (

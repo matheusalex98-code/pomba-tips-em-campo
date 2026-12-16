@@ -12,6 +12,7 @@ import {
   placarDicas,
   resultadosPorDia,
   rotuloDia,
+  tituloDia,
   type JogoResultado,
 } from "@/lib/painel";
 import { cn } from "@/lib/utils";
@@ -219,7 +220,7 @@ function ResultadosPage() {
 
           <div className="mt-5 flex items-center justify-between gap-3 px-1">
             <h2 className="wide text-xl font-bold text-foreground">
-              {atual ? `${rotuloDia(atual.data, hoje)}, ${diaMes(atual.data)}` : ""}
+              {atual ? tituloDia(atual.data, hoje) : ""}
             </h2>
             <label className="flex items-center gap-2 text-xs text-muted-foreground">
               <input
