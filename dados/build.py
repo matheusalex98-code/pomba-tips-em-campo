@@ -832,7 +832,8 @@ def highlights(hi, ai, ref):
 
 # ---------------------------------------------------------------- teste (backtest)
 
-def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), reliability=None, extra=None):
+def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), reliability=None, extra=None,
+             filtro=True):
     """extra (opcional): dict que recebe acerto por liga ("liga:<código>") e da dica principal ("principal")."""
     """Para cada jogo, usa só os jogos anteriores, escolhe as dicas como faria no dia e confere."""
     stats = defaultdict(lambda: {"n": 0, "ok": 0, "psum": 0.0, "n_odd": 0, "lucro": 0.0})
@@ -855,7 +856,7 @@ def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), rel
             if model.games(m["home"]) < MIN_GAMES or model.games(m["away"]) < MIN_GAMES:
                 continue
             _, cands, _ = predict_all(model, m["home"], m["away"], m["ref"])
-            rec = recentes(got[1], m["home"], m["away"])
+            rec = recentes(got[1], m["home"], m["away"]) if filtro else None
             for i, t in enumerate(pick_tips(cands, m["odds"], disabled=disabled, calib=calib, reliability=reliability,
                                             rec=rec)):
                 res = outcome(t["mercado_id"], m)
@@ -1160,7 +1161,8 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
         refhist_by_league[code] = [r for s in seasons for r in (match_record(x) for x in results[code][s]) if r]
 
     # 1) calibra na temporada passada (fora da amostra) ...
-    prev_stats = backtest(prev_by_league, refhist_by_league)
+    # sem o filtro de concordância: a correção mede só o cálculo; o filtro é avaliado depois, na temporada atual
+    prev_stats = backtest(prev_by_league, refhist_by_league, filtro=False)
     calib, disabled_list, reliability = calibration_from(prev_stats)
     disabled = set(disabled_list)
     # 2) ... e avalia na temporada atual já com a correção, como o painel publica hoje
