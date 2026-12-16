@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
-import { createFileRoute } from "@tanstack/react-router";
+import { Link, createFileRoute } from "@tanstack/react-router";
+import { ChevronLeft } from "lucide-react";
 
 import { EmptyState, ErrorState, LoadingState, Meter, Panel } from "@/components/painel/ui";
 import {
@@ -59,7 +60,10 @@ function DesempenhoPage() {
 
   return (
     <div className="mx-auto max-w-2xl pt-4">
-      <h1 className="px-1 text-base font-semibold text-foreground">Dicas publicadas</h1>
+      <Link to="/resultados" className="inline-flex items-center gap-1 px-1 text-sm font-semibold text-primary">
+        <ChevronLeft className="size-4" aria-hidden="true" /> Resultados por jogo
+      </Link>
+      <h1 className="wide mt-3 px-1 text-3xl font-extrabold text-foreground">Acerto acumulado</h1>
       <p className="mt-1 px-1 text-xs text-muted-foreground">
         Cada dica fica registrada antes do jogo e é conferida quando o resultado sai.
         {h?.inicio ? ` Registro desde ${dataCompleta(h.inicio)}.` : ""}

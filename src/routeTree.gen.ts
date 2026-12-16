@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DesempenhoRouteImport } from './routes/desempenho'
 import { Route as LigasRouteImport } from './routes/ligas'
+import { Route as ResultadosRouteImport } from './routes/resultados'
 import { Route as JogoIdRouteImport } from './routes/jogo.$id'
 
 const IndexRoute = IndexRouteImport.update({
@@ -29,6 +30,11 @@ const LigasRoute = LigasRouteImport.update({
   path: '/ligas',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResultadosRoute = ResultadosRouteImport.update({
+  id: '/resultados',
+  path: '/resultados',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const JogoIdRoute = JogoIdRouteImport.update({
   id: '/jogo/$id',
   path: '/jogo/$id',
@@ -39,12 +45,14 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/desempenho': typeof DesempenhoRoute
   '/ligas': typeof LigasRoute
+  '/resultados': typeof ResultadosRoute
   '/jogo/$id': typeof JogoIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/desempenho': typeof DesempenhoRoute
   '/ligas': typeof LigasRoute
+  '/resultados': typeof ResultadosRoute
   '/jogo/$id': typeof JogoIdRoute
 }
 export interface FileRoutesById {
@@ -52,20 +60,22 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/desempenho': typeof DesempenhoRoute
   '/ligas': typeof LigasRoute
+  '/resultados': typeof ResultadosRoute
   '/jogo/$id': typeof JogoIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/desempenho' | '/ligas' | '/jogo/$id'
+  fullPaths: '/' | '/desempenho' | '/ligas' | '/resultados' | '/jogo/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/desempenho' | '/ligas' | '/jogo/$id'
-  id: '__root__' | '/' | '/desempenho' | '/ligas' | '/jogo/$id'
+  to: '/' | '/desempenho' | '/ligas' | '/resultados' | '/jogo/$id'
+  id: '__root__' | '/' | '/desempenho' | '/ligas' | '/resultados' | '/jogo/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DesempenhoRoute: typeof DesempenhoRoute
   LigasRoute: typeof LigasRoute
+  ResultadosRoute: typeof ResultadosRoute
   JogoIdRoute: typeof JogoIdRoute
 }
 
@@ -92,6 +102,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LigasRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/resultados': {
+      id: '/resultados'
+      path: '/resultados'
+      fullPath: '/resultados'
+      preLoaderRoute: typeof ResultadosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/jogo/$id': {
       id: '/jogo/$id'
       path: '/jogo/$id'
@@ -106,6 +123,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DesempenhoRoute: DesempenhoRoute,
   LigasRoute: LigasRoute,
+  ResultadosRoute: ResultadosRoute,
   JogoIdRoute: JogoIdRoute,
 }
 export const routeTree = rootRouteImport

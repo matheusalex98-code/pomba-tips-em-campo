@@ -15,7 +15,10 @@ import {
   fmtProb,
   ordenarDicas,
   rotuloDia,
+  placarDicas,
+  resultadosPorDia,
   type Jogo,
+  type JogoResultado,
 } from "@/lib/painel";
 
 const jogos: Jogo[] = [
@@ -177,5 +180,22 @@ describe("bilhete do dia", () => {
   it("sem dia, pega o primeiro dia com jogos por começar; sem 2 jogos, não monta", () => {
     expect(montarBilheteDoDia(jogos, null, agora)?.data).toBe("2026-12-14");
     expect(montarBilheteDoDia(jogos, "2026-12-16", agora)).toBeNull();
+  });
+});
+
+describe("resultados", () => {
+  const res: JogoResultado[] = [
+    { id: "a", data: "2026-12-14", hora: "17:00", dicas: [{ resultado: "green" }, { resultado: "red" }, { resultado: "green" }] },
+    { id: "b", data: "2026-12-15", hora: "20:00", dicas: [{ resultado: null }, { resultado: "sem dado" }] },
+    { id: "c", data: "2026-12-14", hora: "12:00", dicas: [{ resultado: "green" }] },
+  ];
+  it("conta greens, reds e aguardando", () => {
+    expect(placarDicas(res)).toEqual({ greens: 3, reds: 1, aguardando: 1, taxa: 0.75 });
+    expect(placarDicas([]).taxa).toBeNull();
+  });
+  it("agrupa por dia, mais recente primeiro e jogos por hora", () => {
+    const dias = resultadosPorDia(res);
+    expect(dias.map((d) => d.data)).toEqual(["2026-12-15", "2026-12-14"]);
+    expect(dias[1]!.jogos.map((j) => j.id)).toEqual(["c", "a"]);
   });
 });

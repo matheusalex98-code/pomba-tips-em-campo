@@ -111,7 +111,7 @@ def fetch_fdorg(today: date) -> list[dict]:
     key = os.environ.get("FOOTBALL_DATA_ORG_KEY", "").strip()
     if not key:
         return []
-    url = f"{FDORG_URL}/matches?dateFrom={today.isoformat()}&dateTo={(today + timedelta(days=7)).isoformat()}"
+    url = f"{FDORG_URL}/matches?dateFrom={(today - timedelta(days=3)).isoformat()}&dateTo={(today + timedelta(days=7)).isoformat()}"
     try:
         req = urllib.request.Request(url, headers={"X-Auth-Token": key, "User-Agent": "painel-pombatips/1.0"})
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -944,39 +944,145 @@ def extra_competitions(fd_matches, cur_by_league, refhist_by_league, now_utc) ->
 
 # ---------------------------------------------------------------- histórico real das dicas publicadas
 
-def update_history(hist: list[dict], games: list[dict], cur_by_league: dict, now_utc: datetime) -> list[dict]:
-    known = {h["chave"] for h in hist}
+def real_text(mid: str, m: dict) -> str | None:
+    """O que aconteceu de fato no mercado: '11 escanteios', '2 x 1'."""
+    mid = LEGACY.get(mid, mid)
+    if mid in SPECIAL:
+        return f"{int(m['hg'])} x {int(m['ag'])}"
+    try:
+        stat = mid.split("|")[0]
+        v = STATS[stat][2](m)
+        rot = STATS[stat][1]
+    except (ValueError, KeyError, IndexError):
+        return None
+    if v is None:
+        return None
+    v = int(v)
+    if rot == "gols" and v == 1:
+        rot = "gol"
+    elif rot == "gols no 1º tempo" and v == 1:
+        rot = "gol no 1º tempo"
+    elif v == 1:
+        rot = {"escanteios": "escanteio", "cartões": "cartão", "chutes no gol": "chute no gol"}.get(rot, rot)
+    return f"{v} {rot}"
+
+
+def match_stats(m: dict) -> dict:
+    def par(a, b):
+        return None if m.get(a) is None or m.get(b) is None else [int(m[a]), int(m[b])]
+    return {"intervalo": par("hthg", "htag"), "escanteios": par("hc", "ac"),
+            "cartoes": par("hcards", "acards"), "chutes_no_gol": par("hst", "ast")}
+
+
+def fdorg_partial(fm: dict) -> dict | None:
+    """Placar da football-data.org para fechar gols e resultado antes da planilha completa chegar."""
+    if fm.get("status") != "FINISHED":
+        return None
+    sc = fm.get("score") or {}
+    ft, ht = sc.get("fullTime") or {}, sc.get("halfTime") or {}
+    if ft.get("home") is None or ft.get("away") is None:
+        return None
+    return {"hg": ft["home"], "ag": ft["away"], "hthg": ht.get("home"), "htag": ht.get("away"),
+            "hc": None, "ac": None, "hcards": None, "acards": None, "hst": None, "ast": None}
+
+
+def update_history(hist: list[dict], games: list[dict], cur_by_league: dict, now_utc: datetime,
+                   fd_matches: list[dict] | None = None) -> list[dict]:
     agora = now_utc.astimezone(BRT)
-    for g in games:
-        kick = datetime.fromisoformat(f"{g['data']}T{g['hora']}").replace(tzinfo=BRT)
-        if kick <= agora:
-            continue
+    futuros = [g for g in games
+               if datetime.fromisoformat(f"{g['data']}T{g['hora']}").replace(tzinfo=BRT) > agora]
+    ids_futuros = {g["id"] for g in futuros}
+    # jogo que ainda não começou: vale a última versão das dicas publicada antes do apito
+    hist = [h for h in hist if h["jogo_id"] not in ids_futuros or h["resultado"] is not None]
+    for g in futuros:
         for t in g["dicas"]:
-            chave = f"{g['id']}|{t['mercado_id']}"
-            if chave in known:
-                continue
-            known.add(chave)
-            hist.append({"chave": chave, "jogo_id": g["id"], "liga": g["liga"], "liga_nome": g["liga_nome"],
-                         "data": g["data"], "hora": g["hora"], "mandante": g["mandante"], "visitante": g["visitante"],
+            hist.append({"chave": f"{g['id']}|{t['mercado_id']}", "jogo_id": g["id"], "liga": g["liga"],
+                         "liga_nome": g["liga_nome"], "data": g["data"], "hora": g["hora"],
+                         "mandante": g["mandante"], "visitante": g["visitante"],
                          "mercado_id": t["mercado_id"], "mercado": t["mercado"], "prob": t["prob"], "odd": t["odd"],
                          "odd_minima": t["odd_minima"], "confianca": t["confianca"],
                          "publicado_em": agora.isoformat(timespec="minutes"),
                          "resultado": None, "placar": None})
+    fd = fd_matches or []
     for h in hist:
-        if h["resultado"] is not None:
+        if h["resultado"] in ("green", "red", "sem dado") and (h.get("estatisticas") or {}).get("escanteios"):
             continue
         d = date.fromisoformat(h["data"])
-        for m in cur_by_league.get(h["liga"], []):
-            if m["home"] == h["mandante"] and m["away"] == h["visitante"] and abs((m["date"] - d).days) <= 1:
-                res = outcome(h["mercado_id"], m)
-                h["placar"] = f"{int(m['hg'])} x {int(m['ag'])}"
-                h["resultado"] = "sem dado" if res is None else ("green" if res else "red")
-                break
+        if (agora.date() - d).days > 12:
+            continue
+        m = next((m for m in cur_by_league.get(h["liga"], [])
+                  if m["home"] == h["mandante"] and m["away"] == h["visitante"] and abs((m["date"] - d).days) <= 1),
+                 None)
+        if m:
+            res = outcome(h["mercado_id"], m)
+            h["placar"] = f"{int(m['hg'])} x {int(m['ag'])}"
+            h["estatisticas"] = match_stats(m)
+            h["real"] = real_text(h["mercado_id"], m)
+            h["resultado"] = "sem dado" if res is None else ("green" if res else "red")
+            continue
+        fm = find_fdorg(fd, h["liga"], d, h["mandante"], h["visitante"]) if fd else None
+        part = fdorg_partial(fm) if fm else None
+        if h["resultado"] in ("green", "red", "sem dado"):
+            continue
+        if part:
+            h["placar"] = f"{part['hg']} x {part['ag']}"
+            if part["hthg"] is not None:
+                h.setdefault("estatisticas", {})["intervalo"] = [part["hthg"], part["htag"]]
+            res = outcome(h["mercado_id"], part)
+            if res is not None:
+                h["resultado"] = "green" if res else "red"
+                h["real"] = real_text(h["mercado_id"], part)
+        elif (agora.date() - d).days > 7:
+            h["resultado"] = "sem dado"   # adiado ou fora da base
     hist.sort(key=lambda h: (h["data"], h["hora"]), reverse=True)
     return hist
 
 
+def dedupe_hist(hist: list[dict]) -> list[dict]:
+    """Uma dica por tipo de mercado em cada jogo: a última publicada antes do apito."""
+    melhor: dict[tuple, dict] = {}
+    for h in hist:
+        mid = LEGACY.get(h["mercado_id"], h["mercado_id"])
+        fam = SPECIAL[mid][0] if mid in SPECIAL else mid.split("|")[0]
+        k = (h["jogo_id"], fam)
+        if k not in melhor or (h.get("publicado_em") or "") > (melhor[k].get("publicado_em") or ""):
+            melhor[k] = h
+    keep = {id(h) for h in melhor.values()}
+    return [h for h in hist if id(h) in keep]
+
+
+def resultados_recentes(hist: list[dict], now_utc: datetime, dias: int = 10) -> list[dict]:
+    """Jogos que já começaram, com cada dica publicada e se deu green ou red."""
+    agora = now_utc.astimezone(BRT)
+    limite = (agora.date() - timedelta(days=dias)).isoformat()
+    jogos: dict[str, dict] = {}
+    for h in dedupe_hist(hist):
+        if h["data"] < limite:
+            continue
+        kick = datetime.fromisoformat(f"{h['data']}T{h['hora']}").replace(tzinfo=BRT)
+        if kick > agora:
+            continue
+        g = jogos.setdefault(h["jogo_id"], {
+            "id": h["jogo_id"], "liga": h["liga"], "liga_nome": h["liga_nome"], "data": h["data"],
+            "hora": h["hora"], "mandante": h["mandante"], "visitante": h["visitante"],
+            "placar": None, "estatisticas": None, "dicas": [],
+            "situacao": "em andamento" if agora - kick < timedelta(hours=2, minutes=15) else "aguardando resultado"})
+        if h.get("placar"):
+            g["placar"] = h["placar"]
+            g["situacao"] = "encerrado"
+        if h.get("estatisticas") and (not g["estatisticas"] or len(h["estatisticas"]) > len(g["estatisticas"])):
+            g["estatisticas"] = h["estatisticas"]
+        g["dicas"].append({"mercado_id": h["mercado_id"], "mercado": h["mercado"], "prob": h["prob"],
+                           "odd": h["odd"], "confianca": h["confianca"], "resultado": h["resultado"],
+                           "real": h.get("real")})
+    out = sorted(jogos.values(), key=lambda g: (g["data"], g["hora"]), reverse=True)
+    for g in out:
+        g["dicas"].sort(key=lambda t: -(t["prob"] or 0))
+    return out
+
+
 def history_summary(hist: list[dict]) -> dict:
+    hist = dedupe_hist(hist)
     fechadas = [h for h in hist if h["resultado"] in ("green", "red")]
     greens = sum(1 for h in fechadas if h["resultado"] == "green")
     com_odd = [h for h in fechadas if h["odd"]]
@@ -1116,7 +1222,7 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
             })
     games.extend(extra_competitions(fd_matches, cur_by_league, refhist_by_league, now_utc))
     games.sort(key=lambda g: (g["data"], g["hora"], g["liga"]))
-    history = update_history(history, games, cur_by_league, now_utc)
+    history = update_history(history, games, cur_by_league, now_utc, fd_matches)
     bilhete = bilhete_do_dia(games, now_utc)
     dados_ate = max((m["date"] for ms in cur_by_league.values() for m in ms), default=None)
     painel = {
@@ -1137,6 +1243,7 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
             "passada; resultado e gols ficam sempre ligados. Para dar lucro apostando a 1,60, o acerto precisa passar "
             "de 62,5%.")),
         "historico": history_summary(history),
+        "resultados": resultados_recentes(history, now_utc),
         "bilhete_do_dia": bilhete,
     }
     validate(painel)

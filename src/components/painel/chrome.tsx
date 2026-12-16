@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ListOrdered, RefreshCw, Shirt, Target, Ticket } from "lucide-react";
+import { CalendarDays, CircleCheckBig, ListOrdered, RefreshCw, Ticket } from "lucide-react";
 import { useState } from "react";
 
 import { BilheteDrawer } from "@/components/painel/bilhete";
@@ -13,34 +13,29 @@ export function TopBar() {
   const { data, isFetching, isError, refetch } = useQuery(painelQueryOptions);
   const quando = atualizadoEm(data?.gerado_em);
   return (
-    <header className="sticky top-0 z-20 bg-background/95 pt-[env(safe-area-inset-top)] backdrop-blur-md">
-      <div className="flex items-center justify-between gap-3 px-4 pb-3 pt-4">
-        <div className="min-w-0">
-          <Link to="/" aria-label="PombaTips, início" className="flex items-center gap-2.5">
-            <img src="/mascote.png" alt="" width={40} height={40} className="size-10 rounded-full object-cover ring-2 ring-primary/70" />
-            <Logo className="h-10 w-auto" />
-          </Link>
-          <p className="mt-1.5 truncate text-xs text-muted-foreground" aria-live="polite">
-            {quando
-              ? `Dados de ${quando}`
-              : isError
-                ? "Não foi possível atualizar"
-                : "Carregando os jogos"}
-          </p>
-        </div>
+    <header className="sticky top-0 z-20 border-b border-border bg-background/90 pt-[env(safe-area-inset-top)] backdrop-blur-md">
+      <div className="flex items-center justify-between gap-3 px-4 py-2.5">
+        <Link to="/" aria-label="PombaTips, início" className="flex min-w-0 items-center gap-2.5">
+          <img src="/mascote.png" alt="" width={36} height={36} className="size-9 shrink-0 rounded-full object-cover" />
+          <span className="min-w-0">
+            <Logo className="block h-7 w-auto" />
+            <span className="mt-0.5 block truncate text-[11px] text-muted-foreground" aria-live="polite">
+              {quando ? `Atualizado ${quando}` : isError ? "Não foi possível atualizar" : "Carregando"}
+            </span>
+          </span>
+        </Link>
         <button
           type="button"
           onClick={() => void refetch()}
           disabled={isFetching}
           aria-label="Atualizar os dados"
-          className="grid size-10 shrink-0 place-items-center rounded-full text-muted-foreground transition-colors hover:text-foreground disabled:opacity-60"
+          className="grid size-10 shrink-0 place-items-center rounded-full bg-card text-muted-foreground transition-colors hover:text-foreground disabled:opacity-60"
         >
-          <RefreshCw className={cn("size-5", isFetching && "animate-spin")} aria-hidden="true" />
+          <RefreshCw className={cn("size-[18px]", isFetching && "animate-spin")} aria-hidden="true" />
         </button>
       </div>
-      <div className="mx-4 h-px bg-foreground/25" aria-hidden="true" />
       {data && dadosVelhos(data.gerado_em) ? (
-        <p role="status" className="mx-4 mt-2 rounded-lg bg-destructive/20 px-3 py-2 text-xs text-foreground">
+        <p role="status" className="mx-4 mb-2.5 rounded-lg bg-warning/15 px-3 py-2 text-xs text-foreground">
           Os dados não são atualizados há mais de um dia e meio. Confira os jogos na casa antes de apostar.
         </p>
       ) : null}
@@ -53,15 +48,15 @@ export function Footer() {
   return (
     <footer className="mx-4 mt-12 border-t border-border py-5 text-xs leading-relaxed text-muted-foreground">
       {data?.aviso ? <p>{data.aviso}</p> : null}
-      <p className={cn(data?.aviso && "mt-2")}>Dados: football-data.co.uk</p>
+      <p className={cn(data?.aviso && "mt-2")}>Dados: football-data.co.uk e football-data.org</p>
     </footer>
   );
 }
 
 const ABAS = [
-  { to: "/", rotulo: "Jogos", Icone: Shirt },
+  { to: "/", rotulo: "Jogos", Icone: CalendarDays },
+  { to: "/resultados", rotulo: "Resultados", Icone: CircleCheckBig },
   { to: "/ligas", rotulo: "Ligas", Icone: ListOrdered },
-  { to: "/desempenho", rotulo: "Acertos", Icone: Target },
 ] as const;
 
 export function BottomNav() {
@@ -69,11 +64,15 @@ export function BottomNav() {
   const itens = useBilhete();
   const [aberto, setAberto] = useState(false);
   const ativa = (to: string) =>
-    to === "/" ? pathname === "/" || pathname.startsWith("/jogo/") : pathname.startsWith(to);
+    to === "/"
+      ? pathname === "/" || pathname.startsWith("/jogo/")
+      : to === "/resultados"
+        ? pathname.startsWith("/resultados") || pathname.startsWith("/desempenho")
+        : pathname.startsWith(to);
   const classe = (on: boolean) =>
     cn(
-      "relative flex w-full flex-col items-center gap-1 py-2.5 text-xs font-medium transition-colors",
-      on ? "text-primary" : "text-muted-foreground hover:text-foreground",
+      "relative flex w-full flex-col items-center gap-1 pb-2 pt-2.5 text-[11px] font-semibold transition-colors",
+      on ? "text-foreground" : "text-muted-foreground hover:text-foreground",
     );
   return (
     <>
@@ -87,10 +86,14 @@ export function BottomNav() {
             return (
               <li key={to}>
                 <Link to={to} aria-current={on ? "page" : undefined} className={classe(on)}>
-                  {on ? (
-                    <span className="absolute inset-x-6 top-0 h-0.5 rounded-full bg-primary" aria-hidden="true" />
-                  ) : null}
-                  <Icone className="size-5" aria-hidden="true" />
+                  <span
+                    className={cn(
+                      "grid h-7 w-12 place-items-center rounded-full transition-colors",
+                      on && "bg-primary text-primary-foreground",
+                    )}
+                  >
+                    <Icone className="size-[18px]" aria-hidden="true" />
+                  </span>
                   {rotulo}
                 </Link>
               </li>
@@ -98,10 +101,10 @@ export function BottomNav() {
           })}
           <li>
             <button type="button" onClick={() => setAberto(true)} className={classe(aberto)}>
-              <span className="relative">
-                <Ticket className="size-5" aria-hidden="true" />
+              <span className={cn("relative grid h-7 w-12 place-items-center rounded-full", aberto && "bg-primary text-primary-foreground")}>
+                <Ticket className="size-[18px]" aria-hidden="true" />
                 {itens.length > 0 ? (
-                  <span className="absolute -right-2.5 -top-1.5 grid size-4 place-items-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
+                  <span className="absolute -right-0.5 -top-1 grid size-4 place-items-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
                     {itens.length}
                   </span>
                 ) : null}

@@ -81,8 +81,23 @@ function JogoPage() {
       <div className="pt-2">
         <Voltar />
         <EmptyState>
-          Este jogo saiu da lista. Ele já pode ter acontecido ou ficado de fora da última
-          atualização.
+          {(data.resultados ?? []).some((r) => r.id === id) ? (
+            <>
+              Este jogo já começou.{" "}
+              <Link
+                to="/resultados"
+                search={(() => {
+                  const d = (data.resultados ?? []).find((r) => r.id === id)?.data;
+                  return d ? { dia: d } : {};
+                })()}
+                className="font-semibold text-primary underline-offset-4 hover:underline"
+              >
+                Ver o resultado das dicas
+              </Link>
+            </>
+          ) : (
+            "Este jogo saiu da lista. Ele já pode ter acontecido ou ficado de fora da última atualização."
+          )}
         </EmptyState>
       </div>
     );
@@ -280,7 +295,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
               </div>
             ) : (
               <div key={i} className="flex flex-col items-center pt-2.5">
-                <span className="wide text-2xl font-extrabold leading-none text-primary">{jogo.hora ?? "–"}</span>
+                <span className="wide text-3xl font-extrabold leading-none text-foreground">{jogo.hora ?? "–"}</span>
                 <span className="mt-1.5 text-xs text-muted-foreground">{quando}</span>
               </div>
             ),
@@ -316,8 +331,9 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                     <div className="min-w-0 flex-1">
                       <h3 className="text-base font-semibold leading-snug text-foreground">{d.mercado ?? "Dica"}</h3>
                       <p className="mt-0.5 text-xs text-muted-foreground">
-                        {(d.confianca ?? "").toLowerCase() === "alta" ? "Confiança alta" : "Confiança média"}
-                        {d.acerto_teste != null ? `, esse tipo acertou ${fmtProb(d.acerto_teste)} no teste` : ""}
+                        {d.acerto_teste != null
+                          ? `Esse tipo de dica acertou ${fmtProb(d.acerto_teste)} no teste da temporada passada`
+                          : "Chance calculada da dica bater"}
                       </p>
                     </div>
                     <span className="wide shrink-0 text-3xl font-extrabold leading-none text-primary">

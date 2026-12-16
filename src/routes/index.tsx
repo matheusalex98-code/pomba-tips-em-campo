@@ -1,7 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { ChevronRight, Search } from "lucide-react";
-import type { ReactNode } from "react";
+import { ChevronRight, Search, SlidersHorizontal, X } from "lucide-react";
+import { useState, type ReactNode } from "react";
 
 import {
   CardMarker,
@@ -9,7 +9,6 @@ import {
   FormDots,
   LoadingState,
   Panel,
-  TeamBadge,
 } from "@/components/painel/ui";
 import {
   agruparJogos,
@@ -22,11 +21,14 @@ import {
   montarBilheteDoDia,
   ordenarDicas,
   painelQueryOptions,
+  placarDicas,
+  resultadosPorDia,
   rotuloDia,
   somarDias,
   tempoAte,
   type Dica,
   type Jogo,
+  type JogoResultado,
   type TimeInfo,
 } from "@/lib/painel";
 import { adicionarVarios } from "@/lib/bilhete";
@@ -117,7 +119,7 @@ function partesDia(data: string, hoje: string): [string, string] {
 
 function Rolagem({ rotulo, children }: { rotulo: string; children: ReactNode }) {
   return (
-    <div role="group" aria-label={rotulo} className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4">
+    <div role="group" aria-label={rotulo} className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-0.5">
       {children}
     </div>
   );
@@ -128,11 +130,13 @@ function BotaoDia({
   onClick,
   cima,
   baixo,
+  vazio = false,
 }: {
   ativo: boolean;
   onClick: () => void;
   cima: string;
   baixo: string;
+  vazio?: boolean;
 }) {
   return (
     <button
@@ -140,12 +144,15 @@ function BotaoDia({
       aria-pressed={ativo}
       onClick={onClick}
       className={cn(
-        "flex min-w-[4.5rem] shrink-0 flex-col items-center rounded-xl px-3 py-2 transition-colors",
-        ativo ? "bg-foreground text-background" : "bg-card text-foreground hover:bg-secondary",
+        "flex min-w-[4.25rem] shrink-0 flex-col items-center rounded-xl border px-3 py-2 transition-colors",
+        ativo
+          ? "border-primary bg-primary text-primary-foreground"
+          : "border-border bg-card text-foreground hover:border-foreground/30",
+        vazio && !ativo && "opacity-50",
       )}
     >
-      <span className="text-sm font-semibold leading-tight">{cima}</span>
-      <span className={cn("text-[11px] leading-tight", ativo ? "text-background/70" : "text-muted-foreground")}>
+      <span className="wide text-[15px] font-bold leading-tight">{cima}</span>
+      <span className={cn("text-[11px] leading-tight", ativo ? "text-primary-foreground/75" : "text-muted-foreground")}>
         {baixo}
       </span>
     </button>
@@ -169,58 +176,67 @@ function Chip({
       aria-pressed={ativo}
       onClick={onClick}
       className={cn(
-        "inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-sm transition-colors",
+        "inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-sm font-medium transition-colors",
         ativo
-          ? "border-primary bg-primary/15 font-semibold text-foreground"
+          ? "border-foreground bg-foreground text-background"
           : "border-border text-muted-foreground hover:text-foreground",
       )}
     >
       {children}
       {contagem != null ? (
-        <span className={cn("text-xs", ativo ? "text-primary" : "text-muted-foreground/80")}>{contagem}</span>
+        <span className={cn("text-xs", ativo ? "text-background/60" : "text-muted-foreground/70")}>{contagem}</span>
       ) : null}
     </button>
   );
 }
 
-type Modo = "todos" | "dica" | "alta";
+/** Odd da dica ou, sem odd na fonte, a odd justa. */
+function textoOdd(d: Dica): string {
+  return d.odd != null ? `odd ${fmtOdd(d.odd)}` : `odd justa ${fmtOdd(d.odd_justa ?? d.odd_minima ?? null)}`;
+}
 
-function Segmentado({ modo, onChange }: { modo: Modo; onChange: (m: Modo) => void }) {
-  const opcoes: { valor: Modo; rotulo: string }[] = [
-    { valor: "todos", rotulo: "Todos" },
-    { valor: "dica", rotulo: "Com dica" },
-    { valor: "alta", rotulo: "Confiança alta" },
-  ];
+/** Faixa com o placar das dicas do último dia já conferido. Leva à aba Resultados. */
+function UltimosResultados({ resultados, hoje }: { resultados: JogoResultado[]; hoje: string }) {
+  const dias = resultadosPorDia(resultados);
+  const dia = dias.find((d) => {
+    const p = placarDicas(d.jogos);
+    return p.greens + p.reds > 0;
+  });
+  if (!dia) return null;
+  const p = placarDicas(dia.jogos);
+  const total = p.greens + p.reds;
   return (
-    <div role="radiogroup" aria-label="Quais jogos mostrar" className="grid grid-cols-3 rounded-xl bg-card p-1">
-      {opcoes.map((o) => {
-        const on = o.valor === modo;
-        return (
-          <button
-            key={o.valor}
-            type="button"
-            role="radio"
-            aria-checked={on}
-            onClick={() => onChange(o.valor)}
-            className={cn(
-              "rounded-lg py-1.5 text-sm transition-colors",
-              on ? "bg-background font-semibold text-foreground" : "text-muted-foreground hover:text-foreground",
-            )}
-          >
-            {o.rotulo}
-          </button>
-        );
-      })}
-    </div>
+    <Link
+      to="/resultados"
+      search={{ dia: dia.data }}
+      className="mt-4 flex items-center gap-4 rounded-2xl border border-border bg-card px-4 py-3.5 transition-colors hover:border-foreground/25"
+    >
+      <div className="min-w-0 flex-1">
+        <p className="text-xs text-muted-foreground">
+          Resultado das dicas, {rotuloDia(dia.data, hoje).toLowerCase()} ({diaMes(dia.data)})
+        </p>
+        <p className="mt-1 text-[15px] font-semibold text-foreground">
+          <span className="text-primary">{p.greens} green{p.greens === 1 ? "" : "s"}</span>
+          <span className="text-muted-foreground"> e </span>
+          <span className="text-destructive">{p.reds} red{p.reds === 1 ? "" : "s"}</span>
+          {p.aguardando > 0 ? <span className="text-muted-foreground">, {p.aguardando} aguardando</span> : null}
+        </p>
+        <div className="mt-2 flex h-1.5 overflow-hidden rounded-full bg-foreground/10" aria-hidden="true">
+          <span className="bg-primary" style={{ width: `${(p.greens / total) * 100}%` }} />
+          <span className="bg-destructive" style={{ width: `${(p.reds / total) * 100}%` }} />
+        </div>
+      </div>
+      <div className="shrink-0 text-right">
+        <p className="wide text-3xl font-extrabold leading-none text-foreground">{fmtProb(p.taxa)}</p>
+        <p className="mt-1 inline-flex items-center text-xs font-semibold text-primary">
+          Ver jogos <ChevronRight className="size-3.5" aria-hidden="true" />
+        </p>
+      </div>
+    </Link>
   );
 }
 
-/** Odd da dica ou, sem odd na fonte, a odd mínima que a casa precisa pagar. */
-function textoOdd(d: Dica): string {
-  return d.odd != null ? `odd ${fmtOdd(d.odd)}` : `sem odd, justa ${fmtOdd(d.odd_justa ?? d.odd_minima ?? null)}`;
-}
-
-/** A dica mais forte do recorte atual (maior pontuação: valor da odd + vantagem sobre a liga). */
+/** A dica mais forte do recorte atual (maior pontuação). */
 function DicaDoDia({ jogos, titulo }: { jogos: Jogo[]; titulo: string }) {
   let melhor: { jogo: Jogo; dica: Dica } | null = null;
   for (const jogo of jogos) {
@@ -235,20 +251,23 @@ function DicaDoDia({ jogos, titulo }: { jogos: Jogo[]; titulo: string }) {
     <Link
       to="/jogo/$id"
       params={{ id: jogo.id }}
-      className="mt-5 block rounded-2xl bg-primary p-5 text-primary-foreground transition-transform active:scale-[0.99]"
+      className="mt-4 block overflow-hidden rounded-2xl border border-primary/40 bg-card transition-colors hover:border-primary"
     >
-      <p className="text-sm font-medium text-primary-foreground/75">{titulo}</p>
-      <div className="mt-3 flex items-end justify-between gap-4">
-        <p className="min-w-0 text-xl font-bold leading-tight">{dica.mercado ?? "Dica"}</p>
-        <p className="wide shrink-0 text-5xl font-extrabold leading-none tracking-tight">{fmtProb(dica.prob)}</p>
+      <div className="flex items-center justify-between gap-3 bg-primary/12 px-4 py-2">
+        <p className="text-xs font-semibold text-primary">{titulo}</p>
+        <CardMarker confianca={dica.confianca} />
       </div>
-      <div className="mt-4 flex items-center justify-between gap-3 border-t border-primary-foreground/15 pt-3 text-sm">
-        <span className="min-w-0 truncate font-semibold">
-          {jogo.mandante} x {jogo.visitante}
-        </span>
-        <span className="shrink-0 text-primary-foreground/75">
-          {jogo.hora}, {textoOdd(dica)}
-        </span>
+      <div className="flex items-end justify-between gap-4 px-4 pb-4 pt-3">
+        <div className="min-w-0">
+          <p className="wide text-[22px] font-bold leading-tight text-foreground">{dica.mercado ?? "Dica"}</p>
+          <p className="mt-1.5 truncate text-sm text-muted-foreground">
+            {jogo.mandante} x {jogo.visitante}, {jogo.hora}
+          </p>
+        </div>
+        <div className="shrink-0 text-right">
+          <p className="wide text-4xl font-extrabold leading-none text-primary">{fmtProb(dica.prob)}</p>
+          <p className="mt-1 text-xs text-muted-foreground">{textoOdd(dica)}</p>
+        </div>
       </div>
     </Link>
   );
@@ -260,40 +279,45 @@ function BilheteDoDiaPainel({ jogos, dia }: { jogos: Jogo[]; dia: string | null 
   return (
     <Panel className="mt-4 overflow-hidden">
       <div className="flex items-baseline justify-between border-b border-border px-4 py-3">
-        <h2 className="text-sm font-semibold text-foreground">Bilhete do dia</h2>
+        <h2 className="wide text-lg font-bold text-foreground">Bilhete do dia</h2>
         <span className="text-xs text-muted-foreground">
           {rotuloDia(bilhete.data, hojeBrasilia())}, {diaMes(bilhete.data)}
         </span>
       </div>
       <ul className="divide-y divide-border">
         {bilhete.itens.map(({ jogo, dica }) => (
-          <li key={jogo.id} className="flex items-center gap-3 px-4 py-2.5">
-            <div className="min-w-0 flex-1">
-              <p className="truncate text-sm font-medium text-foreground">{dica.mercado}</p>
-              <p className="truncate text-xs text-muted-foreground">
-                {jogo.mandante} x {jogo.visitante}, {jogo.hora}
-              </p>
-            </div>
-            <span className="wide shrink-0 text-sm font-bold text-foreground">{fmtOdd(dica.odd ?? dica.odd_justa ?? null)}</span>
+          <li key={jogo.id}>
+            <Link to="/jogo/$id" params={{ id: jogo.id }} className="flex items-center gap-3 px-4 py-3 hover:bg-foreground/[0.03]">
+              <div className="min-w-0 flex-1">
+                <p className="truncate text-[15px] font-semibold text-foreground">{dica.mercado}</p>
+                <p className="truncate text-xs text-muted-foreground">
+                  {jogo.mandante} x {jogo.visitante}, {jogo.hora}
+                </p>
+              </div>
+              <div className="shrink-0 text-right">
+                <p className="wide text-base font-bold text-foreground">{fmtProb(dica.prob)}</p>
+                <p className="text-[11px] text-muted-foreground">odd {fmtOdd(dica.odd ?? dica.odd_justa ?? null)}</p>
+              </div>
+            </Link>
           </li>
         ))}
       </ul>
-      <div className="flex items-center justify-between gap-3 bg-primary px-4 py-3 text-primary-foreground">
-        <div>
-          <p className="text-[11px] text-primary-foreground/75">Odd justa total</p>
-          <p className="wide text-xl font-extrabold leading-none">{fmtOdd(bilhete.oddJusta)}</p>
+      <div className="grid grid-cols-2 gap-px border-t border-border bg-border">
+        <div className="bg-card px-4 py-3">
+          <p className="text-xs text-muted-foreground">Odd justa total</p>
+          <p className="wide text-2xl font-extrabold leading-tight text-foreground">{fmtOdd(bilhete.oddJusta)}</p>
         </div>
-        <div className="text-right">
-          <p className="text-[11px] text-primary-foreground/75">Chance de bater tudo</p>
-          <p className="wide text-xl font-extrabold leading-none">{fmtProb(bilhete.prob)}</p>
+        <div className="bg-card px-4 py-3">
+          <p className="text-xs text-muted-foreground">Chance de bater tudo</p>
+          <p className="wide text-2xl font-extrabold leading-tight text-foreground">{fmtProb(bilhete.prob)}</p>
         </div>
       </div>
       <button
         type="button"
         onClick={() => adicionarVarios(bilhete.itens)}
-        className="w-full border-t border-border px-4 py-2.5 text-sm font-semibold text-primary hover:bg-foreground/5"
+        className="w-full bg-primary px-4 py-3 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90"
       >
-        Usar no meu bilhete
+        Colocar no meu bilhete
       </button>
     </Panel>
   );
@@ -301,23 +325,23 @@ function BilheteDoDiaPainel({ jogos, dia }: { jogos: Jogo[]; dia: string | null 
 
 function ComoLer() {
   return (
-    <details className="group mt-4 rounded-xl bg-card px-4 py-3 text-sm">
-      <summary className="cursor-pointer list-none text-muted-foreground marker:hidden">
-        <span className="text-foreground">Como ler o painel</span>
-        <span className="ml-1 group-open:hidden">(toque para abrir)</span>
+    <details className="group mt-4 rounded-2xl border border-border px-4 py-3 text-sm">
+      <summary className="cursor-pointer list-none font-medium text-foreground marker:hidden">
+        Como ler o painel
+        <span className="ml-1 font-normal text-muted-foreground group-open:hidden">(toque para abrir)</span>
       </summary>
-      <ul className="mt-3 space-y-2.5 text-muted-foreground">
-        <li className="flex items-center gap-2.5">
-          <CardMarker confianca="alta" /> 3 estrelas: confiança alta. <CardMarker confianca="média" /> 2 estrelas: média.
-        </li>
-        <li className="flex items-center gap-2.5">
-          <FormDots forma="VED" /> Últimos 5 jogos, o mais recente à direita: cheio vitória, contorno empate, vermelho derrota.
-        </li>
-        <li>Siglas como JUV e MON são abreviações dos times, como no placar da TV.</li>
+      <ul className="mt-3 space-y-3 text-muted-foreground">
         <li>
-          Para cada jogo, o painel procura em cada tipo de mercado a linha com chance perto de 62%, ou seja, odd justa
-          perto de 1,60. A porcentagem é essa chance. Se a casa pagar mais que a odd justa, a aposta tem valor.
+          A porcentagem grande é a chance calculada da dica bater. O painel escolhe, em cada mercado, a linha com chance
+          perto de 62%, que dá odd justa perto de 1,60. Se a casa pagar mais que a odd justa, a aposta tem valor.
         </li>
+        <li className="flex flex-wrap items-center gap-2">
+          <CardMarker confianca="alta" /> e <CardMarker confianca="média" /> mostram a confiança da dica.
+        </li>
+        <li className="flex flex-wrap items-center gap-2">
+          <FormDots forma="VED" /> são os últimos jogos do time, o mais recente à direita.
+        </li>
+        <li>Depois do jogo, a aba Resultados mostra cada dica com green ou red.</li>
       </ul>
     </details>
   );
@@ -325,61 +349,58 @@ function ComoLer() {
 
 function TimeLinha({ nome, info }: { nome: string | null | undefined; info: TimeInfo | null | undefined }) {
   return (
-    <div className="flex items-center gap-2.5">
-      <TeamBadge nome={nome} />
-      <span className="min-w-0 flex-1 truncate text-[15px] font-semibold text-foreground">
-        {nome ?? "–"}
-        {info?.posicao != null ? (
-          <span className="ml-1.5 text-xs font-normal text-muted-foreground">{fmtPosicao(info.posicao)}</span>
-        ) : null}
-      </span>
+    <div className="flex items-center gap-3">
+      <span className="min-w-0 flex-1 truncate text-base font-semibold text-foreground">{nome ?? "–"}</span>
+      {info?.posicao != null ? (
+        <span className="wide w-7 shrink-0 text-right text-sm font-semibold text-muted-foreground">
+          {fmtPosicao(info.posicao)}
+        </span>
+      ) : null}
       <FormDots forma={info?.forma} />
     </div>
   );
 }
 
-function LinhaJogo({ jogo }: { jogo: Jogo }) {
+function CartaoJogo({ jogo }: { jogo: Jogo }) {
   const dicas = ordenarDicas(jogo.dicas);
   const melhor = dicas[0];
   const extras = dicas.length - 1;
+  const falta = tempoAte(jogo.data, jogo.hora);
   return (
     <Link
       to="/jogo/$id"
       params={{ id: jogo.id }}
-      className="block px-4 py-3.5 transition-colors hover:bg-foreground/[0.03]"
+      className="block overflow-hidden rounded-2xl border border-border bg-card transition-colors hover:border-foreground/25"
     >
-      <div className="mb-2.5 flex items-center justify-between">
-        <span className="wide text-sm font-bold text-foreground">
-          {jogo.hora ?? "–"}
-          {tempoAte(jogo.data, jogo.hora) ? (
-            <span className="ml-2 font-sans text-xs font-normal text-primary" style={{ fontStretch: "100%" }}>
-              {tempoAte(jogo.data, jogo.hora)}
-            </span>
+      <div className="flex gap-3 px-4 pb-3 pt-3.5">
+        <div className="w-12 shrink-0">
+          <p className="wide text-lg font-bold leading-none text-foreground">{jogo.hora ?? "–"}</p>
+          {falta ? (
+            <p className={cn("mt-1 text-[11px] leading-tight", falta === "começou" ? "text-warning" : "text-muted-foreground")}>
+              {falta}
+            </p>
           ) : null}
-        </span>
-        <span className="inline-flex items-center gap-0.5 text-xs text-muted-foreground">
-          Ver jogo
-          <ChevronRight className="size-3.5" aria-hidden="true" />
-        </span>
-      </div>
-      <div className="space-y-2">
-        <TimeLinha nome={jogo.mandante} info={jogo.mandante_info} />
-        <TimeLinha nome={jogo.visitante} info={jogo.visitante_info} />
+        </div>
+        <div className="min-w-0 flex-1 space-y-2">
+          <TimeLinha nome={jogo.mandante} info={jogo.mandante_info} />
+          <TimeLinha nome={jogo.visitante} info={jogo.visitante_info} />
+        </div>
       </div>
       {melhor ? (
-        <div className="mt-3 flex items-center gap-2.5 rounded-xl bg-background/55 px-3 py-2.5">
-          <CardMarker confianca={melhor.confianca} />
-          <span className="min-w-0 flex-1">
-            <span className="block text-sm font-medium leading-snug text-foreground">{melhor.mercado ?? "Dica"}</span>
-            <span className="block text-xs text-muted-foreground">
-              {textoOdd(melhor)}
-              {extras > 0 ? `, mais ${extras} ${extras === 1 ? "dica" : "dicas"}` : ""}
-            </span>
-          </span>
-          <span className="wide shrink-0 text-lg font-extrabold text-primary">{fmtProb(melhor.prob)}</span>
+        <div className="flex items-center gap-3 border-t border-border bg-background/40 px-4 py-3">
+          <div className="min-w-0 flex-1">
+            <p className="text-[15px] font-semibold leading-snug text-foreground">{melhor.mercado ?? "Dica"}</p>
+            <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
+              <CardMarker confianca={melhor.confianca} />
+              <span>{textoOdd(melhor)}</span>
+              {extras > 0 ? <span className="text-foreground/80">+{extras} {extras === 1 ? "dica" : "dicas"}</span> : null}
+            </p>
+          </div>
+          <p className="wide shrink-0 text-[28px] font-extrabold leading-none text-primary">{fmtProb(melhor.prob)}</p>
+          <ChevronRight className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
         </div>
       ) : (
-        <p className="mt-3 rounded-xl border border-dashed border-border px-3 py-2.5 text-sm text-muted-foreground">
+        <p className="border-t border-border px-4 py-3 text-sm text-muted-foreground">
           {jogo.observacao ? "Jogo de copa: sem dica automática" : "Sem dica forte neste jogo"}
         </p>
       )}
@@ -391,6 +412,7 @@ function JogosPage() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
   const { data, isPending, refetch } = useQuery(painelQueryOptions);
+  const [filtrosAbertos, setFiltrosAbertos] = useState(false);
 
   if (!data) {
     return isPending ? <LoadingState /> : <ErrorState onRetry={() => void refetch()} />;
@@ -411,13 +433,14 @@ function JogosPage() {
       replace: true,
       resetScroll: false,
     });
-  const modo: Modo = filtros.alta ? "alta" : filtros.dica ? "dica" : "todos";
 
   const jogos = data.jogos ?? [];
   const hoje = hojeBrasilia();
   const amanha = somarDias(hoje, 1);
   const datas = new Set(jogos.map((j) => j.data ?? "").filter(Boolean));
   const dias = [hoje, amanha, ...[...datas].filter((d) => d !== hoje && d !== amanha).sort()];
+  const porDia = new Map<string, number>();
+  for (const j of jogos) porDia.set(j.data ?? "", (porDia.get(j.data ?? "") ?? 0) + 1);
 
   const doDia = filtrarJogos(jogos, { dia: filtros.dia });
   const contagemLiga = new Map<string, number>();
@@ -438,7 +461,8 @@ function JogosPage() {
     busca: filtros.q,
   });
   const grupos = agruparJogos(visiveis);
-  const temFiltro = filtros.dia || filtros.liga || filtros.dica || filtros.alta || filtros.mercado || filtros.q;
+  const nFiltros = [filtros.liga, filtros.mercado, filtros.alta || null].filter(Boolean).length;
+  const temFiltro = filtros.dia || nFiltros > 0 || filtros.dica || filtros.q;
   const totalDicas = visiveis.reduce((n, j) => n + (j.dicas?.length ?? 0), 0);
   const tituloDestaque =
     filtros.dia === hoje
@@ -450,31 +474,29 @@ function JogosPage() {
   return (
     <div className="pt-4">
       <Rolagem rotulo="Escolher o dia">
-        <BotaoDia ativo={!filtros.dia} onClick={() => aplicar({ dia: null })} cima="Todos" baixo="7 dias" />
+        <BotaoDia ativo={!filtros.dia} onClick={() => aplicar({ dia: null })} cima="Semana" baixo={`${jogos.length} jogos`} />
         {dias.map((d) => {
           const [cima, baixo] = partesDia(d, hoje);
+          const n = porDia.get(d) ?? 0;
           return (
             <BotaoDia
               key={d}
               ativo={filtros.dia === d}
               onClick={() => aplicar({ dia: d })}
               cima={cima}
-              baixo={baixo}
+              baixo={n ? `${baixo}, ${n}` : `${baixo}, sem jogos`}
+              vazio={n === 0}
             />
           );
         })}
       </Rolagem>
 
+      <UltimosResultados resultados={data.resultados ?? []} hoje={hoje} />
       <DicaDoDia jogos={visiveis} titulo={tituloDestaque} />
       <BilheteDoDiaPainel jogos={jogos} dia={filtros.dia} />
-      <ComoLer />
 
-      <div className="mt-6 space-y-3">
-        <Segmentado
-          modo={modo}
-          onChange={(m) => aplicar({ dica: m === "dica", alta: m === "alta" })}
-        />
-        <label className="flex items-center gap-2 rounded-xl bg-card px-3 py-2.5">
+      <div className="mt-6 flex gap-2">
+        <label className="flex min-w-0 flex-1 items-center gap-2 rounded-xl border border-border bg-card px-3 py-2.5">
           <Search className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
           <span className="sr-only">Buscar time</span>
           <input
@@ -485,41 +507,77 @@ function JogosPage() {
             className="min-w-0 flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-foreground focus:outline-none"
           />
         </label>
-        <Rolagem rotulo="Escolher o mercado">
-          <Chip ativo={!filtros.mercado} onClick={() => aplicar({ mercado: null })}>
-            Todos os mercados
-          </Chip>
-          {FAMILIAS.map((f) => (
-            <Chip key={f.valor} ativo={filtros.mercado === f.valor} onClick={() => aplicar({ mercado: f.valor })}>
-              {f.rotulo}
-            </Chip>
-          ))}
-        </Rolagem>
-        <Rolagem rotulo="Escolher a liga">
-          <Chip ativo={!filtros.liga} onClick={() => aplicar({ liga: null })} contagem={doDia.length}>
-            Todas
-          </Chip>
-          {ligas.map((l) => (
-            <Chip key={l.codigo} ativo={filtros.liga === l.codigo} onClick={() => aplicar({ liga: l.codigo })} contagem={l.n}>
-              {l.nome}
-            </Chip>
-          ))}
-        </Rolagem>
+        <button
+          type="button"
+          aria-expanded={filtrosAbertos}
+          onClick={() => setFiltrosAbertos((v) => !v)}
+          className={cn(
+            "inline-flex shrink-0 items-center gap-2 rounded-xl border px-3.5 text-sm font-semibold transition-colors",
+            filtrosAbertos || nFiltros > 0
+              ? "border-foreground bg-foreground text-background"
+              : "border-border bg-card text-foreground",
+          )}
+        >
+          <SlidersHorizontal className="size-4" aria-hidden="true" />
+          Filtros{nFiltros > 0 ? ` (${nFiltros})` : ""}
+        </button>
       </div>
 
-      <div className="mt-5 flex items-center justify-between px-1 text-xs text-muted-foreground" aria-live="polite">
-        <span>
-          {visiveis.length} {visiveis.length === 1 ? "jogo" : "jogos"}, {totalDicas}{" "}
-          {totalDicas === 1 ? "dica" : "dicas"}
-        </span>
-        <span className="inline-flex items-center gap-3">
-          <CardMarker confianca="alta" comTexto />
-          <CardMarker confianca="média" comTexto />
-        </span>
-      </div>
+      {filtrosAbertos ? (
+        <div className="mt-3 space-y-4 rounded-2xl border border-border bg-card p-4">
+          <div>
+            <p className="mb-2 text-xs font-semibold text-muted-foreground">Liga</p>
+            <Rolagem rotulo="Escolher a liga">
+              <Chip ativo={!filtros.liga} onClick={() => aplicar({ liga: null })} contagem={doDia.length}>
+                Todas
+              </Chip>
+              {ligas.map((l) => (
+                <Chip key={l.codigo} ativo={filtros.liga === l.codigo} onClick={() => aplicar({ liga: l.codigo })} contagem={l.n}>
+                  {l.nome}
+                </Chip>
+              ))}
+            </Rolagem>
+          </div>
+          <div>
+            <p className="mb-2 text-xs font-semibold text-muted-foreground">Mercado</p>
+            <Rolagem rotulo="Escolher o mercado">
+              <Chip ativo={!filtros.mercado} onClick={() => aplicar({ mercado: null })}>
+                Todos
+              </Chip>
+              {FAMILIAS.map((f) => (
+                <Chip key={f.valor} ativo={filtros.mercado === f.valor} onClick={() => aplicar({ mercado: f.valor })}>
+                  {f.rotulo}
+                </Chip>
+              ))}
+            </Rolagem>
+          </div>
+          <label className="flex items-center justify-between gap-3">
+            <span className="text-sm font-medium text-foreground">Só dicas de confiança alta</span>
+            <input
+              type="checkbox"
+              checked={filtros.alta}
+              onChange={(e) => aplicar({ alta: e.target.checked, dica: false })}
+              className="size-5 accent-[var(--color-primary)]"
+            />
+          </label>
+          {nFiltros > 0 ? (
+            <button
+              type="button"
+              onClick={() => aplicar({ liga: null, mercado: null, alta: false, dica: false })}
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
+            >
+              <X className="size-4" aria-hidden="true" /> Limpar filtros
+            </button>
+          ) : null}
+        </div>
+      ) : null}
+
+      <p className="mt-4 px-1 text-xs text-muted-foreground" aria-live="polite">
+        {visiveis.length} {visiveis.length === 1 ? "jogo" : "jogos"}, {totalDicas} {totalDicas === 1 ? "dica" : "dicas"}
+      </p>
 
       {grupos.length === 0 ? (
-        <Panel className="mt-4 px-5 py-8 text-center">
+        <Panel className="mt-3 px-5 py-8 text-center">
           <p className="text-sm text-foreground">
             Nenhum jogo {temFiltro ? "com esses filtros" : "nos próximos dias"}.
           </p>
@@ -529,48 +587,44 @@ function JogosPage() {
               onClick={() => aplicar({ dia: null, liga: null, dica: false, alta: false, mercado: null, q: null })}
               className="mt-3 text-sm font-semibold text-primary underline-offset-4 hover:underline"
             >
-              Limpar filtros
+              Ver todos os jogos da semana
             </button>
-          ) : (
-            <p className="mt-1 text-sm text-muted-foreground">A lista é atualizada às 6h e às 12h.</p>
-          )}
+          ) : null}
         </Panel>
       ) : (
         grupos.map((dia) => (
-          <section key={dia.data} className="mt-6">
-            <h2 className="wide px-1 text-2xl font-extrabold tracking-tight text-foreground">
+          <section key={dia.data} className="mt-5">
+            <h2 className="wide px-1 py-2 text-2xl font-extrabold text-foreground">
               {rotuloDia(dia.data, hoje)}
-              {dia.data === hoje || dia.data === amanha ? (
-                <span className="ml-2 text-base font-medium text-muted-foreground">{diaMes(dia.data)}</span>
-              ) : null}
+              <span className="ml-2 text-base font-semibold text-muted-foreground">{diaMes(dia.data)}</span>
             </h2>
-            <div className="mt-3 grid items-start gap-4 lg:grid-cols-2">
+            <div className="mt-1 grid items-start gap-x-4 gap-y-5 lg:grid-cols-2">
               {dia.ligas.map((liga) => (
-                <Panel key={liga.codigo} className="overflow-hidden">
-                  <div className="flex items-baseline justify-between gap-3 border-b border-border px-4 py-3">
-                    <h3 className="text-sm font-semibold text-foreground">
+                <div key={liga.codigo}>
+                  <h3 className="mb-2 flex items-baseline justify-between gap-3 px-1">
+                    <span className="text-sm font-bold text-foreground">
                       {liga.nome}
-                      {liga.pais ? (
-                        <span className="ml-2 text-xs font-normal text-muted-foreground">{liga.pais}</span>
-                      ) : null}
-                    </h3>
+                      {liga.pais ? <span className="ml-1.5 font-normal text-muted-foreground">{liga.pais}</span> : null}
+                    </span>
                     <span className="text-xs text-muted-foreground">
                       {liga.jogos.length} {liga.jogos.length === 1 ? "jogo" : "jogos"}
                     </span>
-                  </div>
-                  <ul className="divide-y divide-border">
+                  </h3>
+                  <ul className="space-y-2.5">
                     {liga.jogos.map((jogo) => (
                       <li key={jogo.id}>
-                        <LinhaJogo jogo={jogo} />
+                        <CartaoJogo jogo={jogo} />
                       </li>
                     ))}
                   </ul>
-                </Panel>
+                </div>
               ))}
             </div>
           </section>
         ))
       )}
+
+      <ComoLer />
     </div>
   );
 }

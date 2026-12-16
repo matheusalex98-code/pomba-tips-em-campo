@@ -227,7 +227,39 @@ export interface Historico {
   ultimas?: DicaPublicada[] | null;
 }
 
+export interface DicaResultado {
+  mercado_id?: Txt;
+  mercado?: Txt;
+  prob?: Num;
+  odd?: Num;
+  confianca?: Txt;
+  /** "green", "red", "sem dado" ou null (aguardando) */
+  resultado?: Txt;
+  /** o que aconteceu no jogo: "11 escanteios", "2 x 1" */
+  real?: Txt;
+}
+
+export interface JogoResultado {
+  id: string;
+  liga?: Txt;
+  liga_nome?: Txt;
+  data?: Txt;
+  hora?: Txt;
+  mandante?: Txt;
+  visitante?: Txt;
+  placar?: Txt;
+  situacao?: Txt;
+  estatisticas?: {
+    intervalo?: number[] | null;
+    escanteios?: number[] | null;
+    cartoes?: number[] | null;
+    chutes_no_gol?: number[] | null;
+  } | null;
+  dicas?: DicaResultado[] | null;
+}
+
 export interface Painel {
+  resultados?: JogoResultado[] | null;
   gerado_em?: Txt;
   temporada?: Txt;
   fonte?: Txt;
@@ -551,4 +583,44 @@ export function agruparJogos(jogos: Jogo[]): GrupoDia[] {
     liga.jogos.push(jogo);
   }
   return dias;
+}
+
+export interface Placar {
+  greens: number;
+  reds: number;
+  aguardando: number;
+  /** acerto entre as dicas já conferidas; null sem nenhuma conferida */
+  taxa: number | null;
+}
+
+/** Conta greens, reds e dicas ainda sem conferência numa lista de jogos encerrados. */
+export function placarDicas(jogos: JogoResultado[] | null | undefined): Placar {
+  let greens = 0;
+  let reds = 0;
+  let aguardando = 0;
+  for (const j of jogos ?? []) {
+    for (const d of j.dicas ?? []) {
+      if (d.resultado === "green") greens += 1;
+      else if (d.resultado === "red") reds += 1;
+      else if (d.resultado == null) aguardando += 1;
+    }
+  }
+  const total = greens + reds;
+  return { greens, reds, aguardando, taxa: total ? greens / total : null };
+}
+
+/** Resultados por dia, do mais recente ao mais antigo. */
+export function resultadosPorDia(jogos: JogoResultado[] | null | undefined): { data: string; jogos: JogoResultado[] }[] {
+  const mapa = new Map<string, JogoResultado[]>();
+  for (const j of jogos ?? []) {
+    const d = j.data ?? "";
+    if (!d) continue;
+    mapa.set(d, [...(mapa.get(d) ?? []), j]);
+  }
+  return [...mapa.entries()]
+    .sort((a, b) => b[0].localeCompare(a[0]))
+    .map(([data, lista]) => ({
+      data,
+      jogos: [...lista].sort((a, b) => (a.hora ?? "").localeCompare(b.hora ?? "")),
+    }));
 }

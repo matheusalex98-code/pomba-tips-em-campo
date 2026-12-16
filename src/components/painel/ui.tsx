@@ -1,11 +1,11 @@
-import { RefreshCw } from "lucide-react";
+import { Check, Clock3, Minus, RefreshCw, X } from "lucide-react";
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
 
 const NOME_RESULTADO: Record<string, string> = { V: "vitória", E: "empate", D: "derrota" };
 
-/** Forma recente: vitória = giz cheio, empate = só o contorno, derrota = vermelho. */
+/** Forma recente em letras, como na tabela do jornal: V verde, E cinza, D vermelho. */
 export function FormDots({
   forma,
   size = "sm",
@@ -17,65 +17,88 @@ export function FormDots({
     .toUpperCase()
     .split("")
     .filter((l) => l in NOME_RESULTADO);
-  if (letras.length === 0) return <span className="text-xs text-muted-foreground">–</span>;
+  if (letras.length === 0) return <span className="text-xs text-muted-foreground">sem jogos</span>;
   return (
     <span
       role="img"
       aria-label={`Últimos jogos: ${letras.map((l) => NOME_RESULTADO[l] ?? l).join(", ")}`}
-      className={cn("inline-flex shrink-0 items-center", size === "lg" ? "gap-1.5" : "gap-1")}
+      className="inline-flex shrink-0 items-center gap-[3px]"
     >
       {letras.map((l, i) => (
         <span
           key={i}
           aria-hidden="true"
           className={cn(
-            "rounded-full",
-            size === "lg" ? "size-3" : "size-2",
-            l === "V" && "bg-foreground",
-            l === "E" && "border border-foreground/70",
-            l === "D" && "bg-destructive",
+            "wide grid place-items-center rounded-[4px] font-bold leading-none",
+            size === "lg" ? "size-6 text-xs" : "size-[18px] text-[10px]",
+            l === "V" && "bg-primary text-primary-foreground",
+            l === "E" && "bg-foreground/20 text-foreground",
+            l === "D" && "bg-destructive text-white",
           )}
-        />
+        >
+          {l}
+        </span>
       ))}
     </span>
   );
 }
 
-const ESTRELA = "M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.4 L6.4 8.6 L0 4.2 L-6.4 8.6 L-4.3 1.4 L-10 -3.1 L-2.9 -3.1Z";
-
-/** Confiança com as estrelas da marca: 3 cheias = alta, 2 cheias e 1 vazia = média. */
+/** Confiança escrita por extenso: "Alta" em bloco branco, "Média" só com contorno. */
 export function CardMarker({
   confianca,
-  comTexto = false,
 }: {
   confianca: string | null | undefined;
   comTexto?: boolean;
 }) {
   if (!confianca) return null;
   const alta = confianca.toLowerCase() === "alta";
-  const cheias = alta ? 3 : 2;
   return (
-    <span className="inline-flex shrink-0 items-center gap-1.5">
-      <svg viewBox="0 0 66 22" aria-hidden="true" className="h-3 w-9 shrink-0">
-        {[0, 1, 2].map((i) => (
-          <path
-            key={i}
-            d={ESTRELA}
-            transform={`translate(${11 + i * 22} 11)`}
-            fill={i < cheias ? "var(--color-primary)" : "none"}
-            stroke="var(--color-primary)"
-            strokeWidth={i < cheias ? 0 : 1.6}
-          />
-        ))}
-      </svg>
-      <span className={cn(comTexto ? "text-xs text-muted-foreground" : "sr-only")}>
-        {alta ? "Confiança alta" : "Confiança média"}
-      </span>
+    <span
+      className={cn(
+        "inline-flex shrink-0 items-center rounded-md px-1.5 py-0.5 text-[11px] font-semibold leading-none",
+        alta ? "bg-foreground text-background" : "border border-foreground/35 text-foreground/85",
+      )}
+    >
+      <span className="sr-only">Confiança </span>
+      {alta ? "Alta" : "Média"}
     </span>
   );
 }
 
-/** Traço fino de 0 a 1. `marca` desenha um risco de referência (ex.: chance prevista). */
+/** Ícone do resultado de uma dica: verde acertou, vermelho errou, âmbar ainda não conferida. */
+export function ResultadoIcone({ resultado, size = "md" }: { resultado: string | null | undefined; size?: "sm" | "md" }) {
+  const caixa = size === "sm" ? "size-5" : "size-7";
+  const icone = size === "sm" ? "size-3" : "size-4";
+  if (resultado === "green")
+    return (
+      <span className={cn("grid shrink-0 place-items-center rounded-full bg-primary text-primary-foreground", caixa)}>
+        <Check className={icone} strokeWidth={3} aria-hidden="true" />
+        <span className="sr-only">Green</span>
+      </span>
+    );
+  if (resultado === "red")
+    return (
+      <span className={cn("grid shrink-0 place-items-center rounded-full bg-destructive text-white", caixa)}>
+        <X className={icone} strokeWidth={3} aria-hidden="true" />
+        <span className="sr-only">Red</span>
+      </span>
+    );
+  if (resultado === "sem dado")
+    return (
+      <span className={cn("grid shrink-0 place-items-center rounded-full bg-foreground/15 text-muted-foreground", caixa)}>
+        <Minus className={icone} strokeWidth={3} aria-hidden="true" />
+        <span className="sr-only">Sem dado para conferir</span>
+      </span>
+    );
+  return (
+    <span className={cn("grid shrink-0 place-items-center rounded-full border-2 border-warning text-warning", caixa)}>
+      <Clock3 className={icone} strokeWidth={2.5} aria-hidden="true" />
+      <span className="sr-only">Aguardando resultado</span>
+    </span>
+  );
+}
+
+/** Barra de 0 a 1. `marca` desenha um risco de referência (ex.: chance prevista). */
 export function Meter({
   value,
   destaque = false,
@@ -88,16 +111,13 @@ export function Meter({
   const pct = (v: number | null | undefined) =>
     typeof v === "number" && Number.isFinite(v) ? Math.max(0, Math.min(1, v)) * 100 : 0;
   return (
-    <div className="relative h-1 w-full rounded-full bg-foreground/12" aria-hidden="true">
+    <div className="relative h-1.5 w-full rounded-full bg-foreground/10" aria-hidden="true">
       <div
-        className={cn("h-full rounded-full", destaque ? "bg-primary" : "bg-foreground/70")}
+        className={cn("h-full rounded-full", destaque ? "bg-primary" : "bg-foreground/60")}
         style={{ width: `${pct(value)}%` }}
       />
       {typeof marca === "number" ? (
-        <span
-          className="absolute -top-1 h-3 w-px bg-foreground"
-          style={{ left: `${pct(marca)}%` }}
-        />
+        <span className="absolute -top-1 h-3.5 w-0.5 rounded bg-foreground" style={{ left: `${pct(marca)}%` }} />
       ) : null}
     </div>
   );
@@ -105,7 +125,7 @@ export function Meter({
 
 /** Sigla do time como no placar da TV: "Juventus" -> "JUV", "Sp Braga" -> "SPB". */
 export function siglaTime(nome: string | null | undefined): string {
-  const limpo = (nome ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9 ]/g, " ").trim();
+  const limpo = (nome ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9 ]/g, " ").trim();
   if (!limpo) return "–";
   const partes = limpo.split(/\s+/);
   if (partes.length >= 2 && (partes[0]!.length <= 3 || partes[1]!.length <= 3)) {
@@ -119,8 +139,8 @@ export function TeamBadge({ nome, size = "sm" }: { nome: string | null | undefin
     <span
       aria-hidden="true"
       className={cn(
-        "wide grid shrink-0 place-items-center rounded-full border border-foreground/25 bg-background/60 font-bold text-foreground",
-        size === "lg" ? "size-14 text-sm" : "size-7 text-[9px]",
+        "wide grid shrink-0 place-items-center rounded-lg bg-secondary font-bold text-foreground",
+        size === "lg" ? "size-14 text-base" : "size-7 text-[10px]",
       )}
     >
       {siglaTime(nome)}
@@ -128,9 +148,9 @@ export function TeamBadge({ nome, size = "sm" }: { nome: string | null | undefin
   );
 }
 
-/** Bloco de conteúdo: superfície um tom acima do gramado. */
+/** Bloco de conteúdo: superfície um tom acima do fundo. */
 export function Panel({ children, className }: { children: ReactNode; className?: string }) {
-  return <div className={cn("rounded-2xl bg-card", className)}>{children}</div>;
+  return <div className={cn("rounded-2xl border border-border bg-card", className)}>{children}</div>;
 }
 
 export function Section({
@@ -148,7 +168,7 @@ export function Section({
   return (
     <section className="mt-8">
       <div className="mb-3 flex items-baseline justify-between gap-3 px-1">
-        <h2 className="text-base font-semibold text-foreground">{titulo}</h2>
+        <h2 className="wide text-xl font-bold text-foreground">{titulo}</h2>
         {aside ? <div className="text-xs text-muted-foreground">{aside}</div> : null}
       </div>
       {solto ? children : <Panel className="px-4 py-3">{children}</Panel>}
@@ -160,7 +180,7 @@ export function Section({
 export function Stat({ valor, rotulo }: { valor: string; rotulo: string }) {
   return (
     <div className="min-w-0">
-      <div className="wide text-2xl font-bold leading-none text-foreground">{valor}</div>
+      <div className="wide text-3xl font-bold leading-none text-foreground">{valor}</div>
       <div className="mt-1.5 text-xs leading-snug text-muted-foreground">{rotulo}</div>
     </div>
   );
@@ -168,14 +188,10 @@ export function Stat({ valor, rotulo }: { valor: string; rotulo: string }) {
 
 export function LoadingState() {
   return (
-    <div role="status" aria-live="polite" className="mt-6 space-y-5">
+    <div role="status" aria-live="polite" className="mt-6 space-y-3">
       <span className="sr-only">Carregando os jogos</span>
       {[0, 1, 2, 3].map((i) => (
-        <div key={i} className="space-y-2" aria-hidden="true">
-          <div className="h-4 w-2/3 animate-pulse rounded bg-foreground/10" />
-          <div className="h-4 w-1/2 animate-pulse rounded bg-foreground/10" />
-          <div className="h-3 w-1/3 animate-pulse rounded bg-foreground/10" />
-        </div>
+        <div key={i} className="h-28 animate-pulse rounded-2xl bg-card" aria-hidden="true" />
       ))}
     </div>
   );
@@ -183,7 +199,7 @@ export function LoadingState() {
 
 export function ErrorState({ onRetry }: { onRetry: () => void }) {
   return (
-    <div role="alert" className="mt-8 border-l-2 border-destructive pl-4">
+    <div role="alert" className="mt-8 rounded-2xl border border-destructive/40 bg-destructive/10 p-5">
       <h2 className="font-semibold text-foreground">Os dados não carregaram</h2>
       <p className="mt-1 text-sm text-muted-foreground">
         O arquivo de jogos não respondeu. Verifique a internet e tente de novo.
@@ -191,7 +207,7 @@ export function ErrorState({ onRetry }: { onRetry: () => void }) {
       <button
         type="button"
         onClick={onRetry}
-        className="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
+        className="mt-4 inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground"
       >
         <RefreshCw className="size-4" aria-hidden="true" />
         Tentar de novo
