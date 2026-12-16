@@ -122,62 +122,50 @@ def main():
         print("  treino:", placar(escolher(treino, calib, fams=fs, **kw)))
         print("  TESTE :", placar(escolher(teste, calib, fams=fs, **kw)))
 
-    bloco("atual (alvo 62,5%)")
-    for alvo in (0.65, 0.68, 0.70, 0.72, 0.75):
-        bloco(f"alvo {alvo:.0%}", alvo=alvo, janela=(alvo - 0.05, alvo + 0.07))
-    for q in (0.625, 0.70, 0.75, 0.80):
-        bloco(f"atual + times concordam (histórico dos times >= {q:.0%})", filtro=lambda r, pc, q=q: r["ft"] is not None and r["ft"] >= q)
-    for q in (0.625, 0.70):
-        bloco(f"atual + times e liga concordam (>= {q:.0%})",
-              filtro=lambda r, pc, q=q: r["ft"] is not None and r["fl"] is not None and r["ft"] >= q and r["fl"] >= q)
-    for alvo in (0.65, 0.68, 0.70):
-        for q in (0.70, 0.75):
-            bloco(f"alvo {alvo:.0%} + times >= {q:.0%}", alvo=alvo, janela=(alvo - 0.05, alvo + 0.07),
-                  filtro=lambda r, pc, q=q: r["ft"] is not None and r["ft"] >= q)
-    for k in (1, 2, 3):
-        bloco(f"atual, só as {k} melhores do jogo (chance + histórico dos times)", top=k,
-              chave_ordem=lambda r, pc: pc + 0.5 * (r["ft"] or 0))
-        bloco(f"alvo 68% + times >= 70%, só as {k} melhores", alvo=0.68, janela=(0.63, 0.75), top=k,
-              filtro=lambda r, pc: r["ft"] is not None and r["ft"] >= 0.70, chave_ordem=lambda r, pc: pc + 0.5 * (r["ft"] or 0))
+    def concordam(q, qt=None):
+        qt = q if qt is None else qt
+        return lambda r, pc: r["ft"] is not None and r["fl"] is not None and r["ft"] >= qt and r["fl"] >= q
 
-    # por família e por liga com a regra "times concordam >= 70%"
-    for nome, kw in (("atual", {}), ("times >= 70%", {"filtro": lambda r, pc: r["ft"] is not None and r["ft"] >= 0.70})):
+    bloco("atual (alvo 62,5%)")
+    for q in (0.60, 0.625, 0.65, 0.66, 0.68, 0.70):
+        bloco(f"times e liga >= {q:.1%}", filtro=concordam(q))
+    for q, qt in ((0.625, 0.70), (0.65, 0.75), (0.60, 0.70)):
+        bloco(f"liga >= {q:.1%} e times >= {qt:.0%}", filtro=concordam(q, qt))
+    for k in (2, 3, 4):
+        bloco(f"times e liga >= 62,5%, só as {k} melhores do jogo", filtro=concordam(0.625), top=k,
+              chave_ordem=lambda r, pc: pc + 0.5 * (r["ft"] or 0) + 0.5 * (r["fl"] or 0))
+    for alvo in (0.60, 0.65):
+        bloco(f"alvo {alvo:.0%} + times e liga >= 62,5%", alvo=alvo, janela=(alvo - 0.05, alvo + 0.07), filtro=concordam(0.625))
+
+    for nome, f in (("times e liga >= 62,5%", concordam(0.625)), ("times e liga >= 65%", concordam(0.65))):
+        st, se = escolher(treino, calib, filtro=f), escolher(teste, calib, filtro=f)
         print(f"\n== por família, regra {nome} (treino | teste)")
-        st, se = escolher(treino, calib, **kw), escolher(teste, calib, **kw)
         for fam in sorted({r["fam"] for r in rows}):
-            a = [x for x in st if x[1]["fam"] == fam]
+            a_ = [x for x in st if x[1]["fam"] == fam]
             c = [x for x in se if x[1]["fam"] == fam]
-            if a and c:
-                print(f"  {fam:24s} {sum(r['hit'] for _, r in a) / len(a):6.1%} ({len(a):5d}) | "
+            if a_ and c:
+                print(f"  {fam:24s} {sum(r['hit'] for _, r in a_) / len(a_):6.1%} ({len(a_):5d}) | "
                       f"{sum(r['hit'] for _, r in c) / len(c):6.1%} ({len(c):5d})")
         print(f"== por liga, regra {nome} (treino | teste)")
         for lg in b.LEAGUES:
-            a = [x for x in st if x[1]["lg"] == lg]
+            a_ = [x for x in st if x[1]["lg"] == lg]
             c = [x for x in se if x[1]["lg"] == lg]
-            if a and c:
-                print(f"  {lg:5s} {sum(r['hit'] for _, r in a) / len(a):6.1%} ({len(a):5d}) | "
+            if a_ and c:
+                print(f"  {lg:5s} {sum(r['hit'] for _, r in a_) / len(a_):6.1%} ({len(a_):5d}) | "
                       f"{sum(r['hit'] for _, r in c) / len(c):6.1%} ({len(c):5d})")
-
-    # famílias boas no treino (>= 66% com times >= 70%), avaliadas no teste
-    def boas(tr):
-        sel = escolher(tr, calib, filtro=lambda r, pc: r["ft"] is not None and r["ft"] >= 0.70)
-        agg = defaultdict(lambda: [0, 0])
-        for _, r in sel:
-            agg[r["fam"]][0] += r["hit"]
-            agg[r["fam"]][1] += 1
-        ok = {f for f, (h, n) in agg.items() if n >= 100 and h / n >= 0.66}
-        print("  famílias escolhidas no treino:", sorted(ok))
-        return ok
-    bloco("times >= 70% + só famílias que passaram de 66% no treino",
-          filtro=lambda r, pc: r["ft"] is not None and r["ft"] >= 0.70, fams_fn=boas)
-
-    # odds reais (resultado, 2,5 gols): acerto e retorno
-    print("\n== com odd real na fonte (teste), regra times >= 70%")
-    se = [x for x in escolher(teste, calib, filtro=lambda r, pc: r["ft"] is not None and r["ft"] >= 0.70) if x[1]["odd"]]
-    if se:
-        ok = sum(r["hit"] for _, r in se)
-        lucro = sum((r["odd"] - 1) if r["hit"] else -1 for _, r in se)
-        print(f"  {len(se)} dicas, acerto {ok / len(se):.1%}, retorno {lucro / len(se):+.1%}")
+        print(f"== por mês no teste, regra {nome}")
+        mes = defaultdict(lambda: [0, 0])
+        for _, r in se:
+            k = r["j"].split("-")[1][:7] if False else r["j"].split("-", 1)[1][:7]
+            mes[k][0] += r["hit"]; mes[k][1] += 1
+        for k in sorted(mes):
+            h, n = mes[k]
+            print(f"  {k} {h / n:6.1%} ({n})")
+        com = [x for x in se if x[1]["odd"]]
+        if com:
+            ok = sum(r["hit"] for _, r in com)
+            lucro = sum((r["odd"] - 1) if r["hit"] else -1 for _, r in com)
+            print(f"  com odd real no teste: {len(com)} dicas, acerto {ok / len(com):.1%}, retorno {lucro / len(com):+.1%}")
     Path("analise.json").write_text(json.dumps({"n": len(rows)}), "utf-8")
 
 
