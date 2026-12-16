@@ -328,6 +328,11 @@ function ComoLer() {
           A porcentagem grande é a chance calculada da dica bater. O painel escolhe, em cada mercado, a linha com chance
           perto de 62%, que dá odd justa perto de 1,60. Se a casa pagar mais que a odd justa, a aposta tem valor.
         </li>
+        <li>
+          Uma dica só aparece quando três coisas concordam: o cálculo, os últimos jogos dos dois times (mandante em
+          casa, visitante fora) e os últimos jogos da liga. "Bateu 12 de 16" quer dizer que a linha aconteceu em 12
+          dos 16 jogos recentes dos times.
+        </li>
         <li className="flex flex-wrap items-center gap-2">
           <CardMarker confianca="alta" /> e <CardMarker confianca="média" /> mostram a confiança da dica.
         </li>
@@ -385,6 +390,11 @@ function CartaoJogo({ jogo }: { jogo: Jogo }) {
             <p className="text-[15px] font-semibold leading-snug text-foreground">{melhor.mercado ?? "Dica"}</p>
             <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
               <CardMarker confianca={melhor.confianca} />
+              {melhor.concordancia?.times_n ? (
+                <span>
+                  bateu {melhor.concordancia.times_ok} de {melhor.concordancia.times_n}
+                </span>
+              ) : null}
               <span>{textoOdd(melhor)}</span>
               {extras > 0 ? <span className="text-foreground/80">+{extras} {extras === 1 ? "dica" : "dicas"}</span> : null}
             </p>
@@ -394,7 +404,9 @@ function CartaoJogo({ jogo }: { jogo: Jogo }) {
         </div>
       ) : (
         <p className="border-t border-border px-4 py-3 text-sm text-muted-foreground">
-          {jogo.observacao ? "Jogo de copa: sem dica automática" : "Sem dica forte neste jogo"}
+          {jogo.observacao
+            ? "Jogo de copa: sem dica automática"
+            : "Sem dica: o cálculo, os times e a liga não concordaram em nenhum mercado"}
         </p>
       )}
     </Link>

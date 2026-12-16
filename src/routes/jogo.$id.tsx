@@ -317,7 +317,7 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
 
       <Section titulo="Dicas" solto>
         {dicas.length === 0 ? (
-          <EmptyState>Nenhum mercado passou no filtro de confiança para este jogo.</EmptyState>
+          <EmptyState>Nenhum mercado passou no filtro: o cálculo, os últimos jogos dos times e a liga não concordaram.</EmptyState>
         ) : (
           <ul className="space-y-3">
             {visiveis.map((d, i) => (
@@ -330,9 +330,11 @@ function Detalhe({ jogo }: { jogo: Jogo }) {
                     <div className="min-w-0 flex-1">
                       <h3 className="text-base font-semibold leading-snug text-foreground">{d.mercado ?? "Dica"}</h3>
                       <p className="mt-0.5 text-xs text-muted-foreground">
-                        {d.acerto_teste != null
-                          ? `Esse tipo de dica acertou ${fmtProb(d.acerto_teste)} no teste da temporada passada`
-                          : "Chance calculada da dica bater"}
+                        {d.concordancia?.times_n
+                          ? `Bateu em ${d.concordancia.times_ok} dos ${d.concordancia.times_n} jogos recentes dos times e em ${fmtProb(d.concordancia.liga ?? null)} na liga`
+                          : d.acerto_teste != null
+                            ? `Esse tipo de dica acertou ${fmtProb(d.acerto_teste)} no teste da temporada passada`
+                            : "Chance calculada da dica bater"}
                       </p>
                     </div>
                     <span className="wide shrink-0 text-3xl font-extrabold leading-none text-primary">

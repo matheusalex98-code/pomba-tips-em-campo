@@ -50,6 +50,8 @@ export interface Dica {
   pontuacao?: Num;
   /** acerto desse tipo de mercado no teste da temporada passada */
   acerto_teste?: Num;
+  /** quantas vezes a linha bateu nos últimos jogos dos times (mandante em casa, visitante fora) e na liga */
+  concordancia?: { times_ok?: Num; times_n?: Num; times?: Num; liga?: Num } | null;
 }
 
 export interface TimeInfo {

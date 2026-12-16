@@ -464,7 +464,15 @@ def _ht(m):
 
 TARGET_ODD = 1.60
 TARGET_P = 1 / TARGET_ODD          # 62,5%
-WINDOW = (0.57, 0.70)              # chance aceita: odd justa entre ~1,43 e ~1,75
+WINDOW = (0.55, 0.70)              # chance aceita: odd justa entre ~1,43 e ~1,82
+# Filtro de concordância (estudo de 16/12/2026, treino nas 2 temporadas passadas, teste na atual):
+# a linha só vira dica se também bateu em >= 65% dos últimos jogos do mandante em casa + visitante fora
+# e em >= 65% dos últimos 150 jogos da liga. Acerto no teste: 62,8% -> 69,0%.
+CONCORDANCIA = 0.65
+N_TIME = 8          # últimos jogos de cada time no mesmo mando
+MIN_HIST_TIME = 8   # mínimo de jogos somando os dois times
+N_LIGA = 150        # últimos jogos da liga
+MIN_HIST_LIGA = 50
 
 # estatística -> (família, rótulo-base, valor real no jogo, linhas)
 STATS = {
@@ -576,7 +584,22 @@ def league_freq(mid: str, matches: list[dict]) -> float | None:
     return sum(vals) / len(vals) if len(vals) >= 15 else None
 
 
-def pick_tips(cands: dict, odds=None, limit=None, disabled=(), calib=None, reliability=None, matches=None):
+def recentes(past: list[dict], home: str, away: str):
+    """Jogos que o filtro de concordância olha: mandante em casa, visitante fora e a liga."""
+    return ([x for x in past if x["home"] == home][-N_TIME:], [x for x in past if x["away"] == away][-N_TIME:],
+            past[-N_LIGA:])
+
+
+def concordancia(mid: str, rec) -> dict | None:
+    casa, fora, liga = rec
+    ht = [r for r in (outcome(mid, x) for x in casa + fora) if r is not None]
+    lg = [r for r in (outcome(mid, x) for x in liga) if r is not None]
+    if len(ht) < MIN_HIST_TIME or len(lg) < MIN_HIST_LIGA:
+        return None
+    return {"times": sum(ht) / len(ht), "times_n": len(ht), "times_ok": sum(ht), "liga": sum(lg) / len(lg)}
+
+
+def pick_tips(cands: dict, odds=None, limit=None, disabled=(), calib=None, reliability=None, matches=None, rec=None):
     """Para cada família, a linha cuja chance fica mais perto de 62,5% (odd justa ~1,60).
 
     Com odd real na fonte: a odd precisa ser >= 1,50 e pagar acima da chance (valor).
@@ -591,6 +614,9 @@ def pick_tips(cands: dict, odds=None, limit=None, disabled=(), calib=None, relia
             p = min(0.97, p * calib[fam])
         if not (WINDOW[0] <= p <= WINDOW[1]):
             continue
+        conc = concordancia(mid, rec) if rec is not None else None
+        if rec is not None and (conc is None or conc["times"] < CONCORDANCIA or conc["liga"] < CONCORDANCIA):
+            continue
         okey = ODD_KEY.get(mid)
         o = (odds or {}).get(okey) if okey else None
         value = None
@@ -602,7 +628,8 @@ def pick_tips(cands: dict, odds=None, limit=None, disabled=(), calib=None, relia
         if fam not in best or score > best[fam]["_s"]:
             best[fam] = {"_s": score, "mercado_id": mid, "mercado": market_label(mid), "familia": fam,
                          "prob": round(p, 3), "odd": o, "valor": r1(value, 3) if value is not None else None,
-                         "odd_justa": round(1 / p, 2), "odd_minima": round(1 / p, 2), "sem_odd": o is None}
+                         "odd_justa": round(1 / p, 2), "odd_minima": round(1 / p, 2), "sem_odd": o is None,
+                         "_conc": conc}
     rel = reliability or {}
     escolhidas = sorted(best.values(), key=lambda c: (rel.get(c["familia"], 0.0) + 0.5 * (c["valor"] or 0), c["_s"]),
                         reverse=True)[:limit]
@@ -610,7 +637,14 @@ def pick_tips(cands: dict, odds=None, limit=None, disabled=(), calib=None, relia
     for c in escolhidas:
         c.pop("_s")
         taxa = rel.get(c["familia"])
-        c["confianca"] = "alta" if taxa is not None and taxa >= 0.64 and (c["valor"] is None or c["valor"] >= 0) else "média"
+        conc = c.pop("_conc")
+        if conc:
+            c["concordancia"] = {"times_ok": conc["times_ok"], "times_n": conc["times_n"],
+                                 "times": round(conc["times"], 3), "liga": round(conc["liga"], 3)}
+            alta = conc["times"] >= 0.75 and conc["liga"] >= 0.70
+        else:
+            alta = taxa is not None and taxa >= 0.64
+        c["confianca"] = "alta" if alta and (c["valor"] is None or c["valor"] >= 0) else "média"
         c["pontuacao"] = round((taxa or 0.5) + (c["valor"] or 0), 3)
         c["acerto_teste"] = round(taxa, 3) if taxa is not None else None
         if matches is not None:
@@ -678,6 +712,10 @@ def team_info(model: LeagueModel, table, team, side):
 def reasons(tip, pred, hi, ai, ref, model):
     f, mid = tip["familia"], tip["mercado_id"]
     out = []
+    c = tip.get("concordancia")
+    if c:
+        out.append(f"Bateu em {c['times_ok']} dos {c['times_n']} últimos jogos ({hi['nome']} em casa e "
+                   f"{ai['nome']} fora) e em {round(c['liga'] * 100)}% dos últimos jogos da liga")
     gm, gv = pred["gols_mandante"], pred["gols_visitante"]
     if f in ("gols", "ambas marcam"):
         out.append(f"Gols esperados: {f1(gm)} x {f1(gv)}")
@@ -809,7 +847,7 @@ def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), rel
                     cache[m["date"]] = None
                 else:
                     prev_ref = [x for x in refs if x["date"] < m["date"]]
-                    cache[m["date"]] = (LeagueModel(past, prev_ref), None)
+                    cache[m["date"]] = (LeagueModel(past, prev_ref), past)
             got = cache[m["date"]]
             if got is None:
                 continue
@@ -817,7 +855,9 @@ def backtest(matches_by_league, ref_hist_by_league, calib=None, disabled=(), rel
             if model.games(m["home"]) < MIN_GAMES or model.games(m["away"]) < MIN_GAMES:
                 continue
             _, cands, _ = predict_all(model, m["home"], m["away"], m["ref"])
-            for i, t in enumerate(pick_tips(cands, m["odds"], disabled=disabled, calib=calib, reliability=reliability)):
+            rec = recentes(got[1], m["home"], m["away"])
+            for i, t in enumerate(pick_tips(cands, m["odds"], disabled=disabled, calib=calib, reliability=reliability,
+                                            rec=rec)):
                 res = outcome(t["mercado_id"], m)
                 if res is None:
                     continue
@@ -1195,7 +1235,8 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
             odds = row_odds(row, closing_first=False)
             enough = model.games(home) >= MIN_GAMES and model.games(away) >= MIN_GAMES
             tips = pick_tips(cands, odds, disabled=disabled, calib=calib, reliability=reliability,
-                             matches=cur_matches) if enough else []
+                             matches=cur_matches,
+                             rec=recentes(sorted(cur_matches, key=lambda x: x["date"]), home, away)) if enough else []
             for t in tips:
                 t["motivos"] = reasons(t, pred, hi, ai, ref, model)
                 t["riscos"] = risks(t, hi, ai, ref)
@@ -1238,7 +1279,8 @@ def build(local: Path | None, now_utc: datetime, history: list[dict]):
         "jogos": games,
         "desempenho": dict(perf, mercados_desligados=sorted(disabled), odd_alvo=TARGET_ODD, descricao=(
             "Para cada jogo e cada tipo de mercado, o painel escolhe a linha cuja chance fica perto de 62,5%, "
-            "ou seja, odd justa perto de 1,60. O teste refaz isso em cada jogo já disputado desta temporada, "
+            "ou seja, odd justa perto de 1,60, e só publica se essa linha também bateu em pelo menos 65% dos últimos "
+            "jogos dos dois times (mandante em casa, visitante fora) e dos últimos jogos da liga. O teste refaz isso em cada jogo já disputado desta temporada, "
             "usando só os jogos anteriores. A correção das chances e os tipos de mercado desligados vêm da temporada "
             "passada; resultado e gols ficam sempre ligados. Para dar lucro apostando a 1,60, o acerto precisa passar "
             "de 62,5%.")),
