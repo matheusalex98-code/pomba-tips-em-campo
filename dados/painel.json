@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T04:42-03:00",
+ "gerado_em": "2026-12-17T06:37-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -3221,6 +3221,480 @@
    "dados_suficientes": true
   },
   {
+   "id": "E1-2026-12-19-Bristol_City-Cardiff",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "pais": "Inglaterra",
+   "data": "2026-12-19",
+   "hora": "09:30",
+   "mandante": "Bristol City",
+   "visitante": "Cardiff",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.32,
+    "gols_visitante": 1.29,
+    "prob": {
+     "casa": 0.374,
+     "empate": 0.263,
+     "fora": 0.363,
+     "over15": 0.735,
+     "over25": 0.485,
+     "over35": 0.267,
+     "btts": 0.532
+    },
+    "gols_1t_esperados": 1.22,
+    "prob_1t": {
+     "over05": 0.704,
+     "over15": 0.344
+    },
+    "escanteios_esperados": 13.0,
+    "escanteios_mandante": 6.2,
+    "escanteios_visitante": 6.7,
+    "prob_escanteios": {
+     "over85": 0.898,
+     "over95": 0.831,
+     "over105": 0.744
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.747,
+     "visitante_over35": 0.902
+    },
+    "cartoes_esperados": 3.8,
+    "cartoes_mandante": 2.2,
+    "cartoes_visitante": 1.6,
+    "prob_cartoes": {
+     "over35": 0.528,
+     "over45": 0.334,
+     "over55": 0.186
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.65,
+     "visitante_over15": 0.471
+    },
+    "chutes_esperados": 9.0,
+    "chutes_mandante": 5.0,
+    "chutes_visitante": 4.0,
+    "prob_chutes": {
+     "over65": 0.792,
+     "over75": 0.675,
+     "over85": 0.543,
+     "over95": 0.411
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.733,
+     "visitante_over35": 0.566
+    }
+   },
+   "mandante_info": {
+    "nome": "Bristol City",
+    "posicao": 20,
+    "pontos": 19,
+    "jogos": 21,
+    "forma": "EDDDD",
+    "forma_lado": "DDDED",
+    "pontos_ultimos5": 1,
+    "momento": -0.7,
+    "jogos_lado": 10,
+    "gols_pro": 0.7,
+    "gols_contra": 1.8,
+    "escanteios_pro": 5.5,
+    "escanteios_contra": 5.9,
+    "cartoes": 2.4,
+    "chutes_no_gol": 3.7,
+    "gols_1t": 1.1,
+    "over25_pct": 40,
+    "btts_pct": 40,
+    "sem_sofrer_pct": 10
+   },
+   "visitante_info": {
+    "nome": "Cardiff",
+    "posicao": 16,
+    "pontos": 25,
+    "jogos": 21,
+    "forma": "DDVEV",
+    "forma_lado": "EDDDE",
+    "pontos_ultimos5": 7,
+    "momento": 0.21,
+    "jogos_lado": 10,
+    "gols_pro": 0.8,
+    "gols_contra": 2.0,
+    "escanteios_pro": 6.1,
+    "escanteios_contra": 6.7,
+    "cartoes": 1.7,
+    "chutes_no_gol": 4.5,
+    "gols_1t": 1.3,
+    "over25_pct": 70,
+    "btts_pct": 60,
+    "sem_sofrer_pct": 0
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2025-02-15",
+     "mandante": "Cardiff",
+     "visitante": "Bristol City",
+     "placar": "1 x 1",
+     "escanteios": 9,
+     "cartoes": 4
+    },
+    {
+     "data": "2024-10-06",
+     "mandante": "Bristol City",
+     "visitante": "Cardiff",
+     "placar": "1 x 1",
+     "escanteios": 10,
+     "cartoes": 3
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "card_casa|under|2.5",
+     "mercado": "Mandante: menos de 2,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.624,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.6,
+     "odd_minima": 1.6,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.68
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.706,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Bristol City em casa e Cardiff fora) e em 68% dos últimos jogos da liga",
+      "Cartões esperados: 3,8 no jogo (2,2 do mandante, 1,6 do visitante); média da liga 4,0",
+      "Cartões por jogo: Bristol City em casa 2,4, Cardiff fora 1,7"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,60 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "esc_fora|under|7.5",
+     "mercado": "Visitante: menos de 7,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.63,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.59,
+     "odd_minima": 1.59,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.873
+     },
+     "confianca": "alta",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.857,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Bristol City em casa e Cardiff fora) e em 87% dos últimos jogos da liga",
+      "Escanteios esperados: 13,0 no jogo (6,2 do mandante, 6,7 do visitante); média da liga 10,5",
+      "Bristol City em casa: 5,5 a favor e 5,9 contra",
+      "Cardiff fora: 6,1 a favor e 6,7 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,59 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "familia": "gols",
+     "prob": 0.685,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.46,
+     "odd_minima": 1.46,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.667
+     },
+     "confianca": "média",
+     "pontuacao": 0.592,
+     "acerto_teste": 0.592,
+     "frequencia_liga": 0.663,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Bristol City em casa e Cardiff fora) e em 67% dos últimos jogos da liga",
+      "Gols esperados: 1,3 x 1,3",
+      "Bristol City em casa: 0,7 gols pró e 1,8 contra por jogo",
+      "Cardiff fora: 0,8 gols pró e 2,0 contra por jogo",
+      "Mais de 2,5 gols em 40% dos jogos do mandante em casa e 70% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
+      "Cardiff teve mais de 2,5 gols em 70% dos jogos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Bristol City vem de 4 derrotas seguidas"
+   ],
+   "dados_suficientes": true
+  },
+  {
+   "id": "E1-2026-12-19-Watford-Bolton",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "pais": "Inglaterra",
+   "data": "2026-12-19",
+   "hora": "09:30",
+   "mandante": "Watford",
+   "visitante": "Bolton",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.28,
+    "gols_visitante": 1.66,
+    "prob": {
+     "casa": 0.296,
+     "empate": 0.241,
+     "fora": 0.463,
+     "over15": 0.792,
+     "over25": 0.564,
+     "over35": 0.34,
+     "btts": 0.585
+    },
+    "gols_1t_esperados": 1.37,
+    "prob_1t": {
+     "over05": 0.746,
+     "over15": 0.398
+    },
+    "escanteios_esperados": 9.9,
+    "escanteios_mandante": 5.1,
+    "escanteios_visitante": 4.8,
+    "prob_escanteios": {
+     "over85": 0.652,
+     "over95": 0.525,
+     "over105": 0.4
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.576,
+     "visitante_over35": 0.702
+    },
+    "cartoes_esperados": 3.7,
+    "cartoes_mandante": 1.7,
+    "cartoes_visitante": 2.0,
+    "prob_cartoes": {
+     "over35": 0.505,
+     "over45": 0.312,
+     "over55": 0.169
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.509,
+     "visitante_over15": 0.591
+    },
+    "chutes_esperados": 8.4,
+    "chutes_mandante": 3.7,
+    "chutes_visitante": 4.7,
+    "prob_chutes": {
+     "over65": 0.734,
+     "over75": 0.602,
+     "over85": 0.464,
+     "over95": 0.335
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.507,
+     "visitante_over35": 0.69
+    }
+   },
+   "mandante_info": {
+    "nome": "Watford",
+    "posicao": 22,
+    "pontos": 17,
+    "jogos": 21,
+    "forma": "DEDED",
+    "forma_lado": "VVEDD",
+    "pontos_ultimos5": 2,
+    "momento": -0.41,
+    "jogos_lado": 10,
+    "gols_pro": 1.0,
+    "gols_contra": 1.2,
+    "escanteios_pro": 4.6,
+    "escanteios_contra": 5.5,
+    "cartoes": 2.7,
+    "chutes_no_gol": 3.8,
+    "gols_1t": 1.0,
+    "over25_pct": 50,
+    "btts_pct": 50,
+    "sem_sofrer_pct": 30
+   },
+   "visitante_info": {
+    "nome": "Bolton",
+    "posicao": 11,
+    "pontos": 30,
+    "jogos": 21,
+    "forma": "DVVVV",
+    "forma_lado": "EVDVV",
+    "pontos_ultimos5": 12,
+    "momento": 0.97,
+    "jogos_lado": 10,
+    "gols_pro": 1.7,
+    "gols_contra": 1.7,
+    "escanteios_pro": 4.1,
+    "escanteios_contra": 6.0,
+    "cartoes": 1.9,
+    "chutes_no_gol": 4.7,
+    "gols_1t": 1.3,
+    "over25_pct": 70,
+    "btts_pct": 60,
+    "sem_sofrer_pct": 30
+   },
+   "arbitro_info": null,
+   "confronto_direto": [],
+   "dicas": [
+    {
+     "mercado_id": "gols_1t|under|1.5",
+     "mercado": "Menos de 1,5 gols no 1º tempo",
+     "familia": "1º tempo",
+     "prob": 0.653,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.53,
+     "odd_minima": 1.53,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.673
+     },
+     "confianca": "média",
+     "pontuacao": 0.681,
+     "acerto_teste": 0.681,
+     "frequencia_liga": 0.643,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Watford em casa e Bolton fora) e em 67% dos últimos jogos da liga",
+      "Gols esperados no 1º tempo: 1,4",
+      "Nesta liga, 47% dos gols saem no 1º tempo",
+      "Gols no 1º tempo por jogo: Watford em casa 1,0, Bolton fora 1,3"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
+      "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_total|over|2.5",
+     "mercado": "Mais de 2,5 cartões",
+     "familia": "cartões",
+     "prob": 0.699,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.43,
+     "odd_minima": 1.43,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.74
+     },
+     "confianca": "alta",
+     "pontuacao": 0.63,
+     "acerto_teste": 0.63,
+     "frequencia_liga": 0.746,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Watford em casa e Bolton fora) e em 74% dos últimos jogos da liga",
+      "Cartões esperados: 3,7 no jogo (1,7 do mandante, 2,0 do visitante); média da liga 4,0",
+      "Cartões por jogo: Watford em casa 2,7, Bolton fora 1,9"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,43 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "card_fora|under|2.5",
+     "mercado": "Visitante: menos de 2,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.687,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.46,
+     "odd_minima": 1.46,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.68
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.683,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Watford em casa e Bolton fora) e em 68% dos últimos jogos da liga",
+      "Cartões esperados: 3,7 no jogo (1,7 do mandante, 2,0 do visitante); média da liga 4,0",
+      "Cartões por jogo: Watford em casa 2,7, Bolton fora 1,9"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.643,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.55,
+     "odd_minima": 1.55,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.673
+     },
+     "confianca": "média",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.667,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Watford em casa e Bolton fora) e em 67% dos últimos jogos da liga",
+      "Escanteios esperados: 9,9 no jogo (5,1 do mandante, 4,8 do visitante); média da liga 10,5",
+      "Watford em casa: 4,6 a favor e 5,5 contra",
+      "Bolton fora: 4,1 a favor e 6,0 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,55 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Bolton vem de 4 vitórias seguidas",
+    "Bolton em alta: rendimento recente bem acima da média da temporada"
+   ],
+   "dados_suficientes": true
+  },
+  {
    "id": "E1-2026-12-19-Millwall-Charlton",
    "liga": "E1",
    "liga_nome": "Championship",
@@ -3749,480 +4223,6 @@
     }
    ],
    "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2026-12-19-Bristol_City-Cardiff",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2026-12-19",
-   "hora": "09:30",
-   "mandante": "Bristol City",
-   "visitante": "Cardiff",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.32,
-    "gols_visitante": 1.29,
-    "prob": {
-     "casa": 0.374,
-     "empate": 0.263,
-     "fora": 0.363,
-     "over15": 0.735,
-     "over25": 0.485,
-     "over35": 0.267,
-     "btts": 0.532
-    },
-    "gols_1t_esperados": 1.22,
-    "prob_1t": {
-     "over05": 0.704,
-     "over15": 0.344
-    },
-    "escanteios_esperados": 13.0,
-    "escanteios_mandante": 6.2,
-    "escanteios_visitante": 6.7,
-    "prob_escanteios": {
-     "over85": 0.898,
-     "over95": 0.831,
-     "over105": 0.744
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.747,
-     "visitante_over35": 0.902
-    },
-    "cartoes_esperados": 3.8,
-    "cartoes_mandante": 2.2,
-    "cartoes_visitante": 1.6,
-    "prob_cartoes": {
-     "over35": 0.528,
-     "over45": 0.334,
-     "over55": 0.186
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.65,
-     "visitante_over15": 0.471
-    },
-    "chutes_esperados": 9.0,
-    "chutes_mandante": 5.0,
-    "chutes_visitante": 4.0,
-    "prob_chutes": {
-     "over65": 0.792,
-     "over75": 0.675,
-     "over85": 0.543,
-     "over95": 0.411
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.733,
-     "visitante_over35": 0.566
-    }
-   },
-   "mandante_info": {
-    "nome": "Bristol City",
-    "posicao": 20,
-    "pontos": 19,
-    "jogos": 21,
-    "forma": "EDDDD",
-    "forma_lado": "DDDED",
-    "pontos_ultimos5": 1,
-    "momento": -0.7,
-    "jogos_lado": 10,
-    "gols_pro": 0.7,
-    "gols_contra": 1.8,
-    "escanteios_pro": 5.5,
-    "escanteios_contra": 5.9,
-    "cartoes": 2.4,
-    "chutes_no_gol": 3.7,
-    "gols_1t": 1.1,
-    "over25_pct": 40,
-    "btts_pct": 40,
-    "sem_sofrer_pct": 10
-   },
-   "visitante_info": {
-    "nome": "Cardiff",
-    "posicao": 16,
-    "pontos": 25,
-    "jogos": 21,
-    "forma": "DDVEV",
-    "forma_lado": "EDDDE",
-    "pontos_ultimos5": 7,
-    "momento": 0.21,
-    "jogos_lado": 10,
-    "gols_pro": 0.8,
-    "gols_contra": 2.0,
-    "escanteios_pro": 6.1,
-    "escanteios_contra": 6.7,
-    "cartoes": 1.7,
-    "chutes_no_gol": 4.5,
-    "gols_1t": 1.3,
-    "over25_pct": 70,
-    "btts_pct": 60,
-    "sem_sofrer_pct": 0
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2025-02-15",
-     "mandante": "Cardiff",
-     "visitante": "Bristol City",
-     "placar": "1 x 1",
-     "escanteios": 9,
-     "cartoes": 4
-    },
-    {
-     "data": "2024-10-06",
-     "mandante": "Bristol City",
-     "visitante": "Cardiff",
-     "placar": "1 x 1",
-     "escanteios": 10,
-     "cartoes": 3
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_casa|under|2.5",
-     "mercado": "Mandante: menos de 2,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.624,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.6,
-     "odd_minima": 1.6,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.706,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Bristol City em casa e Cardiff fora) e em 68% dos últimos jogos da liga",
-      "Cartões esperados: 3,8 no jogo (2,2 do mandante, 1,6 do visitante); média da liga 4,0",
-      "Cartões por jogo: Bristol City em casa 2,4, Cardiff fora 1,7"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,60 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|7.5",
-     "mercado": "Visitante: menos de 7,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.63,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.59,
-     "odd_minima": 1.59,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.873
-     },
-     "confianca": "alta",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.857,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Bristol City em casa e Cardiff fora) e em 87% dos últimos jogos da liga",
-      "Escanteios esperados: 13,0 no jogo (6,2 do mandante, 6,7 do visitante); média da liga 10,5",
-      "Bristol City em casa: 5,5 a favor e 5,9 contra",
-      "Cardiff fora: 6,1 a favor e 6,7 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,59 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.685,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.46,
-     "odd_minima": 1.46,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.667
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.663,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Bristol City em casa e Cardiff fora) e em 67% dos últimos jogos da liga",
-      "Gols esperados: 1,3 x 1,3",
-      "Bristol City em casa: 0,7 gols pró e 1,8 contra por jogo",
-      "Cardiff fora: 0,8 gols pró e 2,0 contra por jogo",
-      "Mais de 2,5 gols em 40% dos jogos do mandante em casa e 70% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
-      "Cardiff teve mais de 2,5 gols em 70% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Bristol City vem de 4 derrotas seguidas"
-   ],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2026-12-19-Watford-Bolton",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2026-12-19",
-   "hora": "09:30",
-   "mandante": "Watford",
-   "visitante": "Bolton",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.28,
-    "gols_visitante": 1.66,
-    "prob": {
-     "casa": 0.296,
-     "empate": 0.241,
-     "fora": 0.463,
-     "over15": 0.792,
-     "over25": 0.564,
-     "over35": 0.34,
-     "btts": 0.585
-    },
-    "gols_1t_esperados": 1.37,
-    "prob_1t": {
-     "over05": 0.746,
-     "over15": 0.398
-    },
-    "escanteios_esperados": 9.9,
-    "escanteios_mandante": 5.1,
-    "escanteios_visitante": 4.8,
-    "prob_escanteios": {
-     "over85": 0.652,
-     "over95": 0.525,
-     "over105": 0.4
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.576,
-     "visitante_over35": 0.702
-    },
-    "cartoes_esperados": 3.7,
-    "cartoes_mandante": 1.7,
-    "cartoes_visitante": 2.0,
-    "prob_cartoes": {
-     "over35": 0.505,
-     "over45": 0.312,
-     "over55": 0.169
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.509,
-     "visitante_over15": 0.591
-    },
-    "chutes_esperados": 8.4,
-    "chutes_mandante": 3.7,
-    "chutes_visitante": 4.7,
-    "prob_chutes": {
-     "over65": 0.734,
-     "over75": 0.602,
-     "over85": 0.464,
-     "over95": 0.335
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.507,
-     "visitante_over35": 0.69
-    }
-   },
-   "mandante_info": {
-    "nome": "Watford",
-    "posicao": 22,
-    "pontos": 17,
-    "jogos": 21,
-    "forma": "DEDED",
-    "forma_lado": "VVEDD",
-    "pontos_ultimos5": 2,
-    "momento": -0.41,
-    "jogos_lado": 10,
-    "gols_pro": 1.0,
-    "gols_contra": 1.2,
-    "escanteios_pro": 4.6,
-    "escanteios_contra": 5.5,
-    "cartoes": 2.7,
-    "chutes_no_gol": 3.8,
-    "gols_1t": 1.0,
-    "over25_pct": 50,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 30
-   },
-   "visitante_info": {
-    "nome": "Bolton",
-    "posicao": 11,
-    "pontos": 30,
-    "jogos": 21,
-    "forma": "DVVVV",
-    "forma_lado": "EVDVV",
-    "pontos_ultimos5": 12,
-    "momento": 0.97,
-    "jogos_lado": 10,
-    "gols_pro": 1.7,
-    "gols_contra": 1.7,
-    "escanteios_pro": 4.1,
-    "escanteios_contra": 6.0,
-    "cartoes": 1.9,
-    "chutes_no_gol": 4.7,
-    "gols_1t": 1.3,
-    "over25_pct": 70,
-    "btts_pct": 60,
-    "sem_sofrer_pct": 30
-   },
-   "arbitro_info": null,
-   "confronto_direto": [],
-   "dicas": [
-    {
-     "mercado_id": "gols_1t|under|1.5",
-     "mercado": "Menos de 1,5 gols no 1º tempo",
-     "familia": "1º tempo",
-     "prob": 0.653,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.53,
-     "odd_minima": 1.53,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.673
-     },
-     "confianca": "média",
-     "pontuacao": 0.681,
-     "acerto_teste": 0.681,
-     "frequencia_liga": 0.643,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Watford em casa e Bolton fora) e em 67% dos últimos jogos da liga",
-      "Gols esperados no 1º tempo: 1,4",
-      "Nesta liga, 47% dos gols saem no 1º tempo",
-      "Gols no 1º tempo por jogo: Watford em casa 1,0, Bolton fora 1,3"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
-      "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "card_total|over|2.5",
-     "mercado": "Mais de 2,5 cartões",
-     "familia": "cartões",
-     "prob": 0.699,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.43,
-     "odd_minima": 1.43,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.74
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.746,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Watford em casa e Bolton fora) e em 74% dos últimos jogos da liga",
-      "Cartões esperados: 3,7 no jogo (1,7 do mandante, 2,0 do visitante); média da liga 4,0",
-      "Cartões por jogo: Watford em casa 2,7, Bolton fora 1,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,43 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "card_fora|under|2.5",
-     "mercado": "Visitante: menos de 2,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.687,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.46,
-     "odd_minima": 1.46,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.683,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Watford em casa e Bolton fora) e em 68% dos últimos jogos da liga",
-      "Cartões esperados: 3,7 no jogo (1,7 do mandante, 2,0 do visitante); média da liga 4,0",
-      "Cartões por jogo: Watford em casa 2,7, Bolton fora 1,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|5.5",
-     "mercado": "Visitante: menos de 5,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.643,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.55,
-     "odd_minima": 1.55,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.673
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.667,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Watford em casa e Bolton fora) e em 67% dos últimos jogos da liga",
-      "Escanteios esperados: 9,9 no jogo (5,1 do mandante, 4,8 do visitante); média da liga 10,5",
-      "Watford em casa: 4,6 a favor e 5,5 contra",
-      "Bolton fora: 4,1 a favor e 6,0 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,55 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Bolton vem de 4 vitórias seguidas",
-    "Bolton em alta: rendimento recente bem acima da média da temporada"
-   ],
    "dados_suficientes": true
   },
   {
@@ -6470,6 +6470,296 @@
    "dados_suficientes": true
   },
   {
+   "id": "E1-2026-12-19-Wrexham-QPR",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "pais": "Inglaterra",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Wrexham",
+   "visitante": "QPR",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.22,
+    "gols_visitante": 1.01,
+    "prob": {
+     "casa": 0.409,
+     "empate": 0.287,
+     "fora": 0.304,
+     "over15": 0.653,
+     "over25": 0.386,
+     "over35": 0.187,
+     "btts": 0.448
+    },
+    "gols_1t_esperados": 1.04,
+    "prob_1t": {
+     "over05": 0.647,
+     "over15": 0.279
+    },
+    "escanteios_esperados": 8.5,
+    "escanteios_mandante": 3.9,
+    "escanteios_visitante": 4.6,
+    "prob_escanteios": {
+     "over85": 0.472,
+     "over95": 0.342,
+     "over105": 0.232
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.346,
+     "visitante_over35": 0.673
+    },
+    "cartoes_esperados": 3.6,
+    "cartoes_mandante": 1.4,
+    "cartoes_visitante": 2.2,
+    "prob_cartoes": {
+     "over35": 0.477,
+     "over45": 0.287,
+     "over55": 0.151
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.393,
+     "visitante_over15": 0.648
+    },
+    "chutes_esperados": 7.4,
+    "chutes_mandante": 3.6,
+    "chutes_visitante": 3.7,
+    "prob_chutes": {
+     "over65": 0.607,
+     "over75": 0.459,
+     "over85": 0.323,
+     "over95": 0.211
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.494,
+     "visitante_over35": 0.515
+    }
+   },
+   "mandante_info": {
+    "nome": "Wrexham",
+    "posicao": 13,
+    "pontos": 29,
+    "jogos": 21,
+    "forma": "EVEVD",
+    "forma_lado": "VVEVV",
+    "pontos_ultimos5": 8,
+    "momento": 0.22,
+    "jogos_lado": 10,
+    "gols_pro": 1.6,
+    "gols_contra": 0.9,
+    "escanteios_pro": 4.3,
+    "escanteios_contra": 4.2,
+    "cartoes": 1.5,
+    "chutes_no_gol": 3.8,
+    "gols_1t": 1.1,
+    "over25_pct": 40,
+    "btts_pct": 70,
+    "sem_sofrer_pct": 30
+   },
+   "visitante_info": {
+    "nome": "QPR",
+    "posicao": 9,
+    "pontos": 32,
+    "jogos": 21,
+    "forma": "EEDDV",
+    "forma_lado": "DDVED",
+    "pontos_ultimos5": 5,
+    "momento": -0.52,
+    "jogos_lado": 10,
+    "gols_pro": 1.0,
+    "gols_contra": 1.3,
+    "escanteios_pro": 5.1,
+    "escanteios_contra": 4.3,
+    "cartoes": 2.2,
+    "chutes_no_gol": 3.9,
+    "gols_1t": 1.2,
+    "over25_pct": 40,
+    "btts_pct": 60,
+    "sem_sofrer_pct": 20
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-01-24",
+     "mandante": "QPR",
+     "visitante": "Wrexham",
+     "placar": "2 x 3",
+     "escanteios": 10,
+     "cartoes": 4
+    },
+    {
+     "data": "2025-09-13",
+     "mandante": "Wrexham",
+     "visitante": "QPR",
+     "placar": "1 x 3",
+     "escanteios": 21,
+     "cartoes": 1
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "card_total|over|2.5",
+     "mercado": "Mais de 2,5 cartões",
+     "familia": "cartões",
+     "prob": 0.677,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.48,
+     "odd_minima": 1.48,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.74
+     },
+     "confianca": "alta",
+     "pontuacao": 0.63,
+     "acerto_teste": 0.63,
+     "frequencia_liga": 0.746,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 74% dos últimos jogos da liga",
+      "Cartões esperados: 3,6 no jogo (1,4 do mandante, 2,2 do visitante); média da liga 4,0",
+      "Cartões por jogo: Wrexham em casa 1,5, QPR fora 2,2"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "chutes_fora|under|4.5",
+     "mercado": "Visitante: menos de 4,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.668,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.5,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.667
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.663,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 67% dos últimos jogos da liga",
+      "Chutes no gol esperados: 7,4 no jogo (3,6 do mandante, 3,7 do visitante)",
+      "Chutes no gol por jogo: Wrexham em casa 3,8, QPR fora 3,9"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.674,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.48,
+     "odd_minima": 1.48,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.673
+     },
+     "confianca": "média",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.667,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 67% dos últimos jogos da liga",
+      "Escanteios esperados: 8,5 no jogo (3,9 do mandante, 4,6 do visitante); média da liga 10,5",
+      "Wrexham em casa: 4,3 a favor e 4,2 contra",
+      "QPR fora: 5,1 a favor e 4,3 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|over|6.5",
+     "mercado": "Mais de 6,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.602,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.66,
+     "odd_minima": 1.66,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.7
+     },
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.734,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 70% dos últimos jogos da liga",
+      "Chutes no gol esperados: 7,4 no jogo (3,6 do mandante, 3,7 do visitante)",
+      "Chutes no gol por jogo: Wrexham em casa 3,8, QPR fora 3,9"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,66 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "familia": "gols",
+     "prob": 0.61,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.64,
+     "odd_minima": 1.64,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.74
+     },
+     "confianca": "alta",
+     "pontuacao": 0.592,
+     "acerto_teste": 0.592,
+     "frequencia_liga": 0.766,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 74% dos últimos jogos da liga",
+      "Gols esperados: 1,2 x 1,0",
+      "Wrexham em casa: 1,6 gols pró e 0,9 contra por jogo",
+      "QPR fora: 1,0 gols pró e 1,3 contra por jogo",
+      "Mais de 2,5 gols em 40% dos jogos do mandante em casa e 40% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,64 ou maior",
+      "QPR marca pouco: 1,0 gol por jogo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [],
+   "dados_suficientes": true
+  },
+  {
    "id": "E1-2026-12-19-Norwich-Wolves",
    "liga": "E1",
    "liga_nome": "Championship",
@@ -7202,296 +7492,6 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,66 ou maior",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2026-12-19-Wrexham-QPR",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2026-12-19",
-   "hora": "12:00",
-   "mandante": "Wrexham",
-   "visitante": "QPR",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.22,
-    "gols_visitante": 1.01,
-    "prob": {
-     "casa": 0.409,
-     "empate": 0.287,
-     "fora": 0.304,
-     "over15": 0.653,
-     "over25": 0.386,
-     "over35": 0.187,
-     "btts": 0.448
-    },
-    "gols_1t_esperados": 1.04,
-    "prob_1t": {
-     "over05": 0.647,
-     "over15": 0.279
-    },
-    "escanteios_esperados": 8.5,
-    "escanteios_mandante": 3.9,
-    "escanteios_visitante": 4.6,
-    "prob_escanteios": {
-     "over85": 0.472,
-     "over95": 0.342,
-     "over105": 0.232
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.346,
-     "visitante_over35": 0.673
-    },
-    "cartoes_esperados": 3.6,
-    "cartoes_mandante": 1.4,
-    "cartoes_visitante": 2.2,
-    "prob_cartoes": {
-     "over35": 0.477,
-     "over45": 0.287,
-     "over55": 0.151
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.393,
-     "visitante_over15": 0.648
-    },
-    "chutes_esperados": 7.4,
-    "chutes_mandante": 3.6,
-    "chutes_visitante": 3.7,
-    "prob_chutes": {
-     "over65": 0.607,
-     "over75": 0.459,
-     "over85": 0.323,
-     "over95": 0.211
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.494,
-     "visitante_over35": 0.515
-    }
-   },
-   "mandante_info": {
-    "nome": "Wrexham",
-    "posicao": 13,
-    "pontos": 29,
-    "jogos": 21,
-    "forma": "EVEVD",
-    "forma_lado": "VVEVV",
-    "pontos_ultimos5": 8,
-    "momento": 0.22,
-    "jogos_lado": 10,
-    "gols_pro": 1.6,
-    "gols_contra": 0.9,
-    "escanteios_pro": 4.3,
-    "escanteios_contra": 4.2,
-    "cartoes": 1.5,
-    "chutes_no_gol": 3.8,
-    "gols_1t": 1.1,
-    "over25_pct": 40,
-    "btts_pct": 70,
-    "sem_sofrer_pct": 30
-   },
-   "visitante_info": {
-    "nome": "QPR",
-    "posicao": 9,
-    "pontos": 32,
-    "jogos": 21,
-    "forma": "EEDDV",
-    "forma_lado": "DDVED",
-    "pontos_ultimos5": 5,
-    "momento": -0.52,
-    "jogos_lado": 10,
-    "gols_pro": 1.0,
-    "gols_contra": 1.3,
-    "escanteios_pro": 5.1,
-    "escanteios_contra": 4.3,
-    "cartoes": 2.2,
-    "chutes_no_gol": 3.9,
-    "gols_1t": 1.2,
-    "over25_pct": 40,
-    "btts_pct": 60,
-    "sem_sofrer_pct": 20
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2026-01-24",
-     "mandante": "QPR",
-     "visitante": "Wrexham",
-     "placar": "2 x 3",
-     "escanteios": 10,
-     "cartoes": 4
-    },
-    {
-     "data": "2025-09-13",
-     "mandante": "Wrexham",
-     "visitante": "QPR",
-     "placar": "1 x 3",
-     "escanteios": 21,
-     "cartoes": 1
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|over|2.5",
-     "mercado": "Mais de 2,5 cartões",
-     "familia": "cartões",
-     "prob": 0.677,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.48,
-     "odd_minima": 1.48,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.74
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.746,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 74% dos últimos jogos da liga",
-      "Cartões esperados: 3,6 no jogo (1,4 do mandante, 2,2 do visitante); média da liga 4,0",
-      "Cartões por jogo: Wrexham em casa 1,5, QPR fora 2,2"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "chutes_fora|under|4.5",
-     "mercado": "Visitante: menos de 4,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.668,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.667
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.663,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 67% dos últimos jogos da liga",
-      "Chutes no gol esperados: 7,4 no jogo (3,6 do mandante, 3,7 do visitante)",
-      "Chutes no gol por jogo: Wrexham em casa 3,8, QPR fora 3,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|5.5",
-     "mercado": "Visitante: menos de 5,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.674,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.48,
-     "odd_minima": 1.48,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.673
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.667,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 67% dos últimos jogos da liga",
-      "Escanteios esperados: 8,5 no jogo (3,9 do mandante, 4,6 do visitante); média da liga 10,5",
-      "Wrexham em casa: 4,3 a favor e 4,2 contra",
-      "QPR fora: 5,1 a favor e 4,3 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|over|6.5",
-     "mercado": "Mais de 6,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.602,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.66,
-     "odd_minima": 1.66,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.7
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.734,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 70% dos últimos jogos da liga",
-      "Chutes no gol esperados: 7,4 no jogo (3,6 do mandante, 3,7 do visitante)",
-      "Chutes no gol por jogo: Wrexham em casa 3,8, QPR fora 3,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,66 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|over|1.5",
-     "mercado": "Mais de 1,5 gols",
-     "familia": "gols",
-     "prob": 0.61,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.64,
-     "odd_minima": 1.64,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.74
-     },
-     "confianca": "alta",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.766,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Wrexham em casa e QPR fora) e em 74% dos últimos jogos da liga",
-      "Gols esperados: 1,2 x 1,0",
-      "Wrexham em casa: 1,6 gols pró e 0,9 contra por jogo",
-      "QPR fora: 1,0 gols pró e 1,3 contra por jogo",
-      "Mais de 2,5 gols em 40% dos jogos do mandante em casa e 40% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,64 ou maior",
-      "QPR marca pouco: 1,0 gol por jogo",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     }
