@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T14:54-03:00",
+ "gerado_em": "2026-12-18T16:45-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -19274,11 +19274,11 @@
  "historico": {
   "inicio": "2026-12-14",
   "publicadas": 293,
-  "fechadas": 41,
-  "pendentes": 252,
+  "fechadas": 42,
+  "pendentes": 251,
   "greens": 24,
-  "reds": 17,
-  "taxa": 0.585,
+  "reds": 18,
+  "taxa": 0.571,
   "com_odd": 2,
   "lucro_unidades": 1.35,
   "roi": 0.675,
@@ -19330,6 +19330,12 @@
     "dicas": 2,
     "greens": 2,
     "taxa": 1.0
+   },
+   {
+    "mercado": "Menos de 4,5 gols",
+    "dicas": 1,
+    "greens": 0,
+    "taxa": 0.0
    },
    {
     "mercado": "Mais de 3,5 cartões",
@@ -20261,6 +20267,138 @@
  },
  "resultados": [
   {
+   "id": "I1-2026-12-18-Lecce-Inter",
+   "liga": "I1",
+   "liga_nome": "Serie A",
+   "data": "2026-12-18",
+   "hora": "16:45",
+   "mandante": "Lecce",
+   "visitante": "Inter",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "chutes_casa|over|3.5",
+     "mercado": "Mandante: mais de 3,5 chutes no gol",
+     "prob": 0.69,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|under|12.5",
+     "mercado": "Menos de 12,5 chutes no gol",
+     "prob": 0.678,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|under|4.5",
+     "mercado": "Menos de 4,5 cartões",
+     "prob": 0.655,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|4.5",
+     "mercado": "Menos de 4,5 gols",
+     "prob": 0.582,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "D1-2026-12-18-Bayern_Munich-Werder_Bremen",
+   "liga": "D1",
+   "liga_nome": "Bundesliga",
+   "data": "2026-12-18",
+   "hora": "16:30",
+   "mandante": "Bayern Munich",
+   "visitante": "Werder Bremen",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_total|under|12.5",
+     "mercado": "Menos de 12,5 escanteios",
+     "prob": 0.642,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|under|13.5",
+     "mercado": "Menos de 13,5 chutes no gol",
+     "prob": 0.617,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|under|8.5",
+     "mercado": "Mandante: menos de 8,5 chutes no gol",
+     "prob": 0.586,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 escanteios",
+     "prob": 0.563,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "N1-2026-12-18-Telstar-Willem_II",
+   "liga": "N1",
+   "liga_nome": "Eredivisie",
+   "data": "2026-12-18",
+   "hora": "16:00",
+   "mandante": "Telstar",
+   "visitante": "Willem II",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_casa|under|8.5",
+     "mercado": "Mandante: menos de 8,5 escanteios",
+     "prob": 0.666,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "btts|sim",
+     "mercado": "Ambas marcam: Sim",
+     "prob": 0.618,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
    "id": "I1-2026-12-18-Frosinone-Lazio",
    "liga": "I1",
    "liga_nome": "Serie A",
@@ -20268,8 +20406,13 @@
    "hora": "14:30",
    "mandante": "Frosinone",
    "visitante": "Lazio",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "2 x 6",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     2
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "esc_total|under|13.5",
@@ -20295,8 +20438,8 @@
      "prob": 0.678,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "red",
+     "real": "8 gols"
     },
     {
      "mercado_id": "card_casa|under|2.5",
@@ -20326,7 +20469,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "P1-2026-12-14-Benfica-Sp_Braga",
@@ -20857,46 +21000,46 @@
   "data": "2026-12-18",
   "itens": [
    {
-    "jogo_id": "I1-2026-12-18-Lecce-Inter",
-    "mercado_id": "card_total|under|4.5",
-    "mandante": "Lecce",
-    "visitante": "Inter",
-    "liga_nome": "Serie A",
-    "data": "2026-12-18",
-    "hora": "16:45",
-    "mercado": "Menos de 4,5 cartões",
-    "prob": 0.655,
+    "jogo_id": "E1-2026-12-19-Watford-Bolton",
+    "mercado_id": "gols_1t|under|1.5",
+    "mandante": "Watford",
+    "visitante": "Bolton",
+    "liga_nome": "Championship",
+    "data": "2026-12-19",
+    "hora": "09:30",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "prob": 0.653,
     "odd": null,
     "odd_justa": 1.53
    },
    {
-    "jogo_id": "E1-2026-12-18-West_Brom-Sheffield_United",
-    "mercado_id": "card_total|under|5.5",
-    "mandante": "West Brom",
-    "visitante": "Sheffield United",
-    "liga_nome": "Championship",
-    "data": "2026-12-18",
-    "hora": "17:00",
-    "mercado": "Menos de 5,5 cartões",
-    "prob": 0.606,
+    "jogo_id": "SP1-2026-12-19-Osasuna-Villarreal",
+    "mercado_id": "gols_1t|over|0.5",
+    "mandante": "Osasuna",
+    "visitante": "Villarreal",
+    "liga_nome": "La Liga",
+    "data": "2026-12-19",
+    "hora": "14:30",
+    "mercado": "Mais de 0,5 gols no 1º tempo",
+    "prob": 0.681,
     "odd": null,
-    "odd_justa": 1.65
+    "odd_justa": 1.47
    },
    {
-    "jogo_id": "D1-2026-12-18-Bayern_Munich-Werder_Bremen",
-    "mercado_id": "chutes_casa|under|8.5",
-    "mandante": "Bayern Munich",
-    "visitante": "Werder Bremen",
-    "liga_nome": "Bundesliga",
-    "data": "2026-12-18",
-    "hora": "16:30",
-    "mercado": "Mandante: menos de 8,5 chutes no gol",
-    "prob": 0.586,
+    "jogo_id": "P1-2026-12-19-Alverca-Gil_Vicente",
+    "mercado_id": "gols_1t|over|0.5",
+    "mandante": "Alverca",
+    "visitante": "Gil Vicente",
+    "liga_nome": "Primeira Liga",
+    "data": "2026-12-19",
+    "hora": "15:00",
+    "mercado": "Mais de 0,5 gols no 1º tempo",
+    "prob": 0.671,
     "odd": null,
-    "odd_justa": 1.71
+    "odd_justa": 1.49
    }
   ],
-  "prob": 0.233,
-  "odd_justa": 4.32
+  "prob": 0.298,
+  "odd_justa": 3.35
  }
 }
