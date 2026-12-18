@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T16:45-03:00",
+ "gerado_em": "2026-12-18T19:27-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -19274,20 +19274,32 @@
  "historico": {
   "inicio": "2026-12-14",
   "publicadas": 293,
-  "fechadas": 42,
-  "pendentes": 251,
-  "greens": 24,
-  "reds": 18,
-  "taxa": 0.571,
+  "fechadas": 45,
+  "pendentes": 248,
+  "greens": 25,
+  "reds": 20,
+  "taxa": 0.556,
   "com_odd": 2,
   "lucro_unidades": 1.35,
   "roi": 0.675,
   "por_mercado": [
    {
+    "mercado": "Mais de 1,5 gols",
+    "dicas": 3,
+    "greens": 3,
+    "taxa": 1.0
+   },
+   {
     "mercado": "Mais de 0,5 gols no 1º tempo",
     "dicas": 3,
     "greens": 3,
     "taxa": 1.0
+   },
+   {
+    "mercado": "Menos de 4,5 gols",
+    "dicas": 2,
+    "greens": 0,
+    "taxa": 0.0
    },
    {
     "mercado": "Mandante: mais de 4,5 escanteios",
@@ -19300,12 +19312,6 @@
     "dicas": 2,
     "greens": 1,
     "taxa": 0.5
-   },
-   {
-    "mercado": "Mais de 1,5 gols",
-    "dicas": 2,
-    "greens": 2,
-    "taxa": 1.0
    },
    {
     "mercado": "Mandante: menos de 2,5 cartões",
@@ -19332,7 +19338,7 @@
     "taxa": 1.0
    },
    {
-    "mercado": "Menos de 4,5 gols",
+    "mercado": "Ambas marcam: Sim",
     "dicas": 1,
     "greens": 0,
     "taxa": 0.0
@@ -20267,6 +20273,70 @@
  },
  "resultados": [
   {
+   "id": "E1-2026-12-18-West_Brom-Sheffield_United",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-18",
+   "hora": "17:00",
+   "mandante": "West Brom",
+   "visitante": "Sheffield United",
+   "placar": "2 x 0",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.677,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": "green",
+     "real": "2 gols"
+    },
+    {
+     "mercado_id": "esc_casa|under|7.5",
+     "mercado": "Mandante: menos de 7,5 escanteios",
+     "prob": 0.638,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_casa|under|2.5",
+     "mercado": "Mandante: menos de 2,5 cartões",
+     "prob": 0.627,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|under|5.5",
+     "mercado": "Menos de 5,5 cartões",
+     "prob": 0.606,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|6.5",
+     "mercado": "Mais de 6,5 chutes no gol",
+     "prob": 0.558,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
    "id": "I1-2026-12-18-Lecce-Inter",
    "liga": "I1",
    "liga_nome": "Serie A",
@@ -20274,8 +20344,13 @@
    "hora": "16:45",
    "mandante": "Lecce",
    "visitante": "Inter",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "1 x 5",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     3
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "chutes_casa|over|3.5",
@@ -20310,11 +20385,11 @@
      "prob": 0.582,
      "odd": null,
      "confianca": "alta",
-     "resultado": null,
-     "real": null
+     "resultado": "red",
+     "real": "6 gols"
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "D1-2026-12-18-Bayern_Munich-Werder_Bremen",
@@ -20324,8 +20399,13 @@
    "hora": "16:30",
    "mandante": "Bayern Munich",
    "visitante": "Werder Bremen",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "2 x 0",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "esc_total|under|12.5",
@@ -20364,7 +20444,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "N1-2026-12-18-Telstar-Willem_II",
@@ -20374,8 +20454,13 @@
    "hora": "16:00",
    "mandante": "Telstar",
    "visitante": "Willem II",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "2 x 0",
+   "estatisticas": {
+    "intervalo": [
+     2,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "esc_casa|under|8.5",
@@ -20392,11 +20477,11 @@
      "prob": 0.618,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "red",
+     "real": "2 x 0"
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "I1-2026-12-18-Frosinone-Lazio",
@@ -20997,7 +21082,7 @@
   }
  ],
  "bilhete_do_dia": {
-  "data": "2026-12-18",
+  "data": "2026-12-19",
   "itens": [
    {
     "jogo_id": "E1-2026-12-19-Watford-Bolton",
