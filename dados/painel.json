@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T11:58-03:00",
+ "gerado_em": "2026-12-19T14:20-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -7109,7 +7109,7 @@
    "hora": "14:00",
    "mandante": "Milan",
    "visitante": "Como",
-   "arbitro": null,
+   "arbitro": "Livio Marinelli",
    "odds": {
     "casa": 2.52,
     "empate": 3.47,
@@ -7214,7 +7214,13 @@
     "btts_pct": 62,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Livio Marinelli",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.9,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-02-18",
@@ -7277,7 +7283,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Livio Marinelli com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -7339,7 +7345,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Livio Marinelli com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -7387,7 +7393,7 @@
    "hora": "14:30",
    "mandante": "RB Leipzig",
    "visitante": "Dortmund",
-   "arbitro": null,
+   "arbitro": "Robert Schröder",
    "odds": {
     "casa": 1.97,
     "empate": 4.1,
@@ -7492,7 +7498,13 @@
     "btts_pct": 33,
     "sem_sofrer_pct": 67
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Robert Schröder",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.0,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-02-21",
@@ -7555,7 +7567,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Robert Schröder com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -7617,7 +7629,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Robert Schröder com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -8022,7 +8034,7 @@
    "hora": "14:30",
    "mandante": "Osasuna",
    "visitante": "Villarreal",
-   "arbitro": null,
+   "arbitro": "Manuel Orellana Cid",
    "odds": {
     "casa": 3.09,
     "empate": 3.52,
@@ -8127,7 +8139,13 @@
     "btts_pct": 75,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Manuel Orellana Cid",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.7,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-01-31",
@@ -8222,7 +8240,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,60 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Manuel Orellana Cid com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -8253,7 +8271,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,68 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Manuel Orellana Cid com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -8370,7 +8388,7 @@
    "hora": "14:45",
    "mandante": "For Sittard",
    "visitante": "Sparta Rotterdam",
-   "arbitro": null,
+   "arbitro": "Richard Martens",
    "odds": {
     "casa": 2.54,
     "empate": 3.52,
@@ -8475,7 +8493,13 @@
     "btts_pct": 100,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Richard Martens",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.2,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-02-07",
@@ -8617,7 +8641,7 @@
    "hora": "15:00",
    "mandante": "Alverca",
    "visitante": "Gil Vicente",
-   "arbitro": null,
+   "arbitro": "Luí­s Carlos Mateus Filipe",
    "odds": {
     "casa": 2.55,
     "empate": 3.13,
@@ -8722,7 +8746,13 @@
     "btts_pct": 50,
     "sem_sofrer_pct": 33
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Luí­s Carlos Mateus Filipe",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 5.1,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-03-14",
@@ -8801,7 +8831,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,43 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Luí­s Carlos Mateus Filipe com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -8863,7 +8893,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Luí­s Carlos Mateus Filipe com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     }
@@ -17918,38 +17948,38 @@
  "historico": {
   "inicio": "2026-12-14",
   "publicadas": 293,
-  "fechadas": 49,
-  "pendentes": 244,
-  "greens": 26,
-  "reds": 23,
-  "taxa": 0.531,
+  "fechadas": 60,
+  "pendentes": 233,
+  "greens": 34,
+  "reds": 26,
+  "taxa": 0.567,
   "com_odd": 2,
   "lucro_unidades": 1.35,
   "roi": 0.675,
   "por_mercado": [
    {
+    "mercado": "Mais de 1,5 gols",
+    "dicas": 8,
+    "greens": 8,
+    "taxa": 1.0
+   },
+   {
     "mercado": "Menos de 3,5 gols",
-    "dicas": 3,
-    "greens": 1,
-    "taxa": 0.333
+    "dicas": 7,
+    "greens": 3,
+    "taxa": 0.429
    },
    {
     "mercado": "Menos de 4,5 gols",
-    "dicas": 3,
-    "greens": 1,
-    "taxa": 0.333
+    "dicas": 5,
+    "greens": 2,
+    "taxa": 0.4
    },
    {
     "mercado": "Menos de 1,5 gols no 1º tempo",
     "dicas": 3,
     "greens": 2,
     "taxa": 0.667
-   },
-   {
-    "mercado": "Mais de 1,5 gols",
-    "dicas": 3,
-    "greens": 3,
-    "taxa": 1.0
    },
    {
     "mercado": "Mais de 0,5 gols no 1º tempo",
@@ -18917,6 +18947,683 @@
  },
  "resultados": [
   {
+   "id": "I1-2026-12-19-Milan-Como",
+   "liga": "I1",
+   "liga_nome": "Serie A",
+   "data": "2026-12-19",
+   "hora": "14:00",
+   "mandante": "Milan",
+   "visitante": "Como",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "card_total|over|1.5",
+     "mercado": "Mais de 1,5 cartões",
+     "prob": 0.676,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_casa|over|0.5",
+     "mercado": "Mandante: mais de 0,5 cartões",
+     "prob": 0.674,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|7.5",
+     "mercado": "Mais de 7,5 chutes no gol",
+     "prob": 0.658,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|over|3.5",
+     "mercado": "Mandante: mais de 3,5 chutes no gol",
+     "prob": 0.612,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "N1-2026-12-19-Excelsior-AZ_Alkmaar",
+   "liga": "N1",
+   "liga_nome": "Eredivisie",
+   "data": "2026-12-19",
+   "hora": "12:30",
+   "mandante": "Excelsior",
+   "visitante": "AZ Alkmaar",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_total|over|8.5",
+     "mercado": "Mais de 8,5 escanteios",
+     "prob": 0.689,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_fora|over|0.5",
+     "mercado": "Visitante: mais de 0,5 cartões",
+     "prob": 0.67,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_fora|under|7.5",
+     "mercado": "Visitante: menos de 7,5 escanteios",
+     "prob": 0.638,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "SP1-2026-12-19-Valencia-Espanol",
+   "liga": "SP1",
+   "liga_nome": "La Liga",
+   "data": "2026-12-19",
+   "hora": "12:15",
+   "mandante": "Valencia",
+   "visitante": "Espanol",
+   "placar": "0 x 2",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     2
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "card_total|under|7.5",
+     "mercado": "Menos de 7,5 cartões",
+     "prob": 0.641,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.626,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "green",
+     "real": "2 gols"
+    },
+    {
+     "mercado_id": "card_fora|under|3.5",
+     "mercado": "Visitante: menos de 3,5 cartões",
+     "prob": 0.616,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E0-2026-12-19-Bournemouth-Coventry",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Bournemouth",
+   "visitante": "Coventry",
+   "placar": "1 x 1",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.683,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "green",
+     "real": "2 gols"
+    },
+    {
+     "mercado_id": "esc_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 escanteios",
+     "prob": 0.647,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "prob": 0.64,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 chutes no gol",
+     "prob": 0.56,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E0-2026-12-19-Leeds-Fulham",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Leeds",
+   "visitante": "Fulham",
+   "placar": "3 x 0",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "prob": 0.693,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|5.5",
+     "mercado": "Mais de 5,5 chutes no gol",
+     "prob": 0.688,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|over|2.5",
+     "mercado": "Mandante: mais de 2,5 chutes no gol",
+     "prob": 0.656,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|over|2.5",
+     "mercado": "Mais de 2,5 cartões",
+     "prob": 0.644,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_casa|over|0.5",
+     "mercado": "Mandante: mais de 0,5 cartões",
+     "prob": 0.609,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.607,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "green",
+     "real": "3 gols"
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E0-2026-12-19-Man_City-Hull",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Man City",
+   "visitante": "Hull",
+   "placar": "2 x 1",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "chutes_total|under|10.5",
+     "mercado": "Menos de 10,5 chutes no gol",
+     "prob": 0.688,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|under|13.5",
+     "mercado": "Menos de 13,5 escanteios",
+     "prob": 0.663,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 chutes no gol",
+     "prob": 0.635,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.625,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "green",
+     "real": "3 gols"
+    },
+    {
+     "mercado_id": "card_fora|under|3.5",
+     "mercado": "Visitante: menos de 3,5 cartões",
+     "prob": 0.607,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_casa|under|8.5",
+     "mercado": "Mandante: menos de 8,5 escanteios",
+     "prob": 0.559,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Burnley-Stoke",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Burnley",
+   "visitante": "Stoke",
+   "placar": "3 x 3",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     2
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.681,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": "green",
+     "real": "6 gols"
+    },
+    {
+     "mercado_id": "card_fora|under|2.5",
+     "mercado": "Visitante: menos de 2,5 cartões",
+     "prob": 0.594,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Derby-Lincoln",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Derby",
+   "visitante": "Lincoln",
+   "placar": "1 x 1",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.695,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "green",
+     "real": "2 gols"
+    },
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "prob": 0.694,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|under|6.5",
+     "mercado": "Menos de 6,5 cartões",
+     "prob": 0.689,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_fora|under|4.5",
+     "mercado": "Visitante: menos de 4,5 chutes no gol",
+     "prob": 0.667,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|under|13.5",
+     "mercado": "Menos de 13,5 escanteios",
+     "prob": 0.593,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Middlesbrough-Portsmouth",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Middlesbrough",
+   "visitante": "Portsmouth",
+   "placar": "1 x 0",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|over|1.5",
+     "mercado": "Visitante: mais de 1,5 chutes no gol",
+     "prob": 0.685,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|5.5",
+     "mercado": "Mais de 5,5 chutes no gol",
+     "prob": 0.659,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|over|2.5",
+     "mercado": "Mais de 2,5 cartões",
+     "prob": 0.65,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Norwich-Wolves",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Norwich",
+   "visitante": "Wolves",
+   "placar": "3 x 1",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     1
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|under|4.5",
+     "mercado": "Visitante: menos de 4,5 chutes no gol",
+     "prob": 0.662,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.659,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "red",
+     "real": "4 gols"
+    },
+    {
+     "mercado_id": "chutes_total|over|6.5",
+     "mercado": "Mais de 6,5 chutes no gol",
+     "prob": 0.647,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_casa|under|2.5",
+     "mercado": "Mandante: menos de 2,5 cartões",
+     "prob": 0.616,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "prob": 0.601,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Southampton-Blackburn",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Southampton",
+   "visitante": "Blackburn",
+   "placar": "3 x 2",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     1
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "esc_total|under|12.5",
+     "mercado": "Menos de 12,5 escanteios",
+     "prob": 0.689,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|6.5",
+     "mercado": "Mais de 6,5 chutes no gol",
+     "prob": 0.675,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|under|6.5",
+     "mercado": "Menos de 6,5 cartões",
+     "prob": 0.661,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "prob": 0.636,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|under|5.5",
+     "mercado": "Mandante: menos de 5,5 chutes no gol",
+     "prob": 0.628,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_fora|under|3.5",
+     "mercado": "Visitante: menos de 3,5 cartões",
+     "prob": 0.596,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Wrexham-QPR",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "mandante": "Wrexham",
+   "visitante": "QPR",
+   "placar": "2 x 1",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "prob": 0.674,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_fora|under|4.5",
+     "mercado": "Visitante: menos de 4,5 chutes no gol",
+     "prob": 0.668,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.61,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": "green",
+     "real": "3 gols"
+    },
+    {
+     "mercado_id": "chutes_total|over|6.5",
+     "mercado": "Mais de 6,5 chutes no gol",
+     "prob": 0.602,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
    "id": "D1-2026-12-19-Augsburg-Paderborn",
    "liga": "D1",
    "liga_nome": "Bundesliga",
@@ -18924,8 +19631,13 @@
    "hora": "11:30",
    "mandante": "Augsburg",
    "visitante": "Paderborn",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "3 x 2",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     1
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "esc_total|over|8.5",
@@ -18946,7 +19658,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "D1-2026-12-19-Elversberg-Hamburg",
@@ -18978,7 +19690,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "aguardando resultado"
   },
   {
    "id": "D1-2026-12-19-Leverkusen-Ein_Frankfurt",
@@ -18988,8 +19700,13 @@
    "hora": "11:30",
    "mandante": "Leverkusen",
    "visitante": "Ein Frankfurt",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "4 x 1",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "gols_total|under|4.5",
@@ -18997,11 +19714,11 @@
      "prob": 0.576,
      "odd": null,
      "confianca": "alta",
-     "resultado": null,
-     "real": null
+     "resultado": "red",
+     "real": "5 gols"
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "D1-2026-12-19-Mainz-FC_Koln",
@@ -19011,8 +19728,13 @@
    "hora": "11:30",
    "mandante": "Mainz",
    "visitante": "FC Koln",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "2 x 2",
+   "estatisticas": {
+    "intervalo": [
+     2,
+     1
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "card_casa|under|2.5",
@@ -19051,7 +19773,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "I1-2026-12-19-Sassuolo-Parma",
@@ -19061,8 +19783,13 @@
    "hora": "11:00",
    "mandante": "Sassuolo",
    "visitante": "Parma",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "4 x 1",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     1
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "esc_total|over|7.5",
@@ -19097,11 +19824,11 @@
      "prob": 0.634,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "red",
+     "real": "5 gols"
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "SP1-2026-12-19-Sevilla-Santander",
@@ -19111,8 +19838,13 @@
    "hora": "10:00",
    "mandante": "Sevilla",
    "visitante": "Santander",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "4 x 0",
+   "estatisticas": {
+    "intervalo": [
+     2,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "gols_total|under|4.5",
@@ -19120,8 +19852,8 @@
      "prob": 0.69,
      "odd": null,
      "confianca": "alta",
-     "resultado": null,
-     "real": null
+     "resultado": "green",
+     "real": "4 gols"
     },
     {
      "mercado_id": "chutes_fora|over|2.5",
@@ -19151,7 +19883,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "E0-2026-12-19-Brentford-Newcastle",
