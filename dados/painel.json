@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T06:02-03:00",
+ "gerado_em": "2026-12-19T11:58-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -2694,7 +2694,7 @@
    "hora": "10:00",
    "mandante": "Sevilla",
    "visitante": "Santander",
-   "arbitro": null,
+   "arbitro": "César Soto Grado",
    "odds": {
     "casa": 1.53,
     "empate": 4.53,
@@ -2799,7 +2799,13 @@
     "btts_pct": 62,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "César Soto Grado",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.7,
+    "usado": false
+   },
    "confronto_direto": [],
    "dicas": [
     {
@@ -2942,7 +2948,7 @@
    "hora": "11:00",
    "mandante": "Sassuolo",
    "visitante": "Parma",
-   "arbitro": null,
+   "arbitro": "Rosario Abisso",
    "odds": {
     "casa": 1.89,
     "empate": 3.58,
@@ -3047,7 +3053,13 @@
     "btts_pct": 29,
     "sem_sofrer_pct": 14
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Rosario Abisso",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.9,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-05-24",
@@ -3094,7 +3106,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Rosario Abisso com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -3208,7 +3220,7 @@
    "hora": "11:30",
    "mandante": "Augsburg",
    "visitante": "Paderborn",
-   "arbitro": null,
+   "arbitro": "Harm Osmers",
    "odds": {
     "casa": 1.62,
     "empate": 4.42,
@@ -3313,7 +3325,13 @@
     "btts_pct": 17,
     "sem_sofrer_pct": 33
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Harm Osmers",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.0,
+    "usado": false
+   },
    "confronto_direto": [],
    "dicas": [
     {
@@ -3576,7 +3594,7 @@
    "hora": "11:30",
    "mandante": "Leverkusen",
    "visitante": "Ein Frankfurt",
-   "arbitro": null,
+   "arbitro": "Daniel Siebert",
    "odds": {
     "casa": 1.45,
     "empate": 5.23,
@@ -3681,7 +3699,13 @@
     "btts_pct": 71,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Daniel Siebert",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.0,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-01-31",
@@ -3767,7 +3791,7 @@
    "hora": "11:30",
    "mandante": "Mainz",
    "visitante": "FC Koln",
-   "arbitro": null,
+   "arbitro": "Max Burda",
    "odds": {
     "casa": 1.97,
     "empate": 3.75,
@@ -3872,7 +3896,13 @@
     "btts_pct": 67,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Max Burda",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.0,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-01-17",
@@ -3919,7 +3949,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Max Burda com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -3950,7 +3980,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Max Burda com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -6583,7 +6613,7 @@
    "hora": "12:15",
    "mandante": "Valencia",
    "visitante": "Espanol",
-   "arbitro": null,
+   "arbitro": "Ricardo de Burgos",
    "odds": {
     "casa": 2.15,
     "empate": 3.28,
@@ -6688,7 +6718,13 @@
     "btts_pct": 62,
     "sem_sofrer_pct": 38
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Ricardo de Burgos",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.7,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-01-24",
@@ -6751,7 +6787,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,56 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Ricardo de Burgos com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -6782,7 +6818,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Ricardo de Burgos com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -6832,7 +6868,7 @@
    "hora": "12:30",
    "mandante": "Excelsior",
    "visitante": "AZ Alkmaar",
-   "arbitro": null,
+   "arbitro": "Allard Lindhout",
    "odds": {
     "casa": 3.93,
     "empate": 3.9,
@@ -6937,7 +6973,13 @@
     "btts_pct": 62,
     "sem_sofrer_pct": 12
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Allard Lindhout",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.2,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-02-14",
@@ -6984,7 +7026,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Allard Lindhout com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -17876,15 +17918,33 @@
  "historico": {
   "inicio": "2026-12-14",
   "publicadas": 293,
-  "fechadas": 45,
-  "pendentes": 248,
-  "greens": 25,
-  "reds": 20,
-  "taxa": 0.556,
+  "fechadas": 49,
+  "pendentes": 244,
+  "greens": 26,
+  "reds": 23,
+  "taxa": 0.531,
   "com_odd": 2,
   "lucro_unidades": 1.35,
   "roi": 0.675,
   "por_mercado": [
+   {
+    "mercado": "Menos de 3,5 gols",
+    "dicas": 3,
+    "greens": 1,
+    "taxa": 0.333
+   },
+   {
+    "mercado": "Menos de 4,5 gols",
+    "dicas": 3,
+    "greens": 1,
+    "taxa": 0.333
+   },
+   {
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "dicas": 3,
+    "greens": 2,
+    "taxa": 0.667
+   },
    {
     "mercado": "Mais de 1,5 gols",
     "dicas": 3,
@@ -17896,12 +17956,6 @@
     "dicas": 3,
     "greens": 3,
     "taxa": 1.0
-   },
-   {
-    "mercado": "Menos de 4,5 gols",
-    "dicas": 2,
-    "greens": 0,
-    "taxa": 0.0
    },
    {
     "mercado": "Mandante: mais de 4,5 escanteios",
@@ -17932,12 +17986,6 @@
     "dicas": 2,
     "greens": 1,
     "taxa": 0.5
-   },
-   {
-    "mercado": "Menos de 1,5 gols no 1º tempo",
-    "dicas": 2,
-    "greens": 2,
-    "taxa": 1.0
    },
    {
     "mercado": "Ambas marcam: Sim",
@@ -18046,12 +18094,6 @@
     "dicas": 1,
     "greens": 0,
     "taxa": 0.0
-   },
-   {
-    "mercado": "Menos de 3,5 gols",
-    "dicas": 1,
-    "greens": 1,
-    "taxa": 1.0
    },
    {
     "mercado": "Visitante: menos de 1,5 cartões",
@@ -18875,6 +18917,519 @@
  },
  "resultados": [
   {
+   "id": "D1-2026-12-19-Augsburg-Paderborn",
+   "liga": "D1",
+   "liga_nome": "Bundesliga",
+   "data": "2026-12-19",
+   "hora": "11:30",
+   "mandante": "Augsburg",
+   "visitante": "Paderborn",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_total|over|8.5",
+     "mercado": "Mais de 8,5 escanteios",
+     "prob": 0.664,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|under|8.5",
+     "mercado": "Mandante: menos de 8,5 chutes no gol",
+     "prob": 0.641,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "D1-2026-12-19-Elversberg-Hamburg",
+   "liga": "D1",
+   "liga_nome": "Bundesliga",
+   "data": "2026-12-19",
+   "hora": "11:30",
+   "mandante": "Elversberg",
+   "visitante": "Hamburg",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 chutes no gol",
+     "prob": 0.678,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_casa|over|3.5",
+     "mercado": "Mandante: mais de 3,5 escanteios",
+     "prob": 0.634,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "D1-2026-12-19-Leverkusen-Ein_Frankfurt",
+   "liga": "D1",
+   "liga_nome": "Bundesliga",
+   "data": "2026-12-19",
+   "hora": "11:30",
+   "mandante": "Leverkusen",
+   "visitante": "Ein Frankfurt",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "gols_total|under|4.5",
+     "mercado": "Menos de 4,5 gols",
+     "prob": 0.576,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "D1-2026-12-19-Mainz-FC_Koln",
+   "liga": "D1",
+   "liga_nome": "Bundesliga",
+   "data": "2026-12-19",
+   "hora": "11:30",
+   "mandante": "Mainz",
+   "visitante": "FC Koln",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "card_casa|under|2.5",
+     "mercado": "Mandante: menos de 2,5 cartões",
+     "prob": 0.677,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|over|8.5",
+     "mercado": "Mais de 8,5 escanteios",
+     "prob": 0.671,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|under|4.5",
+     "mercado": "Menos de 4,5 cartões",
+     "prob": 0.654,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|8.5",
+     "mercado": "Mais de 8,5 chutes no gol",
+     "prob": 0.64,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "I1-2026-12-19-Sassuolo-Parma",
+   "liga": "I1",
+   "liga_nome": "Serie A",
+   "data": "2026-12-19",
+   "hora": "11:00",
+   "mandante": "Sassuolo",
+   "visitante": "Parma",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "prob": 0.692,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_casa|over|0.5",
+     "mercado": "Mandante: mais de 0,5 cartões",
+     "prob": 0.687,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 escanteios",
+     "prob": 0.679,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.634,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "SP1-2026-12-19-Sevilla-Santander",
+   "liga": "SP1",
+   "liga_nome": "La Liga",
+   "data": "2026-12-19",
+   "hora": "10:00",
+   "mandante": "Sevilla",
+   "visitante": "Santander",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "gols_total|under|4.5",
+     "mercado": "Menos de 4,5 gols",
+     "prob": 0.69,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 chutes no gol",
+     "prob": 0.653,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|under|10.5",
+     "mercado": "Menos de 10,5 chutes no gol",
+     "prob": 0.639,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 escanteios",
+     "prob": 0.594,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "E0-2026-12-19-Brentford-Newcastle",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-19",
+   "hora": "09:30",
+   "mandante": "Brentford",
+   "visitante": "Newcastle",
+   "placar": "1 x 4",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     1
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "chutes_casa|over|3.5",
+     "mercado": "Mandante: mais de 3,5 chutes no gol",
+     "prob": 0.678,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.658,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "red",
+     "real": "5 gols"
+    },
+    {
+     "mercado_id": "card_fora|over|1.5",
+     "mercado": "Visitante: mais de 1,5 cartões",
+     "prob": 0.606,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "prob": 0.568,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Birmingham-West_Ham",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "09:30",
+   "mandante": "Birmingham",
+   "visitante": "West Ham",
+   "placar": "0 x 2",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     1
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|under|6.5",
+     "mercado": "Visitante: menos de 6,5 chutes no gol",
+     "prob": 0.695,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_fora|under|6.5",
+     "mercado": "Visitante: menos de 6,5 escanteios",
+     "prob": 0.685,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "prob": 0.673,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|4.5",
+     "mercado": "Menos de 4,5 gols",
+     "prob": 0.639,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "green",
+     "real": "2 gols"
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Bristol_City-Cardiff",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "09:30",
+   "mandante": "Bristol City",
+   "visitante": "Cardiff",
+   "placar": "1 x 4",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     1
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.685,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "red",
+     "real": "5 gols"
+    },
+    {
+     "mercado_id": "esc_fora|under|7.5",
+     "mercado": "Visitante: menos de 7,5 escanteios",
+     "prob": 0.63,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_casa|under|2.5",
+     "mercado": "Mandante: menos de 2,5 cartões",
+     "prob": 0.592,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Millwall-Charlton",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "09:30",
+   "mandante": "Millwall",
+   "visitante": "Charlton",
+   "placar": "1 x 1",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     1
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "chutes_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 chutes no gol",
+     "prob": 0.643,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_casa|under|7.5",
+     "mercado": "Mandante: menos de 7,5 escanteios",
+     "prob": 0.615,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Swansea-Preston",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "09:30",
+   "mandante": "Swansea",
+   "visitante": "Preston",
+   "placar": "1 x 1",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "card_total|under|5.5",
+     "mercado": "Menos de 5,5 cartões",
+     "prob": 0.691,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 chutes no gol",
+     "prob": 0.691,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "E1-2026-12-19-Watford-Bolton",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "data": "2026-12-19",
+   "hora": "09:30",
+   "mandante": "Watford",
+   "visitante": "Bolton",
+   "placar": "3 x 2",
+   "estatisticas": {
+    "intervalo": [
+     3,
+     1
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "gols_1t|under|1.5",
+     "mercado": "Menos de 1,5 gols no 1º tempo",
+     "prob": 0.653,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "red",
+     "real": "4 gols no 1º tempo"
+    },
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "prob": 0.643,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_fora|under|2.5",
+     "mercado": "Visitante: menos de 2,5 cartões",
+     "prob": 0.623,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
    "id": "E1-2026-12-18-West_Brom-Sheffield_United",
    "liga": "E1",
    "liga_nome": "Championship",
@@ -19687,19 +20242,6 @@
   "data": "2026-12-19",
   "itens": [
    {
-    "jogo_id": "E1-2026-12-19-Watford-Bolton",
-    "mercado_id": "gols_1t|under|1.5",
-    "mandante": "Watford",
-    "visitante": "Bolton",
-    "liga_nome": "Championship",
-    "data": "2026-12-19",
-    "hora": "09:30",
-    "mercado": "Menos de 1,5 gols no 1º tempo",
-    "prob": 0.653,
-    "odd": null,
-    "odd_justa": 1.53
-   },
-   {
     "jogo_id": "SP1-2026-12-19-Osasuna-Villarreal",
     "mercado_id": "gols_1t|over|0.5",
     "mandante": "Osasuna",
@@ -19724,9 +20266,22 @@
     "prob": 0.671,
     "odd": null,
     "odd_justa": 1.49
+   },
+   {
+    "jogo_id": "SP1-2026-12-19-Barcelona-Sociedad",
+    "mercado_id": "gols_1t|under|2.5",
+    "mandante": "Barcelona",
+    "visitante": "Sociedad",
+    "liga_nome": "La Liga",
+    "data": "2026-12-19",
+    "hora": "17:00",
+    "mercado": "Menos de 2,5 gols no 1º tempo",
+    "prob": 0.68,
+    "odd": null,
+    "odd_justa": 1.47
    }
   ],
-  "prob": 0.298,
-  "odd_justa": 3.35
+  "prob": 0.311,
+  "odd_justa": 3.22
  }
 }
