@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T18:43-03:00",
+ "gerado_em": "2026-12-19T22:04-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -17972,19 +17972,19 @@
  "historico": {
   "inicio": "2026-12-14",
   "publicadas": 293,
-  "fechadas": 60,
-  "pendentes": 233,
-  "greens": 34,
-  "reds": 26,
-  "taxa": 0.567,
-  "com_odd": 2,
-  "lucro_unidades": 1.35,
-  "roi": 0.675,
+  "fechadas": 68,
+  "pendentes": 225,
+  "greens": 40,
+  "reds": 28,
+  "taxa": 0.588,
+  "com_odd": 3,
+  "lucro_unidades": 1.93,
+  "roi": 0.643,
   "por_mercado": [
    {
     "mercado": "Mais de 1,5 gols",
-    "dicas": 8,
-    "greens": 8,
+    "dicas": 10,
+    "greens": 10,
     "taxa": 1.0
    },
    {
@@ -17994,10 +17994,22 @@
     "taxa": 0.429
    },
    {
+    "mercado": "Mais de 0,5 gols no 1º tempo",
+    "dicas": 5,
+    "greens": 4,
+    "taxa": 0.8
+   },
+   {
     "mercado": "Menos de 4,5 gols",
     "dicas": 5,
     "greens": 2,
     "taxa": 0.4
+   },
+   {
+    "mercado": "Ambas marcam: Sim",
+    "dicas": 3,
+    "greens": 1,
+    "taxa": 0.333
    },
    {
     "mercado": "Menos de 1,5 gols no 1º tempo",
@@ -18006,9 +18018,9 @@
     "taxa": 0.667
    },
    {
-    "mercado": "Mais de 0,5 gols no 1º tempo",
-    "dicas": 3,
-    "greens": 3,
+    "mercado": "Mais de 2,5 gols",
+    "dicas": 2,
+    "greens": 2,
     "taxa": 1.0
    },
    {
@@ -18042,10 +18054,10 @@
     "taxa": 0.5
    },
    {
-    "mercado": "Ambas marcam: Sim",
+    "mercado": "Menos de 2,5 gols no 1º tempo",
     "dicas": 1,
-    "greens": 0,
-    "taxa": 0.0
+    "greens": 1,
+    "taxa": 1.0
    },
    {
     "mercado": "Mais de 3,5 cartões",
@@ -18175,12 +18187,6 @@
    },
    {
     "mercado": "Mais de 8,5 chutes no gol",
-    "dicas": 1,
-    "greens": 1,
-    "taxa": 1.0
-   },
-   {
-    "mercado": "Mais de 2,5 gols",
     "dicas": 1,
     "greens": 1,
     "taxa": 1.0
@@ -18978,8 +18984,13 @@
    "hora": "17:30",
    "mandante": "Arouca",
    "visitante": "Casa Pia",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "1 x 1",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     1
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "chutes_total|under|9.5",
@@ -19018,7 +19029,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "N1-2026-12-19-Utrecht-Heerenveen",
@@ -19028,8 +19039,13 @@
    "hora": "17:00",
    "mandante": "Utrecht",
    "visitante": "Heerenveen",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "0 x 0",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "esc_fora|under|6.5",
@@ -19073,11 +19089,11 @@
      "prob": 0.597,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "red",
+     "real": "0 x 0"
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "SP1-2026-12-19-Barcelona-Sociedad",
@@ -19087,8 +19103,13 @@
    "hora": "17:00",
    "mandante": "Barcelona",
    "visitante": "Sociedad",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "3 x 0",
+   "estatisticas": {
+    "intervalo": [
+     2,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "gols_1t|under|2.5",
@@ -19096,8 +19117,8 @@
      "prob": 0.68,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "green",
+     "real": "2 gols no 1º tempo"
     },
     {
      "mercado_id": "esc_casa|under|8.5",
@@ -19145,7 +19166,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "I1-2026-12-19-Roma-Juventus",
@@ -19155,8 +19176,13 @@
    "hora": "16:45",
    "mandante": "Roma",
    "visitante": "Juventus",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "0 x 3",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     2
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "card_total|over|2.5",
@@ -19177,7 +19203,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "P1-2026-12-19-Alverca-Gil_Vicente",
@@ -19187,8 +19213,13 @@
    "hora": "15:00",
    "mandante": "Alverca",
    "visitante": "Gil Vicente",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "0 x 1",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "card_total|under|6.5",
@@ -19223,11 +19254,11 @@
      "prob": 0.671,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "red",
+     "real": "0 gols no 1º tempo"
     }
    ],
-   "situacao": "aguardando resultado"
+   "situacao": "encerrado"
   },
   {
    "id": "N1-2026-12-19-For_Sittard-Sparta_Rotterdam",
@@ -19237,8 +19268,13 @@
    "hora": "14:45",
    "mandante": "For Sittard",
    "visitante": "Sparta Rotterdam",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "1 x 2",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "gols_total|over|2.5",
@@ -19246,8 +19282,8 @@
      "prob": 0.644,
      "odd": 1.58,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "green",
+     "real": "3 gols"
     },
     {
      "mercado_id": "chutes_fora|under|7.5",
@@ -19264,11 +19300,11 @@
      "prob": 0.588,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "green",
+     "real": "1 x 2"
     }
    ],
-   "situacao": "aguardando resultado"
+   "situacao": "encerrado"
   },
   {
    "id": "D1-2026-12-19-RB_Leipzig-Dortmund",
@@ -19278,8 +19314,13 @@
    "hora": "14:30",
    "mandante": "RB Leipzig",
    "visitante": "Dortmund",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "2 x 0",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "card_total|under|4.5",
@@ -19318,7 +19359,7 @@
      "real": null
     }
    ],
-   "situacao": "aguardando resultado"
+   "situacao": "encerrado"
   },
   {
    "id": "E0-2026-12-19-Liverpool-Tottenham",
@@ -19328,8 +19369,13 @@
    "hora": "14:30",
    "mandante": "Liverpool",
    "visitante": "Tottenham",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "2 x 1",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "chutes_casa|over|3.5",
@@ -19364,8 +19410,8 @@
      "prob": 0.615,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "green",
+     "real": "3 gols"
     },
     {
      "mercado_id": "card_fora|over|1.5",
@@ -19386,7 +19432,7 @@
      "real": null
     }
    ],
-   "situacao": "aguardando resultado"
+   "situacao": "encerrado"
   },
   {
    "id": "SP1-2026-12-19-Osasuna-Villarreal",
@@ -19396,8 +19442,13 @@
    "hora": "14:30",
    "mandante": "Osasuna",
    "visitante": "Villarreal",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "1 x 3",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     3
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "gols_1t|over|0.5",
@@ -19405,8 +19456,8 @@
      "prob": 0.681,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "green",
+     "real": "4 gols no 1º tempo"
     },
     {
      "mercado_id": "chutes_total|over|5.5",
@@ -19423,8 +19474,8 @@
      "prob": 0.629,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "green",
+     "real": "4 gols"
     },
     {
      "mercado_id": "card_total|under|6.5",
@@ -19454,7 +19505,7 @@
      "real": null
     }
    ],
-   "situacao": "aguardando resultado"
+   "situacao": "encerrado"
   },
   {
    "id": "I1-2026-12-19-Milan-Como",
