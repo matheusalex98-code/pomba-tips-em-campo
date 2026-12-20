@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T06:14-03:00",
+ "gerado_em": "2026-12-20T12:15-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -1399,7 +1399,7 @@
    "hora": "08:30",
    "mandante": "Fiorentina",
    "visitante": "Bologna",
-   "arbitro": null,
+   "arbitro": "Daniele Chiffi",
    "odds": {
     "casa": 2.23,
     "empate": 3.3,
@@ -1504,7 +1504,13 @@
     "btts_pct": 50,
     "sem_sofrer_pct": 25
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Daniele Chiffi",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.9,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-01-18",
@@ -1567,7 +1573,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,51 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Daniele Chiffi com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -1712,7 +1718,7 @@
    "hora": "10:00",
    "mandante": "Vallecano",
    "visitante": "Malaga",
-   "arbitro": null,
+   "arbitro": "Adrián Cordero Vega",
    "odds": {
     "casa": 1.57,
     "empate": 4.2,
@@ -1817,7 +1823,13 @@
     "btts_pct": 50,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Adrián Cordero Vega",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.7,
+    "usado": false
+   },
    "confronto_direto": [],
    "dicas": [
     {
@@ -1868,7 +1880,7 @@
    "hora": "10:30",
    "mandante": "Cambuur",
    "visitante": "Groningen",
-   "arbitro": null,
+   "arbitro": "Joey Kooij",
    "odds": {
     "casa": 2.51,
     "empate": 3.76,
@@ -1973,7 +1985,13 @@
     "btts_pct": 100,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Joey Kooij",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.2,
+    "usado": false
+   },
    "confronto_direto": [],
    "dicas": [
     {
@@ -2114,7 +2132,7 @@
    "hora": "10:30",
    "mandante": "Feyenoord",
    "visitante": "Twente",
-   "arbitro": null,
+   "arbitro": "Jannick van der Laan",
    "odds": {
     "casa": 2.12,
     "empate": 3.85,
@@ -2219,7 +2237,13 @@
     "btts_pct": 50,
     "sem_sofrer_pct": 38
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Jannick van der Laan",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.2,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-03-01",
@@ -3072,7 +3096,7 @@
    "hora": "11:00",
    "mandante": "Torino",
    "visitante": "Cagliari",
-   "arbitro": null,
+   "arbitro": "Davide Di Marco",
    "odds": {
     "casa": 1.98,
     "empate": 3.23,
@@ -3177,7 +3201,13 @@
     "btts_pct": 50,
     "sem_sofrer_pct": 25
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Davide Di Marco",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.9,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-05-17",
@@ -3290,7 +3320,7 @@
    "hora": "11:00",
    "mandante": "Venezia",
    "visitante": "Monza",
-   "arbitro": null,
+   "arbitro": "Michael Fabbri",
    "odds": {
     "casa": 2.25,
     "empate": 3.36,
@@ -3395,7 +3425,13 @@
     "btts_pct": 88,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Michael Fabbri",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.9,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2025-04-12",
@@ -3442,7 +3478,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,71 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Michael Fabbri com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -3555,7 +3591,7 @@
    "hora": "11:30",
    "mandante": "Freiburg",
    "visitante": "Stuttgart",
-   "arbitro": null,
+   "arbitro": "Sven Jablonski",
    "odds": {
     "casa": 1.9,
     "empate": 3.81,
@@ -3660,7 +3696,13 @@
     "btts_pct": 57,
     "sem_sofrer_pct": 29
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Sven Jablonski",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.0,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-02-01",
@@ -3723,7 +3765,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Sven Jablonski com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -4115,7 +4157,7 @@
    "hora": "12:30",
    "mandante": "Nacional",
    "visitante": "Moreirense",
-   "arbitro": null,
+   "arbitro": "António Nobre",
    "odds": {
     "casa": 2.55,
     "empate": 3.06,
@@ -4220,7 +4262,13 @@
     "btts_pct": 57,
     "sem_sofrer_pct": 14
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "António Nobre",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 5.1,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-03-07",
@@ -4283,7 +4331,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro António Nobre com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -4314,7 +4362,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,65 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro António Nobre com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -4427,7 +4475,7 @@
    "hora": "12:45",
    "mandante": "Go Ahead Eagles",
    "visitante": "Ajax",
-   "arbitro": null,
+   "arbitro": "Martin van den Kerkhof",
    "odds": {
     "casa": 4.54,
     "empate": 4.42,
@@ -4532,7 +4580,13 @@
     "btts_pct": 71,
     "sem_sofrer_pct": 29
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Martin van den Kerkhof",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.2,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-01-17",
@@ -4626,7 +4680,7 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Árbitro Martin van den Kerkhof com poucos jogos no histórico: perfil não entrou na conta",
       "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
      ]
     },
@@ -4706,7 +4760,7 @@
    "hora": "13:30",
    "mandante": "Union Berlin",
    "visitante": "Hoffenheim",
-   "arbitro": null,
+   "arbitro": "Florian Exner",
    "odds": {
     "casa": 3.79,
     "empate": 4.2,
@@ -4811,7 +4865,13 @@
     "btts_pct": 67,
     "sem_sofrer_pct": 0
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Florian Exner",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 4.0,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-01-31",
@@ -5215,7 +5275,7 @@
    "hora": "14:00",
    "mandante": "Genoa",
    "visitante": "Udinese",
-   "arbitro": null,
+   "arbitro": "Daniele Doveri",
    "odds": {
     "casa": 2.27,
     "empate": 3.07,
@@ -5320,7 +5380,13 @@
     "btts_pct": 71,
     "sem_sofrer_pct": 14
    },
-   "arbitro_info": null,
+   "arbitro_info": {
+    "nome": "Daniele Doveri",
+    "jogos": 0,
+    "cartoes_media": null,
+    "liga_media": 3.9,
+    "usado": false
+   },
    "confronto_direto": [
     {
      "data": "2026-03-20",
@@ -10166,205 +10232,6 @@
    "dados_suficientes": true
   },
   {
-   "id": "E0-2026-12-26-Ipswich-Brentford",
-   "liga": "E0",
-   "liga_nome": "Premier League",
-   "pais": "Inglaterra",
-   "data": "2026-12-26",
-   "hora": "12:00",
-   "mandante": "Ipswich",
-   "visitante": "Brentford",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.23,
-    "gols_visitante": 1.7,
-    "prob": {
-     "casa": 0.277,
-     "empate": 0.239,
-     "fora": 0.484,
-     "over15": 0.791,
-     "over25": 0.563,
-     "over35": 0.339,
-     "btts": 0.58
-    },
-    "gols_1t_esperados": 1.3,
-    "prob_1t": {
-     "over05": 0.727,
-     "over15": 0.372
-    },
-    "escanteios_esperados": 7.8,
-    "escanteios_mandante": 3.5,
-    "escanteios_visitante": 4.3,
-    "prob_escanteios": {
-     "over85": 0.385,
-     "over95": 0.263,
-     "over105": 0.168
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.283,
-     "visitante_over35": 0.621
-    },
-    "cartoes_esperados": 4.8,
-    "cartoes_mandante": 2.1,
-    "cartoes_visitante": 2.7,
-    "prob_cartoes": {
-     "over35": 0.704,
-     "over45": 0.521,
-     "over55": 0.346
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.619,
-     "visitante_over15": 0.75
-    },
-    "chutes_esperados": 9.1,
-    "chutes_mandante": 4.6,
-    "chutes_visitante": 4.5,
-    "prob_chutes": {
-     "over65": 0.801,
-     "over75": 0.686,
-     "over85": 0.555,
-     "over95": 0.423
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.679,
-     "visitante_over35": 0.649
-    }
-   },
-   "mandante_info": {
-    "nome": "Ipswich",
-    "posicao": 18,
-    "pontos": 12,
-    "jogos": 15,
-    "forma": "DEDDD",
-    "forma_lado": "VEDED",
-    "pontos_ultimos5": 1,
-    "momento": -0.6,
-    "jogos_lado": 7,
-    "gols_pro": 1.14,
-    "gols_contra": 1.71,
-    "escanteios_pro": 2.9,
-    "escanteios_contra": 5.1,
-    "cartoes": 1.7,
-    "chutes_no_gol": 3.6,
-    "gols_1t": 1.86,
-    "over25_pct": 71,
-    "btts_pct": 71,
-    "sem_sofrer_pct": 0
-   },
-   "visitante_info": {
-    "nome": "Brentford",
-    "posicao": 5,
-    "pontos": 25,
-    "jogos": 15,
-    "forma": "VVEEV",
-    "forma_lado": "EEDVV",
-    "pontos_ultimos5": 11,
-    "momento": 0.53,
-    "jogos_lado": 7,
-    "gols_pro": 1.71,
-    "gols_contra": 1.14,
-    "escanteios_pro": 3.6,
-    "escanteios_contra": 4.9,
-    "cartoes": 2.3,
-    "chutes_no_gol": 3.6,
-    "gols_1t": 1.71,
-    "over25_pct": 43,
-    "btts_pct": 57,
-    "sem_sofrer_pct": 29
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2025-05-10",
-     "mandante": "Ipswich",
-     "visitante": "Brentford",
-     "placar": "0 x 1",
-     "escanteios": 11,
-     "cartoes": 6
-    },
-    {
-     "data": "2024-10-26",
-     "mandante": "Brentford",
-     "visitante": "Ipswich",
-     "placar": "4 x 3",
-     "escanteios": 10,
-     "cartoes": 2
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "esc_total|over|6.5",
-     "mercado": "Mais de 6,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.652,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.53,
-     "odd_minima": 1.53,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 14,
-      "times": 0.786,
-      "liga": 0.84
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.84,
-     "motivos": [
-      "Bateu em 11 dos 14 últimos jogos (Ipswich em casa e Brentford fora) e em 84% dos últimos jogos da liga",
-      "Escanteios esperados: 7,8 no jogo (3,5 do mandante, 4,3 do visitante); média da liga 9,7",
-      "Ipswich em casa: 2,9 a favor e 5,1 contra",
-      "Brentford fora: 3,6 a favor e 4,9 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.618,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.62,
-     "odd_minima": 1.62,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 10,
-      "times_n": 14,
-      "times": 0.714,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.68,
-     "motivos": [
-      "Bateu em 10 dos 14 últimos jogos (Ipswich em casa e Brentford fora) e em 68% dos últimos jogos da liga",
-      "Gols esperados: 1,2 x 1,7",
-      "Ipswich em casa: 1,1 gols pró e 1,7 contra por jogo",
-      "Brentford fora: 1,7 gols pró e 1,1 contra por jogo",
-      "Mais de 2,5 gols em 71% dos jogos do mandante em casa e 43% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
-      "Ipswich teve mais de 2,5 gols em 71% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Ipswich vem de 3 derrotas seguidas"
-   ],
-   "dados_suficientes": true
-  },
-  {
    "id": "E0-2026-12-26-Tottenham-Bournemouth",
    "liga": "E0",
    "liga_nome": "Premier League",
@@ -10731,6 +10598,417 @@
     }
    ],
    "destaques": [],
+   "dados_suficientes": true
+  },
+  {
+   "id": "E0-2026-12-26-Ipswich-Brentford",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "pais": "Inglaterra",
+   "data": "2026-12-26",
+   "hora": "12:00",
+   "mandante": "Ipswich",
+   "visitante": "Brentford",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.23,
+    "gols_visitante": 1.7,
+    "prob": {
+     "casa": 0.277,
+     "empate": 0.239,
+     "fora": 0.484,
+     "over15": 0.791,
+     "over25": 0.563,
+     "over35": 0.339,
+     "btts": 0.58
+    },
+    "gols_1t_esperados": 1.3,
+    "prob_1t": {
+     "over05": 0.727,
+     "over15": 0.372
+    },
+    "escanteios_esperados": 7.8,
+    "escanteios_mandante": 3.5,
+    "escanteios_visitante": 4.3,
+    "prob_escanteios": {
+     "over85": 0.385,
+     "over95": 0.263,
+     "over105": 0.168
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.283,
+     "visitante_over35": 0.621
+    },
+    "cartoes_esperados": 4.8,
+    "cartoes_mandante": 2.1,
+    "cartoes_visitante": 2.7,
+    "prob_cartoes": {
+     "over35": 0.704,
+     "over45": 0.521,
+     "over55": 0.346
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.619,
+     "visitante_over15": 0.75
+    },
+    "chutes_esperados": 9.1,
+    "chutes_mandante": 4.6,
+    "chutes_visitante": 4.5,
+    "prob_chutes": {
+     "over65": 0.801,
+     "over75": 0.686,
+     "over85": 0.555,
+     "over95": 0.423
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.679,
+     "visitante_over35": 0.649
+    }
+   },
+   "mandante_info": {
+    "nome": "Ipswich",
+    "posicao": 18,
+    "pontos": 12,
+    "jogos": 15,
+    "forma": "DEDDD",
+    "forma_lado": "VEDED",
+    "pontos_ultimos5": 1,
+    "momento": -0.6,
+    "jogos_lado": 7,
+    "gols_pro": 1.14,
+    "gols_contra": 1.71,
+    "escanteios_pro": 2.9,
+    "escanteios_contra": 5.1,
+    "cartoes": 1.7,
+    "chutes_no_gol": 3.6,
+    "gols_1t": 1.86,
+    "over25_pct": 71,
+    "btts_pct": 71,
+    "sem_sofrer_pct": 0
+   },
+   "visitante_info": {
+    "nome": "Brentford",
+    "posicao": 5,
+    "pontos": 25,
+    "jogos": 15,
+    "forma": "VVEEV",
+    "forma_lado": "EEDVV",
+    "pontos_ultimos5": 11,
+    "momento": 0.53,
+    "jogos_lado": 7,
+    "gols_pro": 1.71,
+    "gols_contra": 1.14,
+    "escanteios_pro": 3.6,
+    "escanteios_contra": 4.9,
+    "cartoes": 2.3,
+    "chutes_no_gol": 3.6,
+    "gols_1t": 1.71,
+    "over25_pct": 43,
+    "btts_pct": 57,
+    "sem_sofrer_pct": 29
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2025-05-10",
+     "mandante": "Ipswich",
+     "visitante": "Brentford",
+     "placar": "0 x 1",
+     "escanteios": 11,
+     "cartoes": 6
+    },
+    {
+     "data": "2024-10-26",
+     "mandante": "Brentford",
+     "visitante": "Ipswich",
+     "placar": "4 x 3",
+     "escanteios": 10,
+     "cartoes": 2
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "esc_total|over|6.5",
+     "mercado": "Mais de 6,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.652,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.53,
+     "odd_minima": 1.53,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 14,
+      "times": 0.786,
+      "liga": 0.84
+     },
+     "confianca": "alta",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.84,
+     "motivos": [
+      "Bateu em 11 dos 14 últimos jogos (Ipswich em casa e Brentford fora) e em 84% dos últimos jogos da liga",
+      "Escanteios esperados: 7,8 no jogo (3,5 do mandante, 4,3 do visitante); média da liga 9,7",
+      "Ipswich em casa: 2,9 a favor e 5,1 contra",
+      "Brentford fora: 3,6 a favor e 4,9 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "familia": "gols",
+     "prob": 0.618,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.62,
+     "odd_minima": 1.62,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 14,
+      "times": 0.714,
+      "liga": 0.68
+     },
+     "confianca": "média",
+     "pontuacao": 0.592,
+     "acerto_teste": 0.592,
+     "frequencia_liga": 0.68,
+     "motivos": [
+      "Bateu em 10 dos 14 últimos jogos (Ipswich em casa e Brentford fora) e em 68% dos últimos jogos da liga",
+      "Gols esperados: 1,2 x 1,7",
+      "Ipswich em casa: 1,1 gols pró e 1,7 contra por jogo",
+      "Brentford fora: 1,7 gols pró e 1,1 contra por jogo",
+      "Mais de 2,5 gols em 71% dos jogos do mandante em casa e 43% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
+      "Ipswich teve mais de 2,5 gols em 71% dos jogos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Ipswich vem de 3 derrotas seguidas"
+   ],
+   "dados_suficientes": true
+  },
+  {
+   "id": "E1-2026-12-26-QPR-Bristol_City",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "pais": "Inglaterra",
+   "data": "2026-12-26",
+   "hora": "12:00",
+   "mandante": "QPR",
+   "visitante": "Bristol City",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.84,
+    "gols_visitante": 1.07,
+    "prob": {
+     "casa": 0.554,
+     "empate": 0.227,
+     "fora": 0.219,
+     "over15": 0.788,
+     "over25": 0.557,
+     "over35": 0.334,
+     "btts": 0.554
+    },
+    "gols_1t_esperados": 1.36,
+    "prob_1t": {
+     "over05": 0.743,
+     "over15": 0.394
+    },
+    "escanteios_esperados": 10.7,
+    "escanteios_mandante": 7.0,
+    "escanteios_visitante": 3.7,
+    "prob_escanteios": {
+     "over85": 0.74,
+     "over95": 0.625,
+     "over105": 0.503
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.826,
+     "visitante_over35": 0.506
+    },
+    "cartoes_esperados": 2.7,
+    "cartoes_mandante": 1.3,
+    "cartoes_visitante": 1.4,
+    "prob_cartoes": {
+     "over35": 0.277,
+     "over45": 0.131,
+     "over55": 0.053
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.368,
+     "visitante_over15": 0.399
+    },
+    "chutes_esperados": 8.2,
+    "chutes_mandante": 4.5,
+    "chutes_visitante": 3.7,
+    "prob_chutes": {
+     "over65": 0.713,
+     "over75": 0.578,
+     "over85": 0.439,
+     "over95": 0.311
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.663,
+     "visitante_over35": 0.504
+    }
+   },
+   "mandante_info": {
+    "nome": "QPR",
+    "posicao": 9,
+    "pontos": 32,
+    "jogos": 21,
+    "forma": "EEDDV",
+    "forma_lado": "EVEDV",
+    "pontos_ultimos5": 5,
+    "momento": -0.52,
+    "jogos_lado": 11,
+    "gols_pro": 1.82,
+    "gols_contra": 1.0,
+    "escanteios_pro": 6.8,
+    "escanteios_contra": 3.6,
+    "cartoes": 1.5,
+    "chutes_no_gol": 5.2,
+    "gols_1t": 1.64,
+    "over25_pct": 55,
+    "btts_pct": 64,
+    "sem_sofrer_pct": 18
+   },
+   "visitante_info": {
+    "nome": "Bristol City",
+    "posicao": 20,
+    "pontos": 19,
+    "jogos": 21,
+    "forma": "EDDDD",
+    "forma_lado": "VDDDD",
+    "pontos_ultimos5": 1,
+    "momento": -0.7,
+    "jogos_lado": 11,
+    "gols_pro": 1.09,
+    "gols_contra": 1.73,
+    "escanteios_pro": 4.4,
+    "escanteios_contra": 6.3,
+    "cartoes": 1.1,
+    "chutes_no_gol": 4.1,
+    "gols_1t": 0.91,
+    "over25_pct": 55,
+    "btts_pct": 55,
+    "sem_sofrer_pct": 9
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-04-11",
+     "mandante": "QPR",
+     "visitante": "Bristol City",
+     "placar": "0 x 0",
+     "escanteios": 9,
+     "cartoes": 6
+    },
+    {
+     "data": "2025-10-04",
+     "mandante": "Bristol City",
+     "visitante": "QPR",
+     "placar": "1 x 2",
+     "escanteios": 5,
+     "cartoes": 6
+    },
+    {
+     "data": "2025-04-12",
+     "mandante": "QPR",
+     "visitante": "Bristol City",
+     "placar": "1 x 1",
+     "escanteios": 9,
+     "cartoes": 3
+    },
+    {
+     "data": "2024-12-14",
+     "mandante": "Bristol City",
+     "visitante": "QPR",
+     "placar": "1 x 1",
+     "escanteios": 13,
+     "cartoes": 3
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|under|4.5",
+     "mercado": "Visitante: menos de 4,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.679,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.47,
+     "odd_minima": 1.47,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.667
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.663,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (QPR em casa e Bristol City fora) e em 67% dos últimos jogos da liga",
+      "Chutes no gol esperados: 8,2 no jogo (4,5 do mandante, 3,7 do visitante)",
+      "Chutes no gol por jogo: QPR em casa 5,2, Bristol City fora 4,1"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "res|1x",
+     "mercado": "Dupla chance: mandante ou empate",
+     "familia": "resultado",
+     "prob": 0.616,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.62,
+     "odd_minima": 1.62,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 14,
+      "times_n": 16,
+      "times": 0.875,
+      "liga": 0.7
+     },
+     "confianca": "alta",
+     "pontuacao": 0.485,
+     "acerto_teste": 0.485,
+     "frequencia_liga": 0.706,
+     "motivos": [
+      "Bateu em 14 dos 16 últimos jogos (QPR em casa e Bristol City fora) e em 70% dos últimos jogos da liga",
+      "Gols esperados: 1,8 x 1,1",
+      "Tabela: QPR 9º (32 pts), Bristol City 20º (19 pts)",
+      "Últimos 5: QPR EEDDV, Bristol City EDDDD"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Bristol City vem de 4 derrotas seguidas"
+   ],
    "dados_suficientes": true
   },
   {
@@ -11841,218 +12119,6 @@
     }
    ],
    "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2026-12-26-QPR-Bristol_City",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2026-12-26",
-   "hora": "12:00",
-   "mandante": "QPR",
-   "visitante": "Bristol City",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.84,
-    "gols_visitante": 1.07,
-    "prob": {
-     "casa": 0.554,
-     "empate": 0.227,
-     "fora": 0.219,
-     "over15": 0.788,
-     "over25": 0.557,
-     "over35": 0.334,
-     "btts": 0.554
-    },
-    "gols_1t_esperados": 1.36,
-    "prob_1t": {
-     "over05": 0.743,
-     "over15": 0.394
-    },
-    "escanteios_esperados": 10.7,
-    "escanteios_mandante": 7.0,
-    "escanteios_visitante": 3.7,
-    "prob_escanteios": {
-     "over85": 0.74,
-     "over95": 0.625,
-     "over105": 0.503
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.826,
-     "visitante_over35": 0.506
-    },
-    "cartoes_esperados": 2.7,
-    "cartoes_mandante": 1.3,
-    "cartoes_visitante": 1.4,
-    "prob_cartoes": {
-     "over35": 0.277,
-     "over45": 0.131,
-     "over55": 0.053
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.368,
-     "visitante_over15": 0.399
-    },
-    "chutes_esperados": 8.2,
-    "chutes_mandante": 4.5,
-    "chutes_visitante": 3.7,
-    "prob_chutes": {
-     "over65": 0.713,
-     "over75": 0.578,
-     "over85": 0.439,
-     "over95": 0.311
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.663,
-     "visitante_over35": 0.504
-    }
-   },
-   "mandante_info": {
-    "nome": "QPR",
-    "posicao": 9,
-    "pontos": 32,
-    "jogos": 21,
-    "forma": "EEDDV",
-    "forma_lado": "EVEDV",
-    "pontos_ultimos5": 5,
-    "momento": -0.52,
-    "jogos_lado": 11,
-    "gols_pro": 1.82,
-    "gols_contra": 1.0,
-    "escanteios_pro": 6.8,
-    "escanteios_contra": 3.6,
-    "cartoes": 1.5,
-    "chutes_no_gol": 5.2,
-    "gols_1t": 1.64,
-    "over25_pct": 55,
-    "btts_pct": 64,
-    "sem_sofrer_pct": 18
-   },
-   "visitante_info": {
-    "nome": "Bristol City",
-    "posicao": 20,
-    "pontos": 19,
-    "jogos": 21,
-    "forma": "EDDDD",
-    "forma_lado": "VDDDD",
-    "pontos_ultimos5": 1,
-    "momento": -0.7,
-    "jogos_lado": 11,
-    "gols_pro": 1.09,
-    "gols_contra": 1.73,
-    "escanteios_pro": 4.4,
-    "escanteios_contra": 6.3,
-    "cartoes": 1.1,
-    "chutes_no_gol": 4.1,
-    "gols_1t": 0.91,
-    "over25_pct": 55,
-    "btts_pct": 55,
-    "sem_sofrer_pct": 9
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2026-04-11",
-     "mandante": "QPR",
-     "visitante": "Bristol City",
-     "placar": "0 x 0",
-     "escanteios": 9,
-     "cartoes": 6
-    },
-    {
-     "data": "2025-10-04",
-     "mandante": "Bristol City",
-     "visitante": "QPR",
-     "placar": "1 x 2",
-     "escanteios": 5,
-     "cartoes": 6
-    },
-    {
-     "data": "2025-04-12",
-     "mandante": "QPR",
-     "visitante": "Bristol City",
-     "placar": "1 x 1",
-     "escanteios": 9,
-     "cartoes": 3
-    },
-    {
-     "data": "2024-12-14",
-     "mandante": "Bristol City",
-     "visitante": "QPR",
-     "placar": "1 x 1",
-     "escanteios": 13,
-     "cartoes": 3
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "chutes_fora|under|4.5",
-     "mercado": "Visitante: menos de 4,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.679,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.47,
-     "odd_minima": 1.47,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.667
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.663,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (QPR em casa e Bristol City fora) e em 67% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,2 no jogo (4,5 do mandante, 3,7 do visitante)",
-      "Chutes no gol por jogo: QPR em casa 5,2, Bristol City fora 4,1"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "res|1x",
-     "mercado": "Dupla chance: mandante ou empate",
-     "familia": "resultado",
-     "prob": 0.616,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.62,
-     "odd_minima": 1.62,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 14,
-      "times_n": 16,
-      "times": 0.875,
-      "liga": 0.7
-     },
-     "confianca": "alta",
-     "pontuacao": 0.485,
-     "acerto_teste": 0.485,
-     "frequencia_liga": 0.706,
-     "motivos": [
-      "Bateu em 14 dos 16 últimos jogos (QPR em casa e Bristol City fora) e em 70% dos últimos jogos da liga",
-      "Gols esperados: 1,8 x 1,1",
-      "Tabela: QPR 9º (32 pts), Bristol City 20º (19 pts)",
-      "Últimos 5: QPR EEDDV, Bristol City EDDDD"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Bristol City vem de 4 derrotas seguidas"
-   ],
    "dados_suficientes": true
   },
   {
@@ -14140,26 +14206,26 @@
  "historico": {
   "inicio": "2026-12-14",
   "publicadas": 371,
-  "fechadas": 68,
-  "pendentes": 303,
-  "greens": 40,
-  "reds": 28,
-  "taxa": 0.588,
+  "fechadas": 70,
+  "pendentes": 301,
+  "greens": 41,
+  "reds": 29,
+  "taxa": 0.586,
   "com_odd": 3,
   "lucro_unidades": 1.93,
   "roi": 0.643,
   "por_mercado": [
    {
     "mercado": "Mais de 1,5 gols",
-    "dicas": 10,
-    "greens": 10,
+    "dicas": 11,
+    "greens": 11,
     "taxa": 1.0
    },
    {
     "mercado": "Menos de 3,5 gols",
-    "dicas": 7,
+    "dicas": 8,
     "greens": 3,
-    "taxa": 0.429
+    "taxa": 0.375
    },
    {
     "mercado": "Mais de 0,5 gols no 1º tempo",
@@ -14599,32 +14665,6 @@
     "data": "2026-12-26",
     "hora": "12:00",
     "liga_nome": "Premier League",
-    "mandante": "Ipswich",
-    "visitante": "Brentford",
-    "mercado": "Mais de 6,5 escanteios",
-    "prob": 0.652,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Premier League",
-    "mandante": "Ipswich",
-    "visitante": "Brentford",
-    "mercado": "Menos de 3,5 gols",
-    "prob": 0.618,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Premier League",
     "mandante": "Tottenham",
     "visitante": "Bournemouth",
     "mercado": "Mais de 2,5 cartões",
@@ -14709,6 +14749,58 @@
     "prob": 0.573,
     "odd": null,
     "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Premier League",
+    "mandante": "Ipswich",
+    "visitante": "Brentford",
+    "mercado": "Mais de 6,5 escanteios",
+    "prob": 0.652,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Premier League",
+    "mandante": "Ipswich",
+    "visitante": "Brentford",
+    "mercado": "Menos de 3,5 gols",
+    "prob": 0.618,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Championship",
+    "mandante": "QPR",
+    "visitante": "Bristol City",
+    "mercado": "Visitante: menos de 4,5 chutes no gol",
+    "prob": 0.679,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Championship",
+    "mandante": "QPR",
+    "visitante": "Bristol City",
+    "mercado": "Dupla chance: mandante ou empate",
+    "prob": 0.616,
+    "odd": null,
+    "confianca": "alta",
     "resultado": null,
     "placar": null
    },
@@ -14950,32 +15042,6 @@
     "data": "2026-12-26",
     "hora": "12:00",
     "liga_nome": "Championship",
-    "mandante": "QPR",
-    "visitante": "Bristol City",
-    "mercado": "Visitante: menos de 4,5 chutes no gol",
-    "prob": 0.679,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Championship",
-    "mandante": "QPR",
-    "visitante": "Bristol City",
-    "mercado": "Dupla chance: mandante ou empate",
-    "prob": 0.616,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Championship",
     "mandante": "Charlton",
     "visitante": "Southampton",
     "mercado": "Visitante: menos de 6,5 escanteios",
@@ -15144,6 +15210,508 @@
   ]
  },
  "resultados": [
+  {
+   "id": "SP1-2026-12-20-Celta-Ath_Madrid",
+   "liga": "SP1",
+   "liga_nome": "La Liga",
+   "data": "2026-12-20",
+   "hora": "12:15",
+   "mandante": "Celta",
+   "visitante": "Ath Madrid",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_total|over|6.5",
+     "mercado": "Mais de 6,5 escanteios",
+     "prob": 0.674,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.672,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|over|2.5",
+     "mercado": "Mais de 2,5 cartões",
+     "prob": 0.668,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|7.5",
+     "mercado": "Mais de 7,5 chutes no gol",
+     "prob": 0.667,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_casa|over|2.5",
+     "mercado": "Mandante: mais de 2,5 escanteios",
+     "prob": 0.613,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 chutes no gol",
+     "prob": 0.584,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "D1-2026-12-20-Freiburg-Stuttgart",
+   "liga": "D1",
+   "liga_nome": "Bundesliga",
+   "data": "2026-12-20",
+   "hora": "11:30",
+   "mandante": "Freiburg",
+   "visitante": "Stuttgart",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "card_total|over|2.5",
+     "mercado": "Mais de 2,5 cartões",
+     "prob": 0.648,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 escanteios",
+     "prob": 0.588,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "E0-2026-12-20-Brighton-Ipswich",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-20",
+   "hora": "11:00",
+   "mandante": "Brighton",
+   "visitante": "Ipswich",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "gols_total|under|4.5",
+     "mercado": "Menos de 4,5 gols",
+     "prob": 0.67,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|under|7.5",
+     "mercado": "Mandante: menos de 7,5 chutes no gol",
+     "prob": 0.656,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|under|5.5",
+     "mercado": "Menos de 5,5 cartões",
+     "prob": 0.609,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "E0-2026-12-20-Nott'm_Forest-Everton",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-20",
+   "hora": "11:00",
+   "mandante": "Nott'm Forest",
+   "visitante": "Everton",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "chutes_total|over|5.5",
+     "mercado": "Mais de 5,5 chutes no gol",
+     "prob": 0.624,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "E0-2026-12-20-Sunderland-Crystal_Palace",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-20",
+   "hora": "11:00",
+   "mandante": "Sunderland",
+   "visitante": "Crystal Palace",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_fora|over|1.5",
+     "mercado": "Visitante: mais de 1,5 escanteios",
+     "prob": 0.692,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|6.5",
+     "mercado": "Mais de 6,5 chutes no gol",
+     "prob": 0.673,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_fora|over|1.5",
+     "mercado": "Visitante: mais de 1,5 cartões",
+     "prob": 0.66,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.659,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 chutes no gol",
+     "prob": 0.644,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "I1-2026-12-20-Torino-Cagliari",
+   "liga": "I1",
+   "liga_nome": "Serie A",
+   "data": "2026-12-20",
+   "hora": "11:00",
+   "mandante": "Torino",
+   "visitante": "Cagliari",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 chutes no gol",
+     "prob": 0.658,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.622,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "I1-2026-12-20-Venezia-Monza",
+   "liga": "I1",
+   "liga_nome": "Serie A",
+   "data": "2026-12-20",
+   "hora": "11:00",
+   "mandante": "Venezia",
+   "visitante": "Monza",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_total|over|6.5",
+     "mercado": "Mais de 6,5 escanteios",
+     "prob": 0.7,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|under|11.5",
+     "mercado": "Menos de 11,5 chutes no gol",
+     "prob": 0.664,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|under|4.5",
+     "mercado": "Menos de 4,5 cartões",
+     "prob": 0.586,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 chutes no gol",
+     "prob": 0.582,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "N1-2026-12-20-Cambuur-Groningen",
+   "liga": "N1",
+   "liga_nome": "Eredivisie",
+   "data": "2026-12-20",
+   "hora": "10:30",
+   "mandante": "Cambuur",
+   "visitante": "Groningen",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|under|7.5",
+     "mercado": "Visitante: menos de 7,5 chutes no gol",
+     "prob": 0.699,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "btts|sim",
+     "mercado": "Ambas marcam: Sim",
+     "prob": 0.674,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|under|12.5",
+     "mercado": "Menos de 12,5 chutes no gol",
+     "prob": 0.66,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "prob": 0.559,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "N1-2026-12-20-Feyenoord-Twente",
+   "liga": "N1",
+   "liga_nome": "Eredivisie",
+   "data": "2026-12-20",
+   "hora": "10:30",
+   "mandante": "Feyenoord",
+   "visitante": "Twente",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_total|over|8.5",
+     "mercado": "Mais de 8,5 escanteios",
+     "prob": 0.69,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|8.5",
+     "mercado": "Mais de 8,5 chutes no gol",
+     "prob": 0.652,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "SP1-2026-12-20-Vallecano-Malaga",
+   "liga": "SP1",
+   "liga_nome": "La Liga",
+   "data": "2026-12-20",
+   "hora": "10:00",
+   "mandante": "Vallecano",
+   "visitante": "Malaga",
+   "placar": "3 x 2",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     1
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.677,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": "green",
+     "real": "5 gols"
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "I1-2026-12-20-Fiorentina-Bologna",
+   "liga": "I1",
+   "liga_nome": "Serie A",
+   "data": "2026-12-20",
+   "hora": "08:30",
+   "mandante": "Fiorentina",
+   "visitante": "Bologna",
+   "placar": "1 x 3",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     0
+    ]
+   },
+   "dicas": [
+    {
+     "mercado_id": "card_total|over|2.5",
+     "mercado": "Mais de 2,5 cartões",
+     "prob": 0.664,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "prob": 0.623,
+     "odd": null,
+     "confianca": "média",
+     "resultado": "red",
+     "real": "4 gols"
+    },
+    {
+     "mercado_id": "esc_total|under|11.5",
+     "mercado": "Menos de 11,5 escanteios",
+     "prob": 0.612,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_casa|over|3.5",
+     "mercado": "Mandante: mais de 3,5 chutes no gol",
+     "prob": 0.609,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 escanteios",
+     "prob": 0.588,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "encerrado"
+  },
+  {
+   "id": "N1-2026-12-20-Nijmegen-Den_Haag",
+   "liga": "N1",
+   "liga_nome": "Eredivisie",
+   "data": "2026-12-20",
+   "hora": "08:15",
+   "mandante": "Nijmegen",
+   "visitante": "Den Haag",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "card_total|under|4.5",
+     "mercado": "Menos de 4,5 cartões",
+     "prob": 0.656,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "aguardando resultado"
+  },
   {
    "id": "P1-2026-12-19-Arouca-Casa_Pia",
    "liga": "P1",
@@ -17713,46 +18281,46 @@
   "data": "2026-12-20",
   "itens": [
    {
-    "jogo_id": "N1-2026-12-20-Nijmegen-Den_Haag",
-    "mercado_id": "card_total|under|4.5",
-    "mandante": "Nijmegen",
-    "visitante": "Den Haag",
+    "jogo_id": "P1-2026-12-20-Nacional-Moreirense",
+    "mercado_id": "card_total|over|3.5",
+    "mandante": "Nacional",
+    "visitante": "Moreirense",
+    "liga_nome": "Primeira Liga",
+    "data": "2026-12-20",
+    "hora": "12:30",
+    "mercado": "Mais de 3,5 cartões",
+    "prob": 0.655,
+    "odd": null,
+    "odd_justa": 1.53
+   },
+   {
+    "jogo_id": "SP1-2026-12-20-Getafe-Levante",
+    "mercado_id": "card_total|over|3.5",
+    "mandante": "Getafe",
+    "visitante": "Levante",
+    "liga_nome": "La Liga",
+    "data": "2026-12-20",
+    "hora": "14:30",
+    "mercado": "Mais de 3,5 cartões",
+    "prob": 0.667,
+    "odd": null,
+    "odd_justa": 1.5
+   },
+   {
+    "jogo_id": "N1-2026-12-20-PSV_Eindhoven-Zwolle",
+    "mercado_id": "card_total|over|1.5",
+    "mandante": "PSV Eindhoven",
+    "visitante": "Zwolle",
     "liga_nome": "Eredivisie",
     "data": "2026-12-20",
-    "hora": "08:15",
-    "mercado": "Menos de 4,5 cartões",
-    "prob": 0.656,
+    "hora": "16:00",
+    "mercado": "Mais de 1,5 cartões",
+    "prob": 0.676,
     "odd": null,
-    "odd_justa": 1.52
-   },
-   {
-    "jogo_id": "I1-2026-12-20-Fiorentina-Bologna",
-    "mercado_id": "card_total|over|2.5",
-    "mandante": "Fiorentina",
-    "visitante": "Bologna",
-    "liga_nome": "Serie A",
-    "data": "2026-12-20",
-    "hora": "08:30",
-    "mercado": "Mais de 2,5 cartões",
-    "prob": 0.664,
-    "odd": null,
-    "odd_justa": 1.51
-   },
-   {
-    "jogo_id": "E0-2026-12-20-Brighton-Ipswich",
-    "mercado_id": "card_total|under|5.5",
-    "mandante": "Brighton",
-    "visitante": "Ipswich",
-    "liga_nome": "Premier League",
-    "data": "2026-12-20",
-    "hora": "11:00",
-    "mercado": "Menos de 5,5 cartões",
-    "prob": 0.609,
-    "odd": null,
-    "odd_justa": 1.64
+    "odd_justa": 1.48
    }
   ],
-  "prob": 0.265,
-  "odd_justa": 3.76
+  "prob": 0.295,
+  "odd_justa": 3.4
  }
 }
