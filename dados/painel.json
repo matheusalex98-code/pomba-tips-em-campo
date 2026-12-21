@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T18:19-03:00",
+ "gerado_em": "2026-12-21T19:38-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -9723,8 +9723,13 @@
    "hora": "17:00",
    "mandante": "Chelsea",
    "visitante": "Aston Villa",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "0 x 2",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     2
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "esc_total|under|11.5",
@@ -9754,7 +9759,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "SP1-2026-12-21-Ath_Bilbao-Betis",
@@ -9764,8 +9769,13 @@
    "hora": "17:00",
    "mandante": "Ath Bilbao",
    "visitante": "Betis",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "2 x 1",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     1
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "esc_casa|under|8.5",
@@ -9795,7 +9805,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "P1-2026-12-21-Rio_Ave-Benfica",
