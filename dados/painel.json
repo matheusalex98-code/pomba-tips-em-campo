@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T15:56-03:00",
+ "gerado_em": "2026-12-21T18:19-03:00",
  "dados_ate": "2026-12-14",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -8652,11 +8652,11 @@
  "historico": {
   "inicio": "2026-12-14",
   "publicadas": 383,
-  "fechadas": 81,
-  "pendentes": 302,
+  "fechadas": 82,
+  "pendentes": 301,
   "greens": 48,
-  "reds": 33,
-  "taxa": 0.593,
+  "reds": 34,
+  "taxa": 0.585,
   "com_odd": 3,
   "lucro_unidades": 1.93,
   "roi": 0.643,
@@ -8675,9 +8675,9 @@
    },
    {
     "mercado": "Menos de 4,5 gols",
-    "dicas": 7,
+    "dicas": 8,
     "greens": 4,
-    "taxa": 0.571
+    "taxa": 0.5
    },
    {
     "mercado": "Ambas marcam: Sim",
@@ -9657,6 +9657,147 @@
  },
  "resultados": [
   {
+   "id": "P1-2026-12-21-Famalicao-Porto",
+   "liga": "P1",
+   "liga_nome": "Primeira Liga",
+   "data": "2026-12-21",
+   "hora": "17:45",
+   "mandante": "Famalicao",
+   "visitante": "Porto",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "prob": 0.684,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "prob": 0.681,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_casa|over|3.5",
+     "mercado": "Mandante: mais de 3,5 escanteios",
+     "prob": 0.668,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_fora|over|1.5",
+     "mercado": "Visitante: mais de 1,5 cartões",
+     "prob": 0.635,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|over|6.5",
+     "mercado": "Mais de 6,5 chutes no gol",
+     "prob": 0.62,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "E0-2026-12-21-Chelsea-Aston_Villa",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-21",
+   "hora": "17:00",
+   "mandante": "Chelsea",
+   "visitante": "Aston Villa",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_total|under|11.5",
+     "mercado": "Menos de 11,5 escanteios",
+     "prob": 0.668,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_total|under|7.5",
+     "mercado": "Menos de 7,5 cartões",
+     "prob": 0.637,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_casa|under|2.5",
+     "mercado": "Mandante: menos de 2,5 cartões",
+     "prob": 0.575,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
+   "id": "SP1-2026-12-21-Ath_Bilbao-Betis",
+   "liga": "SP1",
+   "liga_nome": "La Liga",
+   "data": "2026-12-21",
+   "hora": "17:00",
+   "mandante": "Ath Bilbao",
+   "visitante": "Betis",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_casa|under|8.5",
+     "mercado": "Mandante: menos de 8,5 escanteios",
+     "prob": 0.697,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|under|12.5",
+     "mercado": "Menos de 12,5 escanteios",
+     "prob": 0.647,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "chutes_total|under|10.5",
+     "mercado": "Menos de 10,5 chutes no gol",
+     "prob": 0.64,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
    "id": "P1-2026-12-21-Rio_Ave-Benfica",
    "liga": "P1",
    "liga_nome": "Primeira Liga",
@@ -9664,8 +9805,13 @@
    "hora": "15:45",
    "mandante": "Rio Ave",
    "visitante": "Benfica",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "2 x 5",
+   "estatisticas": {
+    "intervalo": [
+     1,
+     2
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "chutes_fora|under|7.5",
@@ -9700,11 +9846,11 @@
      "prob": 0.614,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "red",
+     "real": "7 gols"
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "P1-2026-12-20-Santa_Clara-Guimaraes",
@@ -13487,49 +13633,49 @@
   }
  ],
  "bilhete_do_dia": {
-  "data": "2026-12-21",
+  "data": "2026-12-22",
   "itens": [
    {
-    "jogo_id": "E0-2026-12-21-Chelsea-Aston_Villa",
-    "mercado_id": "card_total|under|7.5",
-    "mandante": "Chelsea",
-    "visitante": "Aston Villa",
-    "liga_nome": "Premier League",
-    "data": "2026-12-21",
-    "hora": "17:00",
-    "mercado": "Menos de 7,5 cartões",
-    "prob": 0.637,
+    "jogo_id": "E1-2026-12-26-Lincoln-West_Brom",
+    "mercado_id": "gols_1t|under|1.5",
+    "mandante": "Lincoln",
+    "visitante": "West Brom",
+    "liga_nome": "Championship",
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "prob": 0.662,
     "odd": null,
-    "odd_justa": 1.57
+    "odd_justa": 1.51
    },
    {
-    "jogo_id": "P1-2026-12-21-Famalicao-Porto",
-    "mercado_id": "card_fora|over|1.5",
-    "mandante": "Famalicao",
-    "visitante": "Porto",
+    "jogo_id": "E1-2026-12-26-Wolves-Swansea",
+    "mercado_id": "gols_1t|under|1.5",
+    "mandante": "Wolves",
+    "visitante": "Swansea",
+    "liga_nome": "Championship",
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "prob": 0.624,
+    "odd": null,
+    "odd_justa": 1.6
+   },
+   {
+    "jogo_id": "P1-2026-12-22-Sp_Braga-Academico_Viseu",
+    "mercado_id": "card_total|under|6.5",
+    "mandante": "Sp Braga",
+    "visitante": "Academico Viseu",
     "liga_nome": "Primeira Liga",
-    "data": "2026-12-21",
-    "hora": "17:45",
-    "mercado": "Visitante: mais de 1,5 cartões",
-    "prob": 0.635,
+    "data": "2026-12-22",
+    "hora": "15:45",
+    "mercado": "Menos de 6,5 cartões",
+    "prob": 0.612,
     "odd": null,
-    "odd_justa": 1.57
-   },
-   {
-    "jogo_id": "SP1-2026-12-21-Ath_Bilbao-Betis",
-    "mercado_id": "esc_casa|under|8.5",
-    "mandante": "Ath Bilbao",
-    "visitante": "Betis",
-    "liga_nome": "La Liga",
-    "data": "2026-12-21",
-    "hora": "17:00",
-    "mercado": "Mandante: menos de 8,5 escanteios",
-    "prob": 0.697,
-    "odd": null,
-    "odd_justa": 1.43
+    "odd_justa": 1.64
    }
   ],
-  "prob": 0.282,
-  "odd_justa": 3.52
+  "prob": 0.253,
+  "odd_justa": 3.96
  }
 }
