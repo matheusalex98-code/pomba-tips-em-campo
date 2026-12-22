@@ -1,5 +1,24 @@
 [
  {
+  "chave": "E0-2026-12-27-Crystal_Palace-Arsenal|gols_1t|under|1.5",
+  "jogo_id": "E0-2026-12-27-Crystal_Palace-Arsenal",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-27",
+  "hora": "16:00",
+  "mandante": "Crystal Palace",
+  "visitante": "Arsenal",
+  "mercado_id": "gols_1t|under|1.5",
+  "mercado": "Menos de 1,5 gols no 1º tempo",
+  "prob": 0.648,
+  "odd": null,
+  "odd_minima": 1.54,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
   "chave": "E0-2026-12-27-Crystal_Palace-Arsenal|card_total|under|5.5",
   "jogo_id": "E0-2026-12-27-Crystal_Palace-Arsenal",
   "liga": "E0",
@@ -10,11 +29,11 @@
   "visitante": "Arsenal",
   "mercado_id": "card_total|under|5.5",
   "mercado": "Menos de 5,5 cartões",
-  "prob": 0.623,
+  "prob": 0.625,
   "odd": null,
-  "odd_minima": 1.61,
+  "odd_minima": 1.6,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -29,11 +48,11 @@
   "visitante": "Arsenal",
   "mercado_id": "chutes_casa|over|2.5",
   "mercado": "Mandante: mais de 2,5 chutes no gol",
-  "prob": 0.606,
+  "prob": 0.605,
   "odd": null,
   "odd_minima": 1.65,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -48,11 +67,11 @@
   "visitante": "Arsenal",
   "mercado_id": "card_fora|over|1.5",
   "mercado": "Visitante: mais de 1,5 cartões",
-  "prob": 0.656,
+  "prob": 0.653,
   "odd": null,
-  "odd_minima": 1.52,
+  "odd_minima": 1.53,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -67,11 +86,11 @@
   "visitante": "Arsenal",
   "mercado_id": "esc_casa|over|3.5",
   "mercado": "Mandante: mais de 3,5 escanteios",
-  "prob": 0.6,
+  "prob": 0.597,
   "odd": null,
   "odd_minima": 1.67,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -86,11 +105,11 @@
   "visitante": "Arsenal",
   "mercado_id": "esc_total|over|7.5",
   "mercado": "Mais de 7,5 escanteios",
-  "prob": 0.697,
+  "prob": 0.698,
   "odd": null,
-  "odd_minima": 1.44,
+  "odd_minima": 1.43,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -105,11 +124,11 @@
   "visitante": "Arsenal",
   "mercado_id": "chutes_total|over|6.5",
   "mercado": "Mais de 6,5 chutes no gol",
-  "prob": 0.696,
+  "prob": 0.692,
   "odd": null,
   "odd_minima": 1.44,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -128,7 +147,7 @@
   "odd": null,
   "odd_minima": 1.54,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -143,11 +162,11 @@
   "visitante": "Nott'm Forest",
   "mercado_id": "esc_casa|over|3.5",
   "mercado": "Mandante: mais de 3,5 escanteios",
-  "prob": 0.695,
+  "prob": 0.692,
   "odd": null,
-  "odd_minima": 1.44,
+  "odd_minima": 1.45,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -162,11 +181,11 @@
   "visitante": "Nott'm Forest",
   "mercado_id": "esc_total|over|7.5",
   "mercado": "Mais de 7,5 escanteios",
-  "prob": 0.639,
+  "prob": 0.638,
   "odd": null,
-  "odd_minima": 1.56,
+  "odd_minima": 1.57,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -181,11 +200,30 @@
   "visitante": "Nott'm Forest",
   "mercado_id": "gols_total|under|4.5",
   "mercado": "Menos de 4,5 gols",
-  "prob": 0.585,
+  "prob": 0.587,
   "odd": null,
-  "odd_minima": 1.71,
+  "odd_minima": 1.7,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-27-Coventry-Chelsea|gols_1t|under|1.5",
+  "jogo_id": "E0-2026-12-27-Coventry-Chelsea",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-27",
+  "hora": "11:00",
+  "mandante": "Coventry",
+  "visitante": "Chelsea",
+  "mercado_id": "gols_1t|under|1.5",
+  "mercado": "Menos de 1,5 gols no 1º tempo",
+  "prob": 0.606,
+  "odd": null,
+  "odd_minima": 1.65,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -200,11 +238,11 @@
   "visitante": "Chelsea",
   "mercado_id": "chutes_fora|under|5.5",
   "mercado": "Visitante: menos de 5,5 chutes no gol",
-  "prob": 0.693,
+  "prob": 0.696,
   "odd": null,
   "odd_minima": 1.44,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -219,11 +257,30 @@
   "visitante": "Chelsea",
   "mercado_id": "esc_casa|over|3.5",
   "mercado": "Mandante: mais de 3,5 escanteios",
-  "prob": 0.632,
+  "prob": 0.629,
   "odd": null,
-  "odd_minima": 1.58,
+  "odd_minima": 1.59,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Newcastle-Man_City|gols_1t|under|1.5",
+  "jogo_id": "E0-2026-12-26-Newcastle-Man_City",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "17:00",
+  "mandante": "Newcastle",
+  "visitante": "Man City",
+  "mercado_id": "gols_1t|under|1.5",
+  "mercado": "Menos de 1,5 gols no 1º tempo",
+  "prob": 0.677,
+  "odd": null,
+  "odd_minima": 1.48,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -238,11 +295,11 @@
   "visitante": "Man City",
   "mercado_id": "card_total|under|7.5",
   "mercado": "Menos de 7,5 cartões",
-  "prob": 0.692,
+  "prob": 0.695,
   "odd": null,
-  "odd_minima": 1.45,
+  "odd_minima": 1.44,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -257,11 +314,11 @@
   "visitante": "Man City",
   "mercado_id": "chutes_casa|over|2.5",
   "mercado": "Mandante: mais de 2,5 chutes no gol",
-  "prob": 0.614,
+  "prob": 0.612,
   "odd": null,
   "odd_minima": 1.63,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -276,11 +333,11 @@
   "visitante": "Man City",
   "mercado_id": "card_fora|under|3.5",
   "mercado": "Visitante: menos de 3,5 cartões",
-  "prob": 0.692,
+  "prob": 0.697,
   "odd": null,
-  "odd_minima": 1.44,
+  "odd_minima": 1.43,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -299,7 +356,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -314,11 +371,11 @@
   "visitante": "Liverpool",
   "mercado_id": "chutes_casa|over|3.5",
   "mercado": "Mandante: mais de 3,5 chutes no gol",
-  "prob": 0.638,
+  "prob": 0.635,
   "odd": null,
-  "odd_minima": 1.57,
+  "odd_minima": 1.58,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -337,7 +394,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -352,11 +409,11 @@
   "visitante": "Liverpool",
   "mercado_id": "esc_fora|under|6.5",
   "mercado": "Visitante: menos de 6,5 escanteios",
-  "prob": 0.592,
+  "prob": 0.586,
   "odd": null,
-  "odd_minima": 1.69,
+  "odd_minima": 1.71,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -371,30 +428,11 @@
   "visitante": "Liverpool",
   "mercado_id": "esc_total|under|11.5",
   "mercado": "Menos de 11,5 escanteios",
-  "prob": 0.662,
+  "prob": 0.66,
   "odd": null,
-  "odd_minima": 1.51,
+  "odd_minima": 1.52,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Hull-Liverpool|chutes_total|under|11.5",
-  "jogo_id": "E0-2026-12-26-Hull-Liverpool",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "14:30",
-  "mandante": "Hull",
-  "visitante": "Liverpool",
-  "mercado_id": "chutes_total|under|11.5",
-  "mercado": "Menos de 11,5 chutes no gol",
-  "prob": 0.7,
-  "odd": null,
-  "odd_minima": 1.43,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -409,11 +447,296 @@
   "visitante": "Liverpool",
   "mercado_id": "gols_total|under|3.5",
   "mercado": "Menos de 3,5 gols",
-  "prob": 0.663,
+  "prob": 0.664,
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|gols_1t|under|1.5",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "gols_1t|under|1.5",
+  "mercado": "Menos de 1,5 gols no 1º tempo",
+  "prob": 0.691,
+  "odd": null,
+  "odd_minima": 1.45,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|card_total|over|2.5",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "card_total|over|2.5",
+  "mercado": "Mais de 2,5 cartões",
+  "prob": 0.693,
+  "odd": null,
+  "odd_minima": 1.44,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|chutes_fora|over|2.5",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "chutes_fora|over|2.5",
+  "mercado": "Visitante: mais de 2,5 chutes no gol",
+  "prob": 0.637,
+  "odd": null,
+  "odd_minima": 1.57,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|card_fora|over|1.5",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "card_fora|over|1.5",
+  "mercado": "Visitante: mais de 1,5 cartões",
+  "prob": 0.671,
+  "odd": null,
+  "odd_minima": 1.49,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|esc_casa|under|6.5",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "esc_casa|under|6.5",
+  "mercado": "Mandante: menos de 6,5 escanteios",
+  "prob": 0.603,
+  "odd": null,
+  "odd_minima": 1.66,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|esc_total|under|11.5",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "esc_total|under|11.5",
+  "mercado": "Menos de 11,5 escanteios",
+  "prob": 0.698,
+  "odd": null,
+  "odd_minima": 1.43,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|chutes_total|over|7.5",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "chutes_total|over|7.5",
+  "mercado": "Mais de 7,5 chutes no gol",
+  "prob": 0.583,
+  "odd": null,
+  "odd_minima": 1.72,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|gols_total|under|3.5",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "gols_total|under|3.5",
+  "mercado": "Menos de 3,5 gols",
+  "prob": 0.627,
+  "odd": null,
+  "odd_minima": 1.59,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Tottenham-Bournemouth|res|1x",
+  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.572,
+  "odd": null,
+  "odd_minima": 1.75,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Everton-Sunderland|card_fora|over|1.5",
+  "jogo_id": "E0-2026-12-26-Everton-Sunderland",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Everton",
+  "visitante": "Sunderland",
+  "mercado_id": "card_fora|over|1.5",
+  "mercado": "Visitante: mais de 1,5 cartões",
+  "prob": 0.611,
+  "odd": null,
+  "odd_minima": 1.64,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Everton-Sunderland|esc_fora|over|2.5",
+  "jogo_id": "E0-2026-12-26-Everton-Sunderland",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Everton",
+  "visitante": "Sunderland",
+  "mercado_id": "esc_fora|over|2.5",
+  "mercado": "Visitante: mais de 2,5 escanteios",
+  "prob": 0.652,
+  "odd": null,
+  "odd_minima": 1.53,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Everton-Sunderland|gols_total|under|3.5",
+  "jogo_id": "E0-2026-12-26-Everton-Sunderland",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Everton",
+  "visitante": "Sunderland",
+  "mercado_id": "gols_total|under|3.5",
+  "mercado": "Menos de 3,5 gols",
+  "prob": 0.632,
+  "odd": null,
+  "odd_minima": 1.58,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Everton-Sunderland|res|1x",
+  "jogo_id": "E0-2026-12-26-Everton-Sunderland",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Everton",
+  "visitante": "Sunderland",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.583,
+  "odd": null,
+  "odd_minima": 1.72,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Ipswich-Brentford|esc_total|over|6.5",
+  "jogo_id": "E0-2026-12-26-Ipswich-Brentford",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Ipswich",
+  "visitante": "Brentford",
+  "mercado_id": "esc_total|over|6.5",
+  "mercado": "Mais de 6,5 escanteios",
+  "prob": 0.654,
+  "odd": null,
+  "odd_minima": 1.53,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2026-12-26-Ipswich-Brentford|gols_total|under|3.5",
+  "jogo_id": "E0-2026-12-26-Ipswich-Brentford",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Ipswich",
+  "visitante": "Brentford",
+  "mercado_id": "gols_total|under|3.5",
+  "mercado": "Menos de 3,5 gols",
+  "prob": 0.619,
+  "odd": null,
+  "odd_minima": 1.62,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -428,11 +751,11 @@
   "visitante": "Brighton",
   "mercado_id": "card_total|over|2.5",
   "mercado": "Mais de 2,5 cartões",
-  "prob": 0.668,
+  "prob": 0.665,
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -451,7 +774,7 @@
   "odd": null,
   "odd_minima": 1.47,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -466,11 +789,11 @@
   "visitante": "Brighton",
   "mercado_id": "esc_total|over|7.5",
   "mercado": "Mais de 7,5 escanteios",
-  "prob": 0.667,
+  "prob": 0.666,
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -485,828 +808,11 @@
   "visitante": "Brighton",
   "mercado_id": "gols_total|under|3.5",
   "mercado": "Menos de 3,5 gols",
-  "prob": 0.621,
+  "prob": 0.622,
   "odd": null,
   "odd_minima": 1.61,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Everton-Sunderland|card_fora|over|1.5",
-  "jogo_id": "E0-2026-12-26-Everton-Sunderland",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Everton",
-  "visitante": "Sunderland",
-  "mercado_id": "card_fora|over|1.5",
-  "mercado": "Visitante: mais de 1,5 cartões",
-  "prob": 0.614,
-  "odd": null,
-  "odd_minima": 1.63,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Everton-Sunderland|esc_fora|over|2.5",
-  "jogo_id": "E0-2026-12-26-Everton-Sunderland",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Everton",
-  "visitante": "Sunderland",
-  "mercado_id": "esc_fora|over|2.5",
-  "mercado": "Visitante: mais de 2,5 escanteios",
-  "prob": 0.65,
-  "odd": null,
-  "odd_minima": 1.54,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Everton-Sunderland|gols_total|under|3.5",
-  "jogo_id": "E0-2026-12-26-Everton-Sunderland",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Everton",
-  "visitante": "Sunderland",
-  "mercado_id": "gols_total|under|3.5",
-  "mercado": "Menos de 3,5 gols",
-  "prob": 0.63,
-  "odd": null,
-  "odd_minima": 1.59,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Everton-Sunderland|res|1x",
-  "jogo_id": "E0-2026-12-26-Everton-Sunderland",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Everton",
-  "visitante": "Sunderland",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.584,
-  "odd": null,
-  "odd_minima": 1.71,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Ipswich-Brentford|esc_total|over|6.5",
-  "jogo_id": "E0-2026-12-26-Ipswich-Brentford",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Ipswich",
-  "visitante": "Brentford",
-  "mercado_id": "esc_total|over|6.5",
-  "mercado": "Mais de 6,5 escanteios",
-  "prob": 0.652,
-  "odd": null,
-  "odd_minima": 1.53,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Ipswich-Brentford|gols_total|under|3.5",
-  "jogo_id": "E0-2026-12-26-Ipswich-Brentford",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Ipswich",
-  "visitante": "Brentford",
-  "mercado_id": "gols_total|under|3.5",
-  "mercado": "Menos de 3,5 gols",
-  "prob": 0.618,
-  "odd": null,
-  "odd_minima": 1.62,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Tottenham-Bournemouth|card_total|over|2.5",
-  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Tottenham",
-  "visitante": "Bournemouth",
-  "mercado_id": "card_total|over|2.5",
-  "mercado": "Mais de 2,5 cartões",
-  "prob": 0.696,
-  "odd": null,
-  "odd_minima": 1.44,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Tottenham-Bournemouth|chutes_fora|over|2.5",
-  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Tottenham",
-  "visitante": "Bournemouth",
-  "mercado_id": "chutes_fora|over|2.5",
-  "mercado": "Visitante: mais de 2,5 chutes no gol",
-  "prob": 0.638,
-  "odd": null,
-  "odd_minima": 1.57,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Tottenham-Bournemouth|card_fora|over|1.5",
-  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Tottenham",
-  "visitante": "Bournemouth",
-  "mercado_id": "card_fora|over|1.5",
-  "mercado": "Visitante: mais de 1,5 cartões",
-  "prob": 0.675,
-  "odd": null,
-  "odd_minima": 1.48,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Tottenham-Bournemouth|esc_casa|under|6.5",
-  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Tottenham",
-  "visitante": "Bournemouth",
-  "mercado_id": "esc_casa|under|6.5",
-  "mercado": "Mandante: menos de 6,5 escanteios",
-  "prob": 0.598,
-  "odd": null,
-  "odd_minima": 1.67,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Tottenham-Bournemouth|esc_total|under|11.5",
-  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Tottenham",
-  "visitante": "Bournemouth",
-  "mercado_id": "esc_total|under|11.5",
-  "mercado": "Menos de 11,5 escanteios",
-  "prob": 0.696,
-  "odd": null,
-  "odd_minima": 1.44,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Tottenham-Bournemouth|gols_total|under|3.5",
-  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Tottenham",
-  "visitante": "Bournemouth",
-  "mercado_id": "gols_total|under|3.5",
-  "mercado": "Menos de 3,5 gols",
-  "prob": 0.625,
-  "odd": null,
-  "odd_minima": 1.6,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2026-12-26-Tottenham-Bournemouth|res|1x",
-  "jogo_id": "E0-2026-12-26-Tottenham-Bournemouth",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Tottenham",
-  "visitante": "Bournemouth",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.573,
-  "odd": null,
-  "odd_minima": 1.74,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-QPR-Bristol_City|chutes_fora|under|4.5",
-  "jogo_id": "E1-2026-12-26-QPR-Bristol_City",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "QPR",
-  "visitante": "Bristol City",
-  "mercado_id": "chutes_fora|under|4.5",
-  "mercado": "Visitante: menos de 4,5 chutes no gol",
-  "prob": 0.679,
-  "odd": null,
-  "odd_minima": 1.47,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-QPR-Bristol_City|res|1x",
-  "jogo_id": "E1-2026-12-26-QPR-Bristol_City",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "QPR",
-  "visitante": "Bristol City",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.616,
-  "odd": null,
-  "odd_minima": 1.62,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Portsmouth-Watford|chutes_fora|under|4.5",
-  "jogo_id": "E1-2026-12-26-Portsmouth-Watford",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Portsmouth",
-  "visitante": "Watford",
-  "mercado_id": "chutes_fora|under|4.5",
-  "mercado": "Visitante: menos de 4,5 chutes no gol",
-  "prob": 0.665,
-  "odd": null,
-  "odd_minima": 1.5,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Portsmouth-Watford|card_casa|under|2.5",
-  "jogo_id": "E1-2026-12-26-Portsmouth-Watford",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Portsmouth",
-  "visitante": "Watford",
-  "mercado_id": "card_casa|under|2.5",
-  "mercado": "Mandante: menos de 2,5 cartões",
-  "prob": 0.648,
-  "odd": null,
-  "odd_minima": 1.54,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Portsmouth-Watford|esc_casa|under|7.5",
-  "jogo_id": "E1-2026-12-26-Portsmouth-Watford",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Portsmouth",
-  "visitante": "Watford",
-  "mercado_id": "esc_casa|under|7.5",
-  "mercado": "Mandante: menos de 7,5 escanteios",
-  "prob": 0.674,
-  "odd": null,
-  "odd_minima": 1.48,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Portsmouth-Watford|res|1x",
-  "jogo_id": "E1-2026-12-26-Portsmouth-Watford",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Portsmouth",
-  "visitante": "Watford",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.586,
-  "odd": null,
-  "odd_minima": 1.71,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Cardiff-Millwall|chutes_fora|under|4.5",
-  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Cardiff",
-  "visitante": "Millwall",
-  "mercado_id": "chutes_fora|under|4.5",
-  "mercado": "Visitante: menos de 4,5 chutes no gol",
-  "prob": 0.623,
-  "odd": null,
-  "odd_minima": 1.6,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Cardiff-Millwall|card_casa|under|2.5",
-  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Cardiff",
-  "visitante": "Millwall",
-  "mercado_id": "card_casa|under|2.5",
-  "mercado": "Mandante: menos de 2,5 cartões",
-  "prob": 0.698,
-  "odd": null,
-  "odd_minima": 1.43,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Cardiff-Millwall|esc_fora|under|5.5",
-  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Cardiff",
-  "visitante": "Millwall",
-  "mercado_id": "esc_fora|under|5.5",
-  "mercado": "Visitante: menos de 5,5 escanteios",
-  "prob": 0.687,
-  "odd": null,
-  "odd_minima": 1.45,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Cardiff-Millwall|esc_total|under|12.5",
-  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Cardiff",
-  "visitante": "Millwall",
-  "mercado_id": "esc_total|under|12.5",
-  "mercado": "Menos de 12,5 escanteios",
-  "prob": 0.595,
-  "odd": null,
-  "odd_minima": 1.68,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Cardiff-Millwall|chutes_total|under|11.5",
-  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Cardiff",
-  "visitante": "Millwall",
-  "mercado_id": "chutes_total|under|11.5",
-  "mercado": "Menos de 11,5 chutes no gol",
-  "prob": 0.646,
-  "odd": null,
-  "odd_minima": 1.55,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Cardiff-Millwall|gols_total|under|4.5",
-  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Cardiff",
-  "visitante": "Millwall",
-  "mercado_id": "gols_total|under|4.5",
-  "mercado": "Menos de 4,5 gols",
-  "prob": 0.56,
-  "odd": null,
-  "odd_minima": 1.78,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Cardiff-Millwall|res|1x",
-  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Cardiff",
-  "visitante": "Millwall",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.6,
-  "odd": null,
-  "odd_minima": 1.67,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-West_Ham-Norwich|chutes_casa|under|6.5",
-  "jogo_id": "E1-2026-12-26-West_Ham-Norwich",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "West Ham",
-  "visitante": "Norwich",
-  "mercado_id": "chutes_casa|under|6.5",
-  "mercado": "Mandante: menos de 6,5 chutes no gol",
-  "prob": 0.669,
-  "odd": null,
-  "odd_minima": 1.5,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-West_Ham-Norwich|chutes_total|under|11.5",
-  "jogo_id": "E1-2026-12-26-West_Ham-Norwich",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "West Ham",
-  "visitante": "Norwich",
-  "mercado_id": "chutes_total|under|11.5",
-  "mercado": "Menos de 11,5 chutes no gol",
-  "prob": 0.679,
-  "odd": null,
-  "odd_minima": 1.47,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-West_Ham-Norwich|gols_total|under|4.5",
-  "jogo_id": "E1-2026-12-26-West_Ham-Norwich",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "West Ham",
-  "visitante": "Norwich",
-  "mercado_id": "gols_total|under|4.5",
-  "mercado": "Menos de 4,5 gols",
-  "prob": 0.69,
-  "odd": null,
-  "odd_minima": 1.45,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Preston-Derby|card_casa|under|2.5",
-  "jogo_id": "E1-2026-12-26-Preston-Derby",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Preston",
-  "visitante": "Derby",
-  "mercado_id": "card_casa|under|2.5",
-  "mercado": "Mandante: menos de 2,5 cartões",
-  "prob": 0.695,
-  "odd": null,
-  "odd_minima": 1.44,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Preston-Derby|esc_fora|under|5.5",
-  "jogo_id": "E1-2026-12-26-Preston-Derby",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Preston",
-  "visitante": "Derby",
-  "mercado_id": "esc_fora|under|5.5",
-  "mercado": "Visitante: menos de 5,5 escanteios",
-  "prob": 0.619,
-  "odd": null,
-  "odd_minima": 1.62,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Preston-Derby|chutes_total|over|6.5",
-  "jogo_id": "E1-2026-12-26-Preston-Derby",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Preston",
-  "visitante": "Derby",
-  "mercado_id": "chutes_total|over|6.5",
-  "mercado": "Mais de 6,5 chutes no gol",
-  "prob": 0.669,
-  "odd": null,
-  "odd_minima": 1.5,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Preston-Derby|gols_total|under|3.5",
-  "jogo_id": "E1-2026-12-26-Preston-Derby",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Preston",
-  "visitante": "Derby",
-  "mercado_id": "gols_total|under|3.5",
-  "mercado": "Menos de 3,5 gols",
-  "prob": 0.683,
-  "odd": null,
-  "odd_minima": 1.47,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Charlton-Southampton|esc_fora|under|6.5",
-  "jogo_id": "E1-2026-12-26-Charlton-Southampton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Charlton",
-  "visitante": "Southampton",
-  "mercado_id": "esc_fora|under|6.5",
-  "mercado": "Visitante: menos de 6,5 escanteios",
-  "prob": 0.619,
-  "odd": null,
-  "odd_minima": 1.61,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Charlton-Southampton|esc_total|under|12.5",
-  "jogo_id": "E1-2026-12-26-Charlton-Southampton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Charlton",
-  "visitante": "Southampton",
-  "mercado_id": "esc_total|under|12.5",
-  "mercado": "Menos de 12,5 escanteios",
-  "prob": 0.628,
-  "odd": null,
-  "odd_minima": 1.59,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Charlton-Southampton|gols_total|over|1.5",
-  "jogo_id": "E1-2026-12-26-Charlton-Southampton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Charlton",
-  "visitante": "Southampton",
-  "mercado_id": "gols_total|over|1.5",
-  "mercado": "Mais de 1,5 gols",
-  "prob": 0.663,
-  "odd": null,
-  "odd_minima": 1.51,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Charlton-Southampton|res|1x",
-  "jogo_id": "E1-2026-12-26-Charlton-Southampton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Charlton",
-  "visitante": "Southampton",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.59,
-  "odd": null,
-  "odd_minima": 1.7,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Stoke-Wrexham|card_total|over|2.5",
-  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Stoke",
-  "visitante": "Wrexham",
-  "mercado_id": "card_total|over|2.5",
-  "mercado": "Mais de 2,5 cartões",
-  "prob": 0.634,
-  "odd": null,
-  "odd_minima": 1.58,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Stoke-Wrexham|esc_fora|under|6.5",
-  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Stoke",
-  "visitante": "Wrexham",
-  "mercado_id": "esc_fora|under|6.5",
-  "mercado": "Visitante: menos de 6,5 escanteios",
-  "prob": 0.676,
-  "odd": null,
-  "odd_minima": 1.48,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Stoke-Wrexham|chutes_total|over|5.5",
-  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Stoke",
-  "visitante": "Wrexham",
-  "mercado_id": "chutes_total|over|5.5",
-  "mercado": "Mais de 5,5 chutes no gol",
-  "prob": 0.611,
-  "odd": null,
-  "odd_minima": 1.64,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Stoke-Wrexham|res|1x",
-  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Stoke",
-  "visitante": "Wrexham",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.606,
-  "odd": null,
-  "odd_minima": 1.65,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Blackburn-Birmingham|card_casa|under|3.5",
-  "jogo_id": "E1-2026-12-26-Blackburn-Birmingham",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Blackburn",
-  "visitante": "Birmingham",
-  "mercado_id": "card_casa|under|3.5",
-  "mercado": "Mandante: menos de 3,5 cartões",
-  "prob": 0.695,
-  "odd": null,
-  "odd_minima": 1.44,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Blackburn-Birmingham|esc_fora|under|6.5",
-  "jogo_id": "E1-2026-12-26-Blackburn-Birmingham",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "12:00",
-  "mandante": "Blackburn",
-  "visitante": "Birmingham",
-  "mercado_id": "esc_fora|under|6.5",
-  "mercado": "Visitante: menos de 6,5 escanteios",
-  "prob": 0.676,
-  "odd": null,
-  "odd_minima": 1.48,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1321,11 +827,11 @@
   "visitante": "West Brom",
   "mercado_id": "gols_1t|under|1.5",
   "mercado": "Menos de 1,5 gols no 1º tempo",
-  "prob": 0.662,
+  "prob": 0.665,
   "odd": null,
-  "odd_minima": 1.51,
+  "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1340,11 +846,11 @@
   "visitante": "West Brom",
   "mercado_id": "card_total|over|2.5",
   "mercado": "Mais de 2,5 cartões",
-  "prob": 0.651,
+  "prob": 0.649,
   "odd": null,
   "odd_minima": 1.54,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1359,11 +865,11 @@
   "visitante": "West Brom",
   "mercado_id": "chutes_fora|under|5.5",
   "mercado": "Visitante: menos de 5,5 chutes no gol",
-  "prob": 0.668,
+  "prob": 0.671,
   "odd": null,
-  "odd_minima": 1.5,
+  "odd_minima": 1.49,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1378,11 +884,11 @@
   "visitante": "West Brom",
   "mercado_id": "esc_total|under|12.5",
   "mercado": "Menos de 12,5 escanteios",
-  "prob": 0.698,
+  "prob": 0.7,
   "odd": null,
   "odd_minima": 1.43,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1397,11 +903,11 @@
   "visitante": "Swansea",
   "mercado_id": "gols_1t|under|1.5",
   "mercado": "Menos de 1,5 gols no 1º tempo",
-  "prob": 0.624,
+  "prob": 0.627,
   "odd": null,
-  "odd_minima": 1.6,
+  "odd_minima": 1.59,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1416,11 +922,11 @@
   "visitante": "Swansea",
   "mercado_id": "chutes_casa|under|5.5",
   "mercado": "Mandante: menos de 5,5 chutes no gol",
-  "prob": 0.683,
+  "prob": 0.686,
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1435,11 +941,11 @@
   "visitante": "Swansea",
   "mercado_id": "esc_casa|under|7.5",
   "mercado": "Mandante: menos de 7,5 escanteios",
-  "prob": 0.587,
+  "prob": 0.59,
   "odd": null,
-  "odd_minima": 1.7,
+  "odd_minima": 1.69,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1454,11 +960,11 @@
   "visitante": "Swansea",
   "mercado_id": "esc_total|under|12.5",
   "mercado": "Menos de 12,5 escanteios",
-  "prob": 0.68,
+  "prob": 0.683,
   "odd": null,
-  "odd_minima": 1.47,
+  "odd_minima": 1.46,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1473,11 +979,11 @@
   "visitante": "Swansea",
   "mercado_id": "chutes_total|over|6.5",
   "mercado": "Mais de 6,5 chutes no gol",
-  "prob": 0.68,
+  "prob": 0.677,
   "odd": null,
-  "odd_minima": 1.47,
+  "odd_minima": 1.48,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1492,11 +998,11 @@
   "visitante": "Swansea",
   "mercado_id": "gols_total|under|3.5",
   "mercado": "Menos de 3,5 gols",
-  "prob": 0.583,
+  "prob": 0.584,
   "odd": null,
-  "odd_minima": 1.72,
+  "odd_minima": 1.71,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1515,7 +1021,596 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Charlton-Southampton|esc_fora|under|6.5",
+  "jogo_id": "E1-2026-12-26-Charlton-Southampton",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Charlton",
+  "visitante": "Southampton",
+  "mercado_id": "esc_fora|under|6.5",
+  "mercado": "Visitante: menos de 6,5 escanteios",
+  "prob": 0.62,
+  "odd": null,
+  "odd_minima": 1.61,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Charlton-Southampton|esc_total|under|12.5",
+  "jogo_id": "E1-2026-12-26-Charlton-Southampton",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Charlton",
+  "visitante": "Southampton",
+  "mercado_id": "esc_total|under|12.5",
+  "mercado": "Menos de 12,5 escanteios",
+  "prob": 0.63,
+  "odd": null,
+  "odd_minima": 1.59,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Charlton-Southampton|gols_total|over|1.5",
+  "jogo_id": "E1-2026-12-26-Charlton-Southampton",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Charlton",
+  "visitante": "Southampton",
+  "mercado_id": "gols_total|over|1.5",
+  "mercado": "Mais de 1,5 gols",
+  "prob": 0.662,
+  "odd": null,
+  "odd_minima": 1.51,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Charlton-Southampton|res|1x",
+  "jogo_id": "E1-2026-12-26-Charlton-Southampton",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Charlton",
+  "visitante": "Southampton",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.59,
+  "odd": null,
+  "odd_minima": 1.7,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Stoke-Wrexham|card_total|over|2.5",
+  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Stoke",
+  "visitante": "Wrexham",
+  "mercado_id": "card_total|over|2.5",
+  "mercado": "Mais de 2,5 cartões",
+  "prob": 0.632,
+  "odd": null,
+  "odd_minima": 1.58,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Stoke-Wrexham|esc_fora|under|6.5",
+  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Stoke",
+  "visitante": "Wrexham",
+  "mercado_id": "esc_fora|under|6.5",
+  "mercado": "Visitante: menos de 6,5 escanteios",
+  "prob": 0.676,
+  "odd": null,
+  "odd_minima": 1.48,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Stoke-Wrexham|esc_total|over|8.5",
+  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Stoke",
+  "visitante": "Wrexham",
+  "mercado_id": "esc_total|over|8.5",
+  "mercado": "Mais de 8,5 escanteios",
+  "prob": 0.62,
+  "odd": null,
+  "odd_minima": 1.61,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Stoke-Wrexham|chutes_total|over|5.5",
+  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Stoke",
+  "visitante": "Wrexham",
+  "mercado_id": "chutes_total|over|5.5",
+  "mercado": "Mais de 5,5 chutes no gol",
+  "prob": 0.608,
+  "odd": null,
+  "odd_minima": 1.64,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Stoke-Wrexham|res|1x",
+  "jogo_id": "E1-2026-12-26-Stoke-Wrexham",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Stoke",
+  "visitante": "Wrexham",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.606,
+  "odd": null,
+  "odd_minima": 1.65,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Blackburn-Birmingham|card_casa|under|3.5",
+  "jogo_id": "E1-2026-12-26-Blackburn-Birmingham",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Blackburn",
+  "visitante": "Birmingham",
+  "mercado_id": "card_casa|under|3.5",
+  "mercado": "Mandante: menos de 3,5 cartões",
+  "prob": 0.694,
+  "odd": null,
+  "odd_minima": 1.44,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Blackburn-Birmingham|esc_fora|under|6.5",
+  "jogo_id": "E1-2026-12-26-Blackburn-Birmingham",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Blackburn",
+  "visitante": "Birmingham",
+  "mercado_id": "esc_fora|under|6.5",
+  "mercado": "Visitante: menos de 6,5 escanteios",
+  "prob": 0.676,
+  "odd": null,
+  "odd_minima": 1.48,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-West_Ham-Norwich|chutes_casa|under|6.5",
+  "jogo_id": "E1-2026-12-26-West_Ham-Norwich",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "West Ham",
+  "visitante": "Norwich",
+  "mercado_id": "chutes_casa|under|6.5",
+  "mercado": "Mandante: menos de 6,5 chutes no gol",
+  "prob": 0.672,
+  "odd": null,
+  "odd_minima": 1.49,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-West_Ham-Norwich|chutes_total|under|11.5",
+  "jogo_id": "E1-2026-12-26-West_Ham-Norwich",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "West Ham",
+  "visitante": "Norwich",
+  "mercado_id": "chutes_total|under|11.5",
+  "mercado": "Menos de 11,5 chutes no gol",
+  "prob": 0.683,
+  "odd": null,
+  "odd_minima": 1.46,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-West_Ham-Norwich|gols_total|under|4.5",
+  "jogo_id": "E1-2026-12-26-West_Ham-Norwich",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "West Ham",
+  "visitante": "Norwich",
+  "mercado_id": "gols_total|under|4.5",
+  "mercado": "Menos de 4,5 gols",
+  "prob": 0.691,
+  "odd": null,
+  "odd_minima": 1.45,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Preston-Derby|card_casa|under|2.5",
+  "jogo_id": "E1-2026-12-26-Preston-Derby",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Preston",
+  "visitante": "Derby",
+  "mercado_id": "card_casa|under|2.5",
+  "mercado": "Mandante: menos de 2,5 cartões",
+  "prob": 0.694,
+  "odd": null,
+  "odd_minima": 1.44,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Preston-Derby|esc_fora|under|5.5",
+  "jogo_id": "E1-2026-12-26-Preston-Derby",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Preston",
+  "visitante": "Derby",
+  "mercado_id": "esc_fora|under|5.5",
+  "mercado": "Visitante: menos de 5,5 escanteios",
+  "prob": 0.619,
+  "odd": null,
+  "odd_minima": 1.61,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Preston-Derby|chutes_total|over|6.5",
+  "jogo_id": "E1-2026-12-26-Preston-Derby",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Preston",
+  "visitante": "Derby",
+  "mercado_id": "chutes_total|over|6.5",
+  "mercado": "Mais de 6,5 chutes no gol",
+  "prob": 0.666,
+  "odd": null,
+  "odd_minima": 1.5,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Preston-Derby|gols_total|under|3.5",
+  "jogo_id": "E1-2026-12-26-Preston-Derby",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Preston",
+  "visitante": "Derby",
+  "mercado_id": "gols_total|under|3.5",
+  "mercado": "Menos de 3,5 gols",
+  "prob": 0.684,
+  "odd": null,
+  "odd_minima": 1.46,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-QPR-Bristol_City|chutes_fora|under|4.5",
+  "jogo_id": "E1-2026-12-26-QPR-Bristol_City",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "QPR",
+  "visitante": "Bristol City",
+  "mercado_id": "chutes_fora|under|4.5",
+  "mercado": "Visitante: menos de 4,5 chutes no gol",
+  "prob": 0.681,
+  "odd": null,
+  "odd_minima": 1.47,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-QPR-Bristol_City|res|1x",
+  "jogo_id": "E1-2026-12-26-QPR-Bristol_City",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "QPR",
+  "visitante": "Bristol City",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.616,
+  "odd": null,
+  "odd_minima": 1.62,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Portsmouth-Watford|chutes_fora|under|4.5",
+  "jogo_id": "E1-2026-12-26-Portsmouth-Watford",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Portsmouth",
+  "visitante": "Watford",
+  "mercado_id": "chutes_fora|under|4.5",
+  "mercado": "Visitante: menos de 4,5 chutes no gol",
+  "prob": 0.667,
+  "odd": null,
+  "odd_minima": 1.5,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Portsmouth-Watford|card_casa|under|2.5",
+  "jogo_id": "E1-2026-12-26-Portsmouth-Watford",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Portsmouth",
+  "visitante": "Watford",
+  "mercado_id": "card_casa|under|2.5",
+  "mercado": "Mandante: menos de 2,5 cartões",
+  "prob": 0.647,
+  "odd": null,
+  "odd_minima": 1.55,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Portsmouth-Watford|esc_casa|under|7.5",
+  "jogo_id": "E1-2026-12-26-Portsmouth-Watford",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Portsmouth",
+  "visitante": "Watford",
+  "mercado_id": "esc_casa|under|7.5",
+  "mercado": "Mandante: menos de 7,5 escanteios",
+  "prob": 0.677,
+  "odd": null,
+  "odd_minima": 1.48,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Portsmouth-Watford|res|1x",
+  "jogo_id": "E1-2026-12-26-Portsmouth-Watford",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Portsmouth",
+  "visitante": "Watford",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.586,
+  "odd": null,
+  "odd_minima": 1.71,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Cardiff-Millwall|chutes_fora|under|4.5",
+  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Cardiff",
+  "visitante": "Millwall",
+  "mercado_id": "chutes_fora|under|4.5",
+  "mercado": "Visitante: menos de 4,5 chutes no gol",
+  "prob": 0.626,
+  "odd": null,
+  "odd_minima": 1.6,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Cardiff-Millwall|card_casa|under|2.5",
+  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Cardiff",
+  "visitante": "Millwall",
+  "mercado_id": "card_casa|under|2.5",
+  "mercado": "Mandante: menos de 2,5 cartões",
+  "prob": 0.697,
+  "odd": null,
+  "odd_minima": 1.43,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Cardiff-Millwall|esc_fora|under|5.5",
+  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Cardiff",
+  "visitante": "Millwall",
+  "mercado_id": "esc_fora|under|5.5",
+  "mercado": "Visitante: menos de 5,5 escanteios",
+  "prob": 0.688,
+  "odd": null,
+  "odd_minima": 1.45,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Cardiff-Millwall|esc_total|under|12.5",
+  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Cardiff",
+  "visitante": "Millwall",
+  "mercado_id": "esc_total|under|12.5",
+  "mercado": "Menos de 12,5 escanteios",
+  "prob": 0.598,
+  "odd": null,
+  "odd_minima": 1.67,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Cardiff-Millwall|chutes_total|under|11.5",
+  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Cardiff",
+  "visitante": "Millwall",
+  "mercado_id": "chutes_total|under|11.5",
+  "mercado": "Menos de 11,5 chutes no gol",
+  "prob": 0.65,
+  "odd": null,
+  "odd_minima": 1.54,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Cardiff-Millwall|gols_total|under|4.5",
+  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Cardiff",
+  "visitante": "Millwall",
+  "mercado_id": "gols_total|under|4.5",
+  "mercado": "Menos de 4,5 gols",
+  "prob": 0.562,
+  "odd": null,
+  "odd_minima": 1.78,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Cardiff-Millwall|res|1x",
+  "jogo_id": "E1-2026-12-26-Cardiff-Millwall",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "12:00",
+  "mandante": "Cardiff",
+  "visitante": "Millwall",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.6,
+  "odd": null,
+  "odd_minima": 1.67,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1530,11 +1625,11 @@
   "visitante": "Leeds",
   "mercado_id": "chutes_total|over|6.5",
   "mercado": "Mais de 6,5 chutes no gol",
-  "prob": 0.682,
+  "prob": 0.678,
   "odd": null,
-  "odd_minima": 1.47,
+  "odd_minima": 1.48,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1549,106 +1644,11 @@
   "visitante": "Leeds",
   "mercado_id": "gols_total|over|1.5",
   "mercado": "Mais de 1,5 gols",
-  "prob": 0.641,
+  "prob": 0.64,
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Bolton-Burnley|card_total|over|2.5",
-  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "09:30",
-  "mandante": "Bolton",
-  "visitante": "Burnley",
-  "mercado_id": "card_total|over|2.5",
-  "mercado": "Mais de 2,5 cartões",
-  "prob": 0.662,
-  "odd": null,
-  "odd_minima": 1.51,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Bolton-Burnley|chutes_casa|under|6.5",
-  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "09:30",
-  "mandante": "Bolton",
-  "visitante": "Burnley",
-  "mercado_id": "chutes_casa|under|6.5",
-  "mercado": "Mandante: menos de 6,5 chutes no gol",
-  "prob": 0.614,
-  "odd": null,
-  "odd_minima": 1.63,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Bolton-Burnley|esc_fora|under|5.5",
-  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "09:30",
-  "mandante": "Bolton",
-  "visitante": "Burnley",
-  "mercado_id": "esc_fora|under|5.5",
-  "mercado": "Visitante: menos de 5,5 escanteios",
-  "prob": 0.677,
-  "odd": null,
-  "odd_minima": 1.48,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Bolton-Burnley|chutes_total|under|12.5",
-  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "09:30",
-  "mandante": "Bolton",
-  "visitante": "Burnley",
-  "mercado_id": "chutes_total|under|12.5",
-  "mercado": "Menos de 12,5 chutes no gol",
-  "prob": 0.625,
-  "odd": null,
-  "odd_minima": 1.6,
-  "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2026-12-26-Bolton-Burnley|gols_total|under|4.5",
-  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2026-12-26",
-  "hora": "09:30",
-  "mandante": "Bolton",
-  "visitante": "Burnley",
-  "mercado_id": "gols_total|under|4.5",
-  "mercado": "Menos de 4,5 gols",
-  "prob": 0.661,
-  "odd": null,
-  "odd_minima": 1.51,
-  "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1663,11 +1663,11 @@
   "visitante": "Middlesbrough",
   "mercado_id": "chutes_fora|under|5.5",
   "mercado": "Visitante: menos de 5,5 chutes no gol",
-  "prob": 0.69,
+  "prob": 0.693,
   "odd": null,
-  "odd_minima": 1.45,
+  "odd_minima": 1.44,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1682,11 +1682,11 @@
   "visitante": "Middlesbrough",
   "mercado_id": "card_casa|under|2.5",
   "mercado": "Mandante: menos de 2,5 cartões",
-  "prob": 0.627,
+  "prob": 0.626,
   "odd": null,
-  "odd_minima": 1.59,
+  "odd_minima": 1.6,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1701,11 +1701,125 @@
   "visitante": "Middlesbrough",
   "mercado_id": "gols_total|under|3.5",
   "mercado": "Menos de 3,5 gols",
-  "prob": 0.685,
+  "prob": 0.686,
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Bolton-Burnley|card_total|over|2.5",
+  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "09:30",
+  "mandante": "Bolton",
+  "visitante": "Burnley",
+  "mercado_id": "card_total|over|2.5",
+  "mercado": "Mais de 2,5 cartões",
+  "prob": 0.659,
+  "odd": null,
+  "odd_minima": 1.52,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Bolton-Burnley|chutes_casa|under|6.5",
+  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "09:30",
+  "mandante": "Bolton",
+  "visitante": "Burnley",
+  "mercado_id": "chutes_casa|under|6.5",
+  "mercado": "Mandante: menos de 6,5 chutes no gol",
+  "prob": 0.617,
+  "odd": null,
+  "odd_minima": 1.62,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Bolton-Burnley|esc_fora|over|3.5",
+  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "09:30",
+  "mandante": "Bolton",
+  "visitante": "Burnley",
+  "mercado_id": "esc_fora|over|3.5",
+  "mercado": "Visitante: mais de 3,5 escanteios",
+  "prob": 0.657,
+  "odd": null,
+  "odd_minima": 1.52,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Bolton-Burnley|esc_total|over|8.5",
+  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "09:30",
+  "mandante": "Bolton",
+  "visitante": "Burnley",
+  "mercado_id": "esc_total|over|8.5",
+  "mercado": "Mais de 8,5 escanteios",
+  "prob": 0.632,
+  "odd": null,
+  "odd_minima": 1.58,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Bolton-Burnley|chutes_total|under|12.5",
+  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "09:30",
+  "mandante": "Bolton",
+  "visitante": "Burnley",
+  "mercado_id": "chutes_total|under|12.5",
+  "mercado": "Menos de 12,5 chutes no gol",
+  "prob": 0.63,
+  "odd": null,
+  "odd_minima": 1.59,
+  "confianca": "média",
+  "publicado_em": "2026-12-21T22:01-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2026-12-26-Bolton-Burnley|gols_total|under|4.5",
+  "jogo_id": "E1-2026-12-26-Bolton-Burnley",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2026-12-26",
+  "hora": "09:30",
+  "mandante": "Bolton",
+  "visitante": "Burnley",
+  "mercado_id": "gols_total|under|4.5",
+  "mercado": "Menos de 4,5 gols",
+  "prob": 0.662,
+  "odd": null,
+  "odd_minima": 1.51,
+  "confianca": "alta",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1720,11 +1834,11 @@
   "visitante": "Academico Viseu",
   "mercado_id": "card_total|under|6.5",
   "mercado": "Menos de 6,5 cartões",
-  "prob": 0.612,
+  "prob": 0.611,
   "odd": null,
   "odd_minima": 1.64,
   "confianca": "alta",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1739,11 +1853,11 @@
   "visitante": "Academico Viseu",
   "mercado_id": "chutes_casa|under|6.5",
   "mercado": "Mandante: menos de 6,5 chutes no gol",
-  "prob": 0.617,
+  "prob": 0.615,
   "odd": null,
-  "odd_minima": 1.62,
+  "odd_minima": 1.63,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1758,11 +1872,11 @@
   "visitante": "Academico Viseu",
   "mercado_id": "card_casa|over|1.5",
   "mercado": "Mandante: mais de 1,5 cartões",
-  "prob": 0.561,
+  "prob": 0.562,
   "odd": null,
   "odd_minima": 1.78,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1777,11 +1891,11 @@
   "visitante": "Academico Viseu",
   "mercado_id": "esc_fora|over|1.5",
   "mercado": "Visitante: mais de 1,5 escanteios",
-  "prob": 0.588,
+  "prob": 0.589,
   "odd": null,
   "odd_minima": 1.7,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1796,11 +1910,11 @@
   "visitante": "Academico Viseu",
   "mercado_id": "esc_total|over|6.5",
   "mercado": "Mais de 6,5 escanteios",
-  "prob": 0.651,
+  "prob": 0.65,
   "odd": null,
   "odd_minima": 1.54,
   "confianca": "média",
-  "publicado_em": "2026-12-21T19:38-03:00",
+  "publicado_em": "2026-12-21T22:01-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1820,8 +1934,27 @@
   "odd_minima": 1.57,
   "confianca": "média",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "3 x 4",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    3
+   ],
+   "escanteios": [
+    0,
+    12
+   ],
+   "cartoes": [
+    4,
+    6
+   ],
+   "chutes_no_gol": [
+    4,
+    9
+   ]
+  },
+  "real": "6 cartões"
  },
  {
   "chave": "P1-2026-12-21-Famalicao-Porto|esc_casa|over|3.5",
@@ -1839,8 +1972,27 @@
   "odd_minima": 1.5,
   "confianca": "alta",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "3 x 4",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    3
+   ],
+   "escanteios": [
+    0,
+    12
+   ],
+   "cartoes": [
+    4,
+    6
+   ],
+   "chutes_no_gol": [
+    4,
+    9
+   ]
+  },
+  "real": "0 escanteios"
  },
  {
   "chave": "P1-2026-12-21-Famalicao-Porto|esc_total|over|7.5",
@@ -1858,8 +2010,27 @@
   "odd_minima": 1.47,
   "confianca": "média",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "3 x 4",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    3
+   ],
+   "escanteios": [
+    0,
+    12
+   ],
+   "cartoes": [
+    4,
+    6
+   ],
+   "chutes_no_gol": [
+    4,
+    9
+   ]
+  },
+  "real": "12 escanteios"
  },
  {
   "chave": "P1-2026-12-21-Famalicao-Porto|chutes_total|over|6.5",
@@ -1877,8 +2048,27 @@
   "odd_minima": 1.61,
   "confianca": "alta",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "3 x 4",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    3
+   ],
+   "escanteios": [
+    0,
+    12
+   ],
+   "cartoes": [
+    4,
+    6
+   ],
+   "chutes_no_gol": [
+    4,
+    9
+   ]
+  },
+  "real": "13 chutes no gol"
  },
  {
   "chave": "P1-2026-12-21-Famalicao-Porto|gols_total|over|1.5",
@@ -1896,8 +2086,27 @@
   "odd_minima": 1.46,
   "confianca": "alta",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "3 x 4",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    3
+   ],
+   "escanteios": [
+    0,
+    12
+   ],
+   "cartoes": [
+    4,
+    6
+   ],
+   "chutes_no_gol": [
+    4,
+    9
+   ]
+  },
+  "real": "7 gols"
  },
  {
   "chave": "E0-2026-12-21-Chelsea-Aston_Villa|card_total|under|7.5",
@@ -1915,14 +2124,27 @@
   "odd_minima": 1.57,
   "confianca": "média",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    8,
+    0
+   ],
+   "cartoes": [
+    2,
+    6
+   ],
+   "chutes_no_gol": [
+    5,
+    3
    ]
-  }
+  },
+  "real": "8 cartões"
  },
  {
   "chave": "E0-2026-12-21-Chelsea-Aston_Villa|card_casa|under|2.5",
@@ -1940,14 +2162,27 @@
   "odd_minima": 1.74,
   "confianca": "alta",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    8,
+    0
+   ],
+   "cartoes": [
+    2,
+    6
+   ],
+   "chutes_no_gol": [
+    5,
+    3
    ]
-  }
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "E0-2026-12-21-Chelsea-Aston_Villa|esc_total|under|11.5",
@@ -1965,14 +2200,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    8,
+    0
+   ],
+   "cartoes": [
+    2,
+    6
+   ],
+   "chutes_no_gol": [
+    5,
+    3
    ]
-  }
+  },
+  "real": "8 escanteios"
  },
  {
   "chave": "SP1-2026-12-21-Ath_Bilbao-Betis|esc_casa|under|8.5",
@@ -1990,14 +2238,27 @@
   "odd_minima": 1.43,
   "confianca": "alta",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    5,
+    3
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    4,
+    4
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "SP1-2026-12-21-Ath_Bilbao-Betis|esc_total|under|12.5",
@@ -2015,14 +2276,27 @@
   "odd_minima": 1.54,
   "confianca": "média",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    5,
+    3
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    4,
+    4
    ]
-  }
+  },
+  "real": "8 escanteios"
  },
  {
   "chave": "SP1-2026-12-21-Ath_Bilbao-Betis|chutes_total|under|10.5",
@@ -2040,14 +2314,27 @@
   "odd_minima": 1.56,
   "confianca": "média",
   "publicado_em": "2026-12-21T15:56-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    5,
+    3
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    4,
+    4
    ]
-  }
+  },
+  "real": "8 chutes no gol"
  },
  {
   "chave": "P1-2026-12-21-Rio_Ave-Benfica|chutes_fora|under|7.5",
@@ -2065,14 +2352,27 @@
   "odd_minima": 1.44,
   "confianca": "alta",
   "publicado_em": "2026-12-21T07:22-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 5",
   "estatisticas": {
    "intervalo": [
     1,
     2
+   ],
+   "escanteios": [
+    4,
+    4
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    3,
+    9
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "P1-2026-12-21-Rio_Ave-Benfica|esc_fora|under|6.5",
@@ -2090,14 +2390,27 @@
   "odd_minima": 1.49,
   "confianca": "média",
   "publicado_em": "2026-12-21T07:22-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 5",
   "estatisticas": {
    "intervalo": [
     1,
     2
+   ],
+   "escanteios": [
+    4,
+    4
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    3,
+    9
    ]
-  }
+  },
+  "real": "4 escanteios"
  },
  {
   "chave": "P1-2026-12-21-Rio_Ave-Benfica|chutes_total|under|10.5",
@@ -2115,14 +2428,27 @@
   "odd_minima": 1.48,
   "confianca": "alta",
   "publicado_em": "2026-12-21T07:22-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 5",
   "estatisticas": {
    "intervalo": [
     1,
     2
+   ],
+   "escanteios": [
+    4,
+    4
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    3,
+    9
    ]
-  }
+  },
+  "real": "12 chutes no gol"
  },
  {
   "chave": "P1-2026-12-21-Rio_Ave-Benfica|gols_total|under|4.5",
@@ -2146,6 +2472,18 @@
    "intervalo": [
     1,
     2
+   ],
+   "escanteios": [
+    4,
+    4
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    3,
+    9
    ]
   },
   "real": "7 gols"
@@ -2166,8 +2504,27 @@
   "odd_minima": 1.48,
   "confianca": "alta",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ],
+   "escanteios": [
+    10,
+    7
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    5,
+    3
+   ]
+  },
+  "real": "5 cartões"
  },
  {
   "chave": "P1-2026-12-20-Santa_Clara-Guimaraes|card_fora|under|3.5",
@@ -2185,8 +2542,27 @@
   "odd_minima": 1.68,
   "confianca": "média",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ],
+   "escanteios": [
+    10,
+    7
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    5,
+    3
+   ]
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "P1-2026-12-20-Santa_Clara-Guimaraes|esc_total|under|10.5",
@@ -2204,8 +2580,27 @@
   "odd_minima": 1.74,
   "confianca": "média",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ],
+   "escanteios": [
+    10,
+    7
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    5,
+    3
+   ]
+  },
+  "real": "17 escanteios"
  },
  {
   "chave": "P1-2026-12-20-Santa_Clara-Guimaraes|chutes_total|over|4.5",
@@ -2223,8 +2618,27 @@
   "odd_minima": 1.46,
   "confianca": "média",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ],
+   "escanteios": [
+    10,
+    7
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    5,
+    3
+   ]
+  },
+  "real": "8 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-La_Coruna-Real_Madrid|card_total|over|3.5",
@@ -2242,8 +2656,27 @@
   "odd_minima": 1.46,
   "confianca": "média",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 3",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    7,
+    6
+   ]
+  },
+  "real": "5 cartões"
  },
  {
   "chave": "SP1-2026-12-20-La_Coruna-Real_Madrid|chutes_fora|under|7.5",
@@ -2261,8 +2694,27 @@
   "odd_minima": 1.59,
   "confianca": "alta",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 3",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    7,
+    6
+   ]
+  },
+  "real": "6 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-La_Coruna-Real_Madrid|card_fora|over|1.5",
@@ -2280,8 +2732,27 @@
   "odd_minima": 1.54,
   "confianca": "média",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 3",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    7,
+    6
+   ]
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "SP1-2026-12-20-La_Coruna-Real_Madrid|esc_fora|under|7.5",
@@ -2299,8 +2770,27 @@
   "odd_minima": 1.54,
   "confianca": "alta",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 3",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    7,
+    6
+   ]
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "SP1-2026-12-20-La_Coruna-Real_Madrid|chutes_total|under|11.5",
@@ -2318,8 +2808,27 @@
   "odd_minima": 1.64,
   "confianca": "média",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "0 x 3",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    7,
+    6
+   ]
+  },
+  "real": "13 chutes no gol"
  },
  {
   "chave": "I1-2026-12-20-Atalanta-Napoli|card_total|over|1.5",
@@ -2337,14 +2846,27 @@
   "odd_minima": 1.53,
   "confianca": "média",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     2
+   ],
+   "escanteios": [
+    1,
+    7
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
-  }
+  },
+  "real": "1 cartão"
  },
  {
   "chave": "I1-2026-12-20-Atalanta-Napoli|esc_fora|under|6.5",
@@ -2362,14 +2884,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-20T16:19-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     2
+   ],
+   "escanteios": [
+    1,
+    7
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
-  }
+  },
+  "real": "7 escanteios"
  },
  {
   "chave": "I1-2026-12-20-Atalanta-Napoli|gols_total|under|4.5",
@@ -2393,6 +2928,18 @@
    "intervalo": [
     1,
     2
+   ],
+   "escanteios": [
+    1,
+    7
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
   },
   "real": "4 gols"
@@ -2413,14 +2960,27 @@
   "odd_minima": 1.48,
   "confianca": "alta",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    13,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    1
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "N1-2026-12-20-PSV_Eindhoven-Zwolle|chutes_casa|under|8.5",
@@ -2438,14 +2998,27 @@
   "odd_minima": 1.62,
   "confianca": "média",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    13,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    1
    ]
-  }
+  },
+  "real": "4 chutes no gol"
  },
  {
   "chave": "N1-2026-12-20-PSV_Eindhoven-Zwolle|esc_total|under|13.5",
@@ -2463,14 +3036,27 @@
   "odd_minima": 1.64,
   "confianca": "média",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    13,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    1
    ]
-  }
+  },
+  "real": "14 escanteios"
  },
  {
   "chave": "D1-2026-12-20-Schalke_04-M'gladbach|esc_casa|over|3.5",
@@ -2488,14 +3074,27 @@
   "odd_minima": 1.48,
   "confianca": "alta",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    6
    ]
-  }
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "D1-2026-12-20-Schalke_04-M'gladbach|esc_total|over|7.5",
@@ -2513,14 +3112,27 @@
   "odd_minima": 1.45,
   "confianca": "alta",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    6
    ]
-  }
+  },
+  "real": "14 escanteios"
  },
  {
   "chave": "D1-2026-12-20-Schalke_04-M'gladbach|chutes_total|over|8.5",
@@ -2538,14 +3150,27 @@
   "odd_minima": 1.56,
   "confianca": "alta",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    6
    ]
-  }
+  },
+  "real": "10 chutes no gol"
  },
  {
   "chave": "P1-2026-12-20-Estrela-Maritimo|chutes_casa|under|5.5",
@@ -2563,8 +3188,27 @@
   "odd_minima": 1.49,
   "confianca": "média",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    5
+   ]
+  },
+  "real": "5 chutes no gol"
  },
  {
   "chave": "P1-2026-12-20-Estrela-Maritimo|card_fora|over|1.5",
@@ -2582,8 +3226,27 @@
   "odd_minima": 1.61,
   "confianca": "média",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    5
+   ]
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "P1-2026-12-20-Estrela-Maritimo|esc_fora|under|5.5",
@@ -2601,8 +3264,27 @@
   "odd_minima": 1.67,
   "confianca": "alta",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    5
+   ]
+  },
+  "real": "1 escanteio"
  },
  {
   "chave": "P1-2026-12-20-Estrela-Maritimo|esc_total|over|7.5",
@@ -2620,8 +3302,27 @@
   "odd_minima": 1.48,
   "confianca": "média",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    5
+   ]
+  },
+  "real": "7 escanteios"
  },
  {
   "chave": "P1-2026-12-20-Estrela-Maritimo|chutes_total|under|9.5",
@@ -2639,8 +3340,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-20T14:30-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    5
+   ]
+  },
+  "real": "10 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-Alaves-Elche|chutes_total|over|7.5",
@@ -2658,14 +3378,27 @@
   "odd_minima": 1.54,
   "confianca": "alta",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    1
+   ],
+   "cartoes": [
+    4,
+    1
+   ],
+   "chutes_no_gol": [
+    7,
+    2
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-Alaves-Elche|gols_total|over|1.5",
@@ -2689,6 +3422,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    1
+   ],
+   "cartoes": [
+    4,
+    1
+   ],
+   "chutes_no_gol": [
+    7,
+    2
    ]
   },
   "real": "2 gols"
@@ -2709,14 +3454,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    4,
+    2
+   ],
+   "cartoes": [
+    4,
+    5
+   ],
+   "chutes_no_gol": [
+    2,
+    2
    ]
-  }
+  },
+  "real": "9 cartões"
  },
  {
   "chave": "SP1-2026-12-20-Getafe-Levante|chutes_casa|over|3.5",
@@ -2734,14 +3492,27 @@
   "odd_minima": 1.6,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    4,
+    2
+   ],
+   "cartoes": [
+    4,
+    5
+   ],
+   "chutes_no_gol": [
+    2,
+    2
    ]
-  }
+  },
+  "real": "2 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-Getafe-Levante|card_casa|under|3.5",
@@ -2759,14 +3530,27 @@
   "odd_minima": 1.49,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    4,
+    2
+   ],
+   "cartoes": [
+    4,
+    5
+   ],
+   "chutes_no_gol": [
+    2,
+    2
    ]
-  }
+  },
+  "real": "4 cartões"
  },
  {
   "chave": "SP1-2026-12-20-Getafe-Levante|esc_total|over|7.5",
@@ -2784,14 +3568,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    4,
+    2
+   ],
+   "cartoes": [
+    4,
+    5
+   ],
+   "chutes_no_gol": [
+    2,
+    2
    ]
-  }
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "SP1-2026-12-20-Getafe-Levante|chutes_total|over|6.5",
@@ -2809,14 +3606,27 @@
   "odd_minima": 1.79,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    4,
+    2
+   ],
+   "cartoes": [
+    4,
+    5
+   ],
+   "chutes_no_gol": [
+    2,
+    2
    ]
-  }
+  },
+  "real": "4 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-Getafe-Levante|gols_total|over|1.5",
@@ -2840,6 +3650,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    4,
+    2
+   ],
+   "cartoes": [
+    4,
+    5
+   ],
+   "chutes_no_gol": [
+    2,
+    2
    ]
   },
   "real": "1 gol"
@@ -2860,14 +3682,27 @@
   "odd_minima": 1.78,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    3,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    2,
+    8
    ]
-  }
+  },
+  "real": "2 chutes no gol"
  },
  {
   "chave": "I1-2026-12-20-Genoa-Udinese|chutes_total|over|6.5",
@@ -2885,14 +3720,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    3,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    2,
+    8
    ]
-  }
+  },
+  "real": "10 chutes no gol"
  },
  {
   "chave": "I1-2026-12-20-Genoa-Udinese|gols_total|under|3.5",
@@ -2916,6 +3764,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    3,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    2,
+    8
    ]
   },
   "real": "2 gols"
@@ -2936,14 +3796,27 @@
   "odd_minima": 1.55,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 5",
   "estatisticas": {
    "intervalo": [
     0,
     3
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    11
    ]
-  }
+  },
+  "real": "9 escanteios"
  },
  {
   "chave": "E0-2026-12-20-Arsenal-Man_United|chutes_casa|under|8.5",
@@ -2961,14 +3834,27 @@
   "odd_minima": 1.49,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
-  }
+  },
+  "real": "6 chutes no gol"
  },
  {
   "chave": "E0-2026-12-20-Arsenal-Man_United|esc_fora|under|5.5",
@@ -2986,14 +3872,27 @@
   "odd_minima": 1.64,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
-  }
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "E0-2026-12-20-Arsenal-Man_United|esc_total|under|11.5",
@@ -3011,14 +3910,27 @@
   "odd_minima": 1.59,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
-  }
+  },
+  "real": "10 escanteios"
  },
  {
   "chave": "E0-2026-12-20-Arsenal-Man_United|chutes_total|under|12.5",
@@ -3036,14 +3948,27 @@
   "odd_minima": 1.55,
   "confianca": "alta",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
-  }
+  },
+  "real": "12 chutes no gol"
  },
  {
   "chave": "E0-2026-12-20-Arsenal-Man_United|gols_total|under|3.5",
@@ -3067,6 +3992,18 @@
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    4,
+    6
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
   },
   "real": "5 gols"
@@ -3087,14 +4024,27 @@
   "odd_minima": 1.47,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    11,
+    7
+   ],
+   "cartoes": [
+    1,
+    5
+   ],
+   "chutes_no_gol": [
+    5,
+    2
    ]
-  }
+  },
+  "real": "5 chutes no gol"
  },
  {
   "chave": "N1-2026-12-20-Go_Ahead_Eagles-Ajax|card_fora|under|2.5",
@@ -3112,14 +4062,27 @@
   "odd_minima": 1.47,
   "confianca": "alta",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "0 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    11,
+    7
+   ],
+   "cartoes": [
+    1,
+    5
+   ],
+   "chutes_no_gol": [
+    5,
+    2
    ]
-  }
+  },
+  "real": "5 cartões"
  },
  {
   "chave": "N1-2026-12-20-Go_Ahead_Eagles-Ajax|esc_total|over|8.5",
@@ -3137,14 +4100,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    11,
+    7
+   ],
+   "cartoes": [
+    1,
+    5
+   ],
+   "chutes_no_gol": [
+    5,
+    2
    ]
-  }
+  },
+  "real": "18 escanteios"
  },
  {
   "chave": "N1-2026-12-20-Go_Ahead_Eagles-Ajax|btts|sim",
@@ -3168,6 +4144,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    11,
+    7
+   ],
+   "cartoes": [
+    1,
+    5
+   ],
+   "chutes_no_gol": [
+    5,
+    2
    ]
   },
   "real": "0 x 0"
@@ -3188,14 +4176,27 @@
   "odd_minima": 1.53,
   "confianca": "alta",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "5 cartões"
  },
  {
   "chave": "P1-2026-12-20-Nacional-Moreirense|card_casa|over|1.5",
@@ -3213,14 +4214,27 @@
   "odd_minima": 1.65,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "P1-2026-12-20-Nacional-Moreirense|esc_casa|over|3.5",
@@ -3238,14 +4252,27 @@
   "odd_minima": 1.46,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "P1-2026-12-20-Nacional-Moreirense|chutes_total|under|10.5",
@@ -3263,14 +4290,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-20T12:15-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "P1-2026-12-20-Nacional-Moreirense|gols_total|over|1.5",
@@ -3294,6 +4334,18 @@
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
   },
   "real": "2 gols"
@@ -3314,8 +4366,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    6
+   ]
+  },
+  "real": "5 cartões"
  },
  {
   "chave": "SP1-2026-12-20-Celta-Ath_Madrid|chutes_fora|under|5.5",
@@ -3333,8 +4404,27 @@
   "odd_minima": 1.71,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    6
+   ]
+  },
+  "real": "6 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-Celta-Ath_Madrid|esc_casa|over|2.5",
@@ -3352,8 +4442,27 @@
   "odd_minima": 1.63,
   "confianca": "alta",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    6
+   ]
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "SP1-2026-12-20-Celta-Ath_Madrid|esc_total|over|6.5",
@@ -3371,8 +4480,27 @@
   "odd_minima": 1.48,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    6
+   ]
+  },
+  "real": "14 escanteios"
  },
  {
   "chave": "SP1-2026-12-20-Celta-Ath_Madrid|chutes_total|over|7.5",
@@ -3390,8 +4518,27 @@
   "odd_minima": 1.5,
   "confianca": "alta",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    6
+   ]
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-Celta-Ath_Madrid|gols_total|over|1.5",
@@ -3409,8 +4556,27 @@
   "odd_minima": 1.49,
   "confianca": "alta",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ],
+   "escanteios": [
+    6,
+    8
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    3,
+    6
+   ]
+  },
+  "real": "2 gols"
  },
  {
   "chave": "D1-2026-12-20-Freiburg-Stuttgart|card_total|over|2.5",
@@ -3428,14 +4594,27 @@
   "odd_minima": 1.54,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    9
+   ],
+   "cartoes": [
+    0,
+    3
+   ],
+   "chutes_no_gol": [
+    8,
+    5
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "D1-2026-12-20-Freiburg-Stuttgart|esc_casa|under|6.5",
@@ -3453,14 +4632,27 @@
   "odd_minima": 1.7,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    9
+   ],
+   "cartoes": [
+    0,
+    3
+   ],
+   "chutes_no_gol": [
+    8,
+    5
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "E0-2026-12-20-Brighton-Ipswich|card_total|under|5.5",
@@ -3478,14 +4670,27 @@
   "odd_minima": 1.64,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "4 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    12,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    9,
+    4
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "E0-2026-12-20-Brighton-Ipswich|chutes_casa|under|7.5",
@@ -3503,14 +4708,27 @@
   "odd_minima": 1.52,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "4 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    12,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    9,
+    4
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "E0-2026-12-20-Brighton-Ipswich|gols_total|under|4.5",
@@ -3534,6 +4752,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    12,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    9,
+    4
    ]
   },
   "real": "4 gols"
@@ -3554,14 +4784,27 @@
   "odd_minima": 1.6,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    4,
+    3
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    5,
+    3
    ]
-  }
+  },
+  "real": "8 chutes no gol"
  },
  {
   "chave": "E0-2026-12-20-Sunderland-Crystal_Palace|chutes_fora|over|2.5",
@@ -3579,14 +4822,27 @@
   "odd_minima": 1.55,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    7,
+    2
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "4 chutes no gol"
  },
  {
   "chave": "E0-2026-12-20-Sunderland-Crystal_Palace|card_fora|over|1.5",
@@ -3604,14 +4860,27 @@
   "odd_minima": 1.51,
   "confianca": "alta",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    7,
+    2
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "E0-2026-12-20-Sunderland-Crystal_Palace|esc_fora|over|1.5",
@@ -3629,14 +4898,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    7,
+    2
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "2 escanteios"
  },
  {
   "chave": "E0-2026-12-20-Sunderland-Crystal_Palace|chutes_total|over|6.5",
@@ -3654,14 +4936,27 @@
   "odd_minima": 1.49,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    7,
+    2
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "E0-2026-12-20-Sunderland-Crystal_Palace|gols_total|under|3.5",
@@ -3685,6 +4980,18 @@
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    7,
+    2
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
   },
   "real": "4 gols"
@@ -3705,14 +5012,27 @@
   "odd_minima": 1.52,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    6,
+    6
+   ],
+   "cartoes": [
+    4,
+    1
+   ],
+   "chutes_no_gol": [
+    5,
+    5
    ]
-  }
+  },
+  "real": "5 chutes no gol"
  },
  {
   "chave": "I1-2026-12-20-Torino-Cagliari|gols_total|under|3.5",
@@ -3736,6 +5056,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    6,
+    6
+   ],
+   "cartoes": [
+    4,
+    1
+   ],
+   "chutes_no_gol": [
+    5,
+    5
    ]
   },
   "real": "1 gol"
@@ -3756,14 +5088,27 @@
   "odd_minima": 1.71,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    2,
+    3
+   ],
+   "cartoes": [
+    4,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "6 cartões"
  },
  {
   "chave": "I1-2026-12-20-Venezia-Monza|chutes_fora|under|5.5",
@@ -3781,14 +5126,27 @@
   "odd_minima": 1.72,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    2,
+    3
+   ],
+   "cartoes": [
+    4,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "4 chutes no gol"
  },
  {
   "chave": "I1-2026-12-20-Venezia-Monza|esc_total|over|6.5",
@@ -3806,14 +5164,27 @@
   "odd_minima": 1.43,
   "confianca": "alta",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    2,
+    3
+   ],
+   "cartoes": [
+    4,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "I1-2026-12-20-Venezia-Monza|chutes_total|under|11.5",
@@ -3831,14 +5202,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    2,
+    3
+   ],
+   "cartoes": [
+    4,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "N1-2026-12-20-Cambuur-Groningen|chutes_fora|under|7.5",
@@ -3856,14 +5240,27 @@
   "odd_minima": 1.43,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "3 chutes no gol"
  },
  {
   "chave": "N1-2026-12-20-Cambuur-Groningen|esc_total|over|7.5",
@@ -3881,14 +5278,27 @@
   "odd_minima": 1.79,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "13 escanteios"
  },
  {
   "chave": "N1-2026-12-20-Cambuur-Groningen|chutes_total|under|12.5",
@@ -3906,14 +5316,27 @@
   "odd_minima": 1.51,
   "confianca": "alta",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "6 chutes no gol"
  },
  {
   "chave": "N1-2026-12-20-Cambuur-Groningen|btts|sim",
@@ -3937,6 +5360,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
   },
   "real": "1 x 2"
@@ -3957,14 +5392,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 4",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    4,
+    1
+   ],
+   "cartoes": [
+    4,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    7
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "N1-2026-12-20-Feyenoord-Twente|chutes_total|over|8.5",
@@ -3982,14 +5430,27 @@
   "odd_minima": 1.53,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 4",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    4,
+    1
+   ],
+   "cartoes": [
+    4,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    7
    ]
-  }
+  },
+  "real": "10 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-20-Vallecano-Malaga|gols_total|over|1.5",
@@ -4013,6 +5474,18 @@
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    12,
+    7
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    8,
+    4
    ]
   },
   "real": "5 gols"
@@ -4033,14 +5506,27 @@
   "odd_minima": 1.51,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "9 cartões"
  },
  {
   "chave": "I1-2026-12-20-Fiorentina-Bologna|chutes_casa|over|3.5",
@@ -4058,14 +5544,27 @@
   "odd_minima": 1.64,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "I1-2026-12-20-Fiorentina-Bologna|esc_fora|under|5.5",
@@ -4083,14 +5582,27 @@
   "odd_minima": 1.7,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "I1-2026-12-20-Fiorentina-Bologna|esc_total|under|11.5",
@@ -4108,14 +5620,27 @@
   "odd_minima": 1.63,
   "confianca": "média",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "10 escanteios"
  },
  {
   "chave": "I1-2026-12-20-Fiorentina-Bologna|gols_total|under|3.5",
@@ -4139,6 +5664,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
   },
   "real": "4 gols"
@@ -4159,8 +5696,27 @@
   "odd_minima": 1.52,
   "confianca": "alta",
   "publicado_em": "2026-12-20T06:14-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "3 x 0",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ],
+   "escanteios": [
+    11,
+    1
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    7,
+    0
+   ]
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "P1-2026-12-19-Arouca-Casa_Pia|chutes_fora|over|2.5",
@@ -4178,14 +5734,27 @@
   "odd_minima": 1.81,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    9,
+    3
+   ],
+   "cartoes": [
+    0,
+    3
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
-  }
+  },
+  "real": "5 chutes no gol"
  },
  {
   "chave": "P1-2026-12-19-Arouca-Casa_Pia|card_fora|over|1.5",
@@ -4203,14 +5772,27 @@
   "odd_minima": 1.47,
   "confianca": "alta",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    9,
+    3
+   ],
+   "cartoes": [
+    0,
+    3
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "P1-2026-12-19-Arouca-Casa_Pia|esc_fora|under|4.5",
@@ -4228,14 +5810,27 @@
   "odd_minima": 1.48,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    9,
+    3
+   ],
+   "cartoes": [
+    0,
+    3
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
-  }
+  },
+  "real": "3 escanteios"
  },
  {
   "chave": "P1-2026-12-19-Arouca-Casa_Pia|chutes_total|under|9.5",
@@ -4253,14 +5848,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    9,
+    3
+   ],
+   "cartoes": [
+    0,
+    3
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "N1-2026-12-19-Utrecht-Heerenveen|chutes_fora|under|7.5",
@@ -4278,14 +5886,27 @@
   "odd_minima": 1.62,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    2,
+    6
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
-  }
+  },
+  "real": "6 chutes no gol"
  },
  {
   "chave": "N1-2026-12-19-Utrecht-Heerenveen|card_casa|under|2.5",
@@ -4303,14 +5924,27 @@
   "odd_minima": 1.51,
   "confianca": "alta",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    2,
+    6
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
-  }
+  },
+  "real": "1 cartão"
  },
  {
   "chave": "N1-2026-12-19-Utrecht-Heerenveen|esc_fora|under|6.5",
@@ -4328,14 +5962,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    2,
+    6
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
-  }
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "N1-2026-12-19-Utrecht-Heerenveen|chutes_total|under|12.5",
@@ -4353,14 +6000,27 @@
   "odd_minima": 1.52,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    2,
+    6
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
-  }
+  },
+  "real": "8 chutes no gol"
  },
  {
   "chave": "N1-2026-12-19-Utrecht-Heerenveen|btts|sim",
@@ -4384,6 +6044,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    2,
+    6
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
   },
   "real": "0 x 0"
@@ -4410,6 +6082,18 @@
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
   },
   "real": "2 gols no 1º tempo"
@@ -4430,14 +6114,27 @@
   "odd_minima": 1.66,
   "confianca": "alta",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-19-Barcelona-Sociedad|card_casa|over|1.5",
@@ -4455,14 +6152,27 @@
   "odd_minima": 1.64,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
-  }
+  },
+  "real": "1 cartão"
  },
  {
   "chave": "SP1-2026-12-19-Barcelona-Sociedad|esc_casa|under|8.5",
@@ -4480,14 +6190,27 @@
   "odd_minima": 1.53,
   "confianca": "alta",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
-  }
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "SP1-2026-12-19-Barcelona-Sociedad|esc_total|under|13.5",
@@ -4505,14 +6228,27 @@
   "odd_minima": 1.7,
   "confianca": "alta",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
-  }
+  },
+  "real": "10 escanteios"
  },
  {
   "chave": "SP1-2026-12-19-Barcelona-Sociedad|chutes_total|under|13.5",
@@ -4530,14 +6266,27 @@
   "odd_minima": 1.71,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
-  }
+  },
+  "real": "11 chutes no gol"
  },
  {
   "chave": "I1-2026-12-19-Roma-Juventus|card_total|over|2.5",
@@ -4555,14 +6304,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 3",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    8,
+    3
+   ],
+   "cartoes": [
+    3,
+    1
+   ],
+   "chutes_no_gol": [
+    5,
+    10
    ]
-  }
+  },
+  "real": "4 cartões"
  },
  {
   "chave": "I1-2026-12-19-Roma-Juventus|esc_casa|under|6.5",
@@ -4580,14 +6342,27 @@
   "odd_minima": 1.65,
   "confianca": "média",
   "publicado_em": "2026-12-19T16:06-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "0 x 3",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    8,
+    3
+   ],
+   "cartoes": [
+    3,
+    1
+   ],
+   "chutes_no_gol": [
+    5,
+    10
    ]
-  }
+  },
+  "real": "8 escanteios"
  },
  {
   "chave": "P1-2026-12-19-Alverca-Gil_Vicente|gols_1t|over|0.5",
@@ -4611,6 +6386,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    6
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
   },
   "real": "0 gols no 1º tempo"
@@ -4631,14 +6418,27 @@
   "odd_minima": 1.43,
   "confianca": "alta",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    6
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "P1-2026-12-19-Alverca-Gil_Vicente|chutes_fora|under|4.5",
@@ -4656,14 +6456,27 @@
   "odd_minima": 1.47,
   "confianca": "alta",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    6
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "4 chutes no gol"
  },
  {
   "chave": "P1-2026-12-19-Alverca-Gil_Vicente|card_fora|under|3.5",
@@ -4681,14 +6494,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    6
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    3,
+    4
    ]
-  }
+  },
+  "real": "1 cartão"
  },
  {
   "chave": "N1-2026-12-19-For_Sittard-Sparta_Rotterdam|chutes_fora|under|7.5",
@@ -4706,14 +6532,27 @@
   "odd_minima": 1.63,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    12,
+    4
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
-  }
+  },
+  "real": "5 chutes no gol"
  },
  {
   "chave": "N1-2026-12-19-For_Sittard-Sparta_Rotterdam|gols_total|over|2.5",
@@ -4737,6 +6576,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    12,
+    4
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
   },
   "real": "3 gols"
@@ -4763,6 +6614,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    12,
+    4
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    4,
+    5
    ]
   },
   "real": "1 x 2"
@@ -4783,14 +6646,27 @@
   "odd_minima": 1.47,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    3
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    8,
+    0
    ]
-  }
+  },
+  "real": "6 cartões"
  },
  {
   "chave": "D1-2026-12-19-RB_Leipzig-Dortmund|chutes_casa|over|4.5",
@@ -4808,14 +6684,27 @@
   "odd_minima": 1.69,
   "confianca": "alta",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    3
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    8,
+    0
    ]
-  }
+  },
+  "real": "8 chutes no gol"
  },
  {
   "chave": "D1-2026-12-19-RB_Leipzig-Dortmund|card_fora|under|2.5",
@@ -4833,14 +6722,27 @@
   "odd_minima": 1.52,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    3
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    8,
+    0
    ]
-  }
+  },
+  "real": "4 cartões"
  },
  {
   "chave": "D1-2026-12-19-RB_Leipzig-Dortmund|esc_total|over|8.5",
@@ -4858,14 +6760,27 @@
   "odd_minima": 1.57,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    3
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    8,
+    0
    ]
-  }
+  },
+  "real": "10 escanteios"
  },
  {
   "chave": "E0-2026-12-19-Liverpool-Tottenham|chutes_casa|over|3.5",
@@ -4883,14 +6798,27 @@
   "odd_minima": 1.53,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    4,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "E0-2026-12-19-Liverpool-Tottenham|card_fora|over|1.5",
@@ -4908,14 +6836,27 @@
   "odd_minima": 1.63,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    4,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "E0-2026-12-19-Liverpool-Tottenham|esc_casa|under|6.5",
@@ -4933,14 +6874,27 @@
   "odd_minima": 1.55,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    4,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "7 escanteios"
  },
  {
   "chave": "E0-2026-12-19-Liverpool-Tottenham|esc_total|under|12.5",
@@ -4958,14 +6912,27 @@
   "odd_minima": 1.55,
   "confianca": "alta",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    4,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "12 escanteios"
  },
  {
   "chave": "E0-2026-12-19-Liverpool-Tottenham|chutes_total|over|6.5",
@@ -4983,14 +6950,27 @@
   "odd_minima": 1.65,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    4,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
-  }
+  },
+  "real": "14 chutes no gol"
  },
  {
   "chave": "E0-2026-12-19-Liverpool-Tottenham|gols_total|over|1.5",
@@ -5014,6 +6994,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    4,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    7
    ]
   },
   "real": "3 gols"
@@ -5040,6 +7032,18 @@
    "intervalo": [
     1,
     3
+   ],
+   "escanteios": [
+    3,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
   },
   "real": "4 gols no 1º tempo"
@@ -5060,14 +7064,27 @@
   "odd_minima": 1.6,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     3
+   ],
+   "escanteios": [
+    3,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
-  }
+  },
+  "real": "9 cartões"
  },
  {
   "chave": "SP1-2026-12-19-Osasuna-Villarreal|card_casa|under|3.5",
@@ -5085,14 +7102,27 @@
   "odd_minima": 1.68,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     3
+   ],
+   "escanteios": [
+    3,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
-  }
+  },
+  "real": "5 cartões"
  },
  {
   "chave": "SP1-2026-12-19-Osasuna-Villarreal|esc_fora|under|5.5",
@@ -5110,14 +7140,27 @@
   "odd_minima": 1.71,
   "confianca": "média",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     3
+   ],
+   "escanteios": [
+    3,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "SP1-2026-12-19-Osasuna-Villarreal|chutes_total|over|5.5",
@@ -5135,14 +7178,27 @@
   "odd_minima": 1.53,
   "confianca": "alta",
   "publicado_em": "2026-12-19T14:20-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     3
+   ],
+   "escanteios": [
+    3,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
-  }
+  },
+  "real": "12 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-19-Osasuna-Villarreal|gols_total|over|1.5",
@@ -5166,6 +7222,18 @@
    "intervalo": [
     1,
     3
+   ],
+   "escanteios": [
+    3,
+    5
+   ],
+   "cartoes": [
+    5,
+    4
+   ],
+   "chutes_no_gol": [
+    6,
+    6
    ]
   },
   "real": "4 gols"
@@ -5186,14 +7254,27 @@
   "odd_minima": 1.48,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    4,
+    3
    ]
-  }
+  },
+  "real": "0 cartões"
  },
  {
   "chave": "I1-2026-12-19-Milan-Como|chutes_casa|over|3.5",
@@ -5211,14 +7292,27 @@
   "odd_minima": 1.63,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    4,
+    3
    ]
-  }
+  },
+  "real": "4 chutes no gol"
  },
  {
   "chave": "I1-2026-12-19-Milan-Como|card_casa|over|0.5",
@@ -5236,14 +7330,27 @@
   "odd_minima": 1.48,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    4,
+    3
    ]
-  }
+  },
+  "real": "0 cartões"
  },
  {
   "chave": "I1-2026-12-19-Milan-Como|chutes_total|over|7.5",
@@ -5261,14 +7368,27 @@
   "odd_minima": 1.52,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    4,
+    3
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "N1-2026-12-19-Excelsior-AZ_Alkmaar|card_fora|over|0.5",
@@ -5286,14 +7406,27 @@
   "odd_minima": 1.49,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    6,
+    5
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "0 cartões"
  },
  {
   "chave": "N1-2026-12-19-Excelsior-AZ_Alkmaar|esc_fora|under|7.5",
@@ -5311,14 +7444,27 @@
   "odd_minima": 1.57,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    6,
+    5
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "N1-2026-12-19-Excelsior-AZ_Alkmaar|esc_total|over|8.5",
@@ -5336,14 +7482,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 3",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    6,
+    5
+   ],
+   "cartoes": [
+    1,
+    0
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "11 escanteios"
  },
  {
   "chave": "SP1-2026-12-19-Valencia-Espanol|card_total|under|7.5",
@@ -5361,14 +7520,27 @@
   "odd_minima": 1.56,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    7,
+    7
+   ],
+   "cartoes": [
+    5,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    6
    ]
-  }
+  },
+  "real": "7 cartões"
  },
  {
   "chave": "SP1-2026-12-19-Valencia-Espanol|card_fora|under|3.5",
@@ -5386,14 +7558,27 @@
   "odd_minima": 1.62,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    7,
+    7
+   ],
+   "cartoes": [
+    5,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    6
    ]
-  }
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "SP1-2026-12-19-Valencia-Espanol|gols_total|over|1.5",
@@ -5417,6 +7602,18 @@
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    7,
+    7
+   ],
+   "cartoes": [
+    5,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    6
    ]
   },
   "real": "2 gols"
@@ -5437,14 +7634,27 @@
   "odd_minima": 1.78,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    14,
+    3
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    8,
+    3
    ]
-  }
+  },
+  "real": "8 chutes no gol"
  },
  {
   "chave": "E0-2026-12-19-Bournemouth-Coventry|esc_fora|over|2.5",
@@ -5462,14 +7672,27 @@
   "odd_minima": 1.54,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    14,
+    3
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    8,
+    3
    ]
-  }
+  },
+  "real": "3 escanteios"
  },
  {
   "chave": "E0-2026-12-19-Bournemouth-Coventry|esc_total|over|7.5",
@@ -5487,14 +7710,27 @@
   "odd_minima": 1.56,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    14,
+    3
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    8,
+    3
    ]
-  }
+  },
+  "real": "17 escanteios"
  },
  {
   "chave": "E0-2026-12-19-Bournemouth-Coventry|gols_total|over|1.5",
@@ -5518,6 +7754,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    14,
+    3
+   ],
+   "cartoes": [
+    1,
+    1
+   ],
+   "chutes_no_gol": [
+    8,
+    3
    ]
   },
   "real": "2 gols"
@@ -5538,14 +7786,27 @@
   "odd_minima": 1.55,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    1
+   ],
+   "cartoes": [
+    3,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    2
    ]
-  }
+  },
+  "real": "7 cartões"
  },
  {
   "chave": "E0-2026-12-19-Leeds-Fulham|chutes_casa|over|2.5",
@@ -5563,14 +7824,27 @@
   "odd_minima": 1.53,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    1
+   ],
+   "cartoes": [
+    3,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    2
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "E0-2026-12-19-Leeds-Fulham|card_casa|over|0.5",
@@ -5588,14 +7862,27 @@
   "odd_minima": 1.64,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    1
+   ],
+   "cartoes": [
+    3,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    2
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "E0-2026-12-19-Leeds-Fulham|esc_fora|under|5.5",
@@ -5613,14 +7900,27 @@
   "odd_minima": 1.44,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    1
+   ],
+   "cartoes": [
+    3,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    2
    ]
-  }
+  },
+  "real": "1 escanteio"
  },
  {
   "chave": "E0-2026-12-19-Leeds-Fulham|chutes_total|over|5.5",
@@ -5638,14 +7938,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    1
+   ],
+   "cartoes": [
+    3,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    2
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "E0-2026-12-19-Leeds-Fulham|gols_total|over|1.5",
@@ -5669,6 +7982,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    5,
+    1
+   ],
+   "cartoes": [
+    3,
+    4
+   ],
+   "chutes_no_gol": [
+    7,
+    2
    ]
   },
   "real": "3 gols"
@@ -5689,14 +8014,27 @@
   "odd_minima": 1.58,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "5 chutes no gol"
  },
  {
   "chave": "E0-2026-12-19-Man_City-Hull|card_fora|under|3.5",
@@ -5714,14 +8052,27 @@
   "odd_minima": 1.65,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "4 cartões"
  },
  {
   "chave": "E0-2026-12-19-Man_City-Hull|esc_casa|under|8.5",
@@ -5739,14 +8090,27 @@
   "odd_minima": 1.79,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "E0-2026-12-19-Man_City-Hull|esc_total|under|13.5",
@@ -5764,14 +8128,27 @@
   "odd_minima": 1.51,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "9 escanteios"
  },
  {
   "chave": "E0-2026-12-19-Man_City-Hull|chutes_total|under|10.5",
@@ -5789,14 +8166,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "E0-2026-12-19-Man_City-Hull|gols_total|under|3.5",
@@ -5820,6 +8210,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
   },
   "real": "3 gols"
@@ -5840,14 +8242,27 @@
   "odd_minima": 1.68,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 3",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    5,
+    3
+   ],
+   "cartoes": [
+    0,
+    1
+   ],
+   "chutes_no_gol": [
+    5,
+    11
    ]
-  }
+  },
+  "real": "1 cartão"
  },
  {
   "chave": "E1-2026-12-19-Burnley-Stoke|gols_total|over|1.5",
@@ -5871,6 +8286,18 @@
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    5,
+    3
+   ],
+   "cartoes": [
+    0,
+    1
+   ],
+   "chutes_no_gol": [
+    5,
+    11
    ]
   },
   "real": "6 gols"
@@ -5891,14 +8318,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "5 cartões"
  },
  {
   "chave": "E1-2026-12-19-Derby-Lincoln|chutes_fora|under|4.5",
@@ -5916,14 +8356,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "3 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Derby-Lincoln|esc_fora|under|5.5",
@@ -5941,14 +8394,27 @@
   "odd_minima": 1.44,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "7 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Derby-Lincoln|esc_total|under|13.5",
@@ -5966,14 +8432,27 @@
   "odd_minima": 1.69,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
-  }
+  },
+  "real": "13 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Derby-Lincoln|gols_total|under|3.5",
@@ -5997,6 +8476,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    7
+   ],
+   "cartoes": [
+    3,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    3
    ]
   },
   "real": "2 gols"
@@ -6017,14 +8508,27 @@
   "odd_minima": 1.54,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    1
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "E1-2026-12-19-Middlesbrough-Portsmouth|chutes_fora|over|1.5",
@@ -6042,14 +8546,27 @@
   "odd_minima": 1.46,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    1
    ]
-  }
+  },
+  "real": "1 chute no gol"
  },
  {
   "chave": "E1-2026-12-19-Middlesbrough-Portsmouth|chutes_total|over|5.5",
@@ -6067,14 +8584,27 @@
   "odd_minima": 1.52,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 0",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    6,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    3,
+    1
    ]
-  }
+  },
+  "real": "4 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Norwich-Wolves|chutes_fora|under|4.5",
@@ -6092,14 +8622,27 @@
   "odd_minima": 1.51,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    9
+   ],
+   "cartoes": [
+    6,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    7
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Norwich-Wolves|card_casa|under|2.5",
@@ -6117,14 +8660,27 @@
   "odd_minima": 1.62,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    9
+   ],
+   "cartoes": [
+    6,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    7
    ]
-  }
+  },
+  "real": "6 cartões"
  },
  {
   "chave": "E1-2026-12-19-Norwich-Wolves|esc_total|over|7.5",
@@ -6142,14 +8698,27 @@
   "odd_minima": 1.66,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    9
+   ],
+   "cartoes": [
+    6,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    7
    ]
-  }
+  },
+  "real": "12 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Norwich-Wolves|chutes_total|over|6.5",
@@ -6167,14 +8736,27 @@
   "odd_minima": 1.55,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    9
+   ],
+   "cartoes": [
+    6,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    7
    ]
-  }
+  },
+  "real": "11 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Norwich-Wolves|gols_total|under|3.5",
@@ -6198,6 +8780,18 @@
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    9
+   ],
+   "cartoes": [
+    6,
+    2
+   ],
+   "chutes_no_gol": [
+    4,
+    7
    ]
   },
   "real": "4 gols"
@@ -6218,14 +8812,27 @@
   "odd_minima": 1.51,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    1,
+    6
+   ],
+   "chutes_no_gol": [
+    9,
+    7
    ]
-  }
+  },
+  "real": "7 cartões"
  },
  {
   "chave": "E1-2026-12-19-Southampton-Blackburn|chutes_casa|under|5.5",
@@ -6243,14 +8850,27 @@
   "odd_minima": 1.59,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    1,
+    6
+   ],
+   "chutes_no_gol": [
+    9,
+    7
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Southampton-Blackburn|card_fora|under|3.5",
@@ -6268,14 +8888,27 @@
   "odd_minima": 1.68,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    1,
+    6
+   ],
+   "chutes_no_gol": [
+    9,
+    7
    ]
-  }
+  },
+  "real": "6 cartões"
  },
  {
   "chave": "E1-2026-12-19-Southampton-Blackburn|esc_fora|under|5.5",
@@ -6293,14 +8926,27 @@
   "odd_minima": 1.57,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    1,
+    6
+   ],
+   "chutes_no_gol": [
+    9,
+    7
    ]
-  }
+  },
+  "real": "5 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Southampton-Blackburn|esc_total|under|12.5",
@@ -6318,14 +8964,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    1,
+    6
+   ],
+   "chutes_no_gol": [
+    9,
+    7
    ]
-  }
+  },
+  "real": "12 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Southampton-Blackburn|chutes_total|over|6.5",
@@ -6343,14 +9002,27 @@
   "odd_minima": 1.48,
   "confianca": "alta",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    7,
+    5
+   ],
+   "cartoes": [
+    1,
+    6
+   ],
+   "chutes_no_gol": [
+    9,
+    7
    ]
-  }
+  },
+  "real": "16 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Wrexham-QPR|chutes_fora|under|4.5",
@@ -6368,14 +9040,27 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    3,
+    4
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    4,
+    1
    ]
-  }
+  },
+  "real": "1 chute no gol"
  },
  {
   "chave": "E1-2026-12-19-Wrexham-QPR|esc_fora|under|5.5",
@@ -6393,14 +9078,27 @@
   "odd_minima": 1.48,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    3,
+    4
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    4,
+    1
    ]
-  }
+  },
+  "real": "4 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Wrexham-QPR|chutes_total|over|6.5",
@@ -6418,14 +9116,27 @@
   "odd_minima": 1.66,
   "confianca": "média",
   "publicado_em": "2026-12-19T11:58-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    3,
+    4
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    4,
+    1
    ]
-  }
+  },
+  "real": "5 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Wrexham-QPR|gols_total|over|1.5",
@@ -6449,6 +9160,18 @@
    "intervalo": [
     0,
     0
+   ],
+   "escanteios": [
+    3,
+    4
+   ],
+   "cartoes": [
+    2,
+    1
+   ],
+   "chutes_no_gol": [
+    4,
+    1
    ]
   },
   "real": "3 gols"
@@ -6469,14 +9192,27 @@
   "odd_minima": 1.56,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    6,
+    0
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    6,
+    7
    ]
-  }
+  },
+  "real": "6 chutes no gol"
  },
  {
   "chave": "D1-2026-12-19-Augsburg-Paderborn|esc_total|over|8.5",
@@ -6494,14 +9230,27 @@
   "odd_minima": 1.51,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    6,
+    0
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    6,
+    7
    ]
-  }
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "D1-2026-12-19-Elversberg-Hamburg|chutes_fora|over|2.5",
@@ -6519,8 +9268,27 @@
   "odd_minima": 1.47,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ],
+   "escanteios": [
+    6,
+    5
+   ],
+   "cartoes": [
+    2,
+    5
+   ],
+   "chutes_no_gol": [
+    7,
+    3
+   ]
+  },
+  "real": "3 chutes no gol"
  },
  {
   "chave": "D1-2026-12-19-Elversberg-Hamburg|esc_casa|over|3.5",
@@ -6538,8 +9306,27 @@
   "odd_minima": 1.58,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ],
+   "escanteios": [
+    6,
+    5
+   ],
+   "cartoes": [
+    2,
+    5
+   ],
+   "chutes_no_gol": [
+    7,
+    3
+   ]
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "D1-2026-12-19-Leverkusen-Ein_Frankfurt|gols_total|under|4.5",
@@ -6563,6 +9350,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    6,
+    5
+   ],
+   "cartoes": [
+    1,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    3
    ]
   },
   "real": "5 gols"
@@ -6583,14 +9382,27 @@
   "odd_minima": 1.53,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    10,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    6,
+    4
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "D1-2026-12-19-Mainz-FC_Koln|card_casa|under|2.5",
@@ -6608,14 +9420,27 @@
   "odd_minima": 1.48,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    10,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    6,
+    4
    ]
-  }
+  },
+  "real": "1 cartão"
  },
  {
   "chave": "D1-2026-12-19-Mainz-FC_Koln|esc_total|over|8.5",
@@ -6633,14 +9458,27 @@
   "odd_minima": 1.49,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    10,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    6,
+    4
    ]
-  }
+  },
+  "real": "14 escanteios"
  },
  {
   "chave": "D1-2026-12-19-Mainz-FC_Koln|chutes_total|over|8.5",
@@ -6658,14 +9496,27 @@
   "odd_minima": 1.56,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 2",
   "estatisticas": {
    "intervalo": [
     2,
     1
+   ],
+   "escanteios": [
+    10,
+    4
+   ],
+   "cartoes": [
+    1,
+    2
+   ],
+   "chutes_no_gol": [
+    6,
+    4
    ]
-  }
+  },
+  "real": "10 chutes no gol"
  },
  {
   "chave": "I1-2026-12-19-Sassuolo-Parma|card_casa|over|0.5",
@@ -6683,14 +9534,27 @@
   "odd_minima": 1.45,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "4 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    10,
+    3
+   ],
+   "cartoes": [
+    2,
+    6
+   ],
+   "chutes_no_gol": [
+    8,
+    2
    ]
-  }
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "I1-2026-12-19-Sassuolo-Parma|esc_fora|over|2.5",
@@ -6708,14 +9572,27 @@
   "odd_minima": 1.47,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "4 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    10,
+    3
+   ],
+   "cartoes": [
+    2,
+    6
+   ],
+   "chutes_no_gol": [
+    8,
+    2
    ]
-  }
+  },
+  "real": "3 escanteios"
  },
  {
   "chave": "I1-2026-12-19-Sassuolo-Parma|esc_total|over|7.5",
@@ -6733,14 +9610,27 @@
   "odd_minima": 1.44,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "4 x 1",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    10,
+    3
+   ],
+   "cartoes": [
+    2,
+    6
+   ],
+   "chutes_no_gol": [
+    8,
+    2
    ]
-  }
+  },
+  "real": "13 escanteios"
  },
  {
   "chave": "I1-2026-12-19-Sassuolo-Parma|gols_total|under|3.5",
@@ -6764,6 +9654,18 @@
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    10,
+    3
+   ],
+   "cartoes": [
+    2,
+    6
+   ],
+   "chutes_no_gol": [
+    8,
+    2
    ]
   },
   "real": "5 gols"
@@ -6784,14 +9686,27 @@
   "odd_minima": 1.53,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "4 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    10,
+    3
    ]
-  }
+  },
+  "real": "3 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-19-Sevilla-Santander|esc_fora|over|2.5",
@@ -6809,14 +9724,27 @@
   "odd_minima": 1.68,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "4 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    10,
+    3
    ]
-  }
+  },
+  "real": "2 escanteios"
  },
  {
   "chave": "SP1-2026-12-19-Sevilla-Santander|chutes_total|under|10.5",
@@ -6834,14 +9762,27 @@
   "odd_minima": 1.56,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "4 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    10,
+    3
    ]
-  }
+  },
+  "real": "13 chutes no gol"
  },
  {
   "chave": "SP1-2026-12-19-Sevilla-Santander|gols_total|under|4.5",
@@ -6865,6 +9806,18 @@
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    6,
+    2
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    10,
+    3
    ]
   },
   "real": "4 gols"
@@ -6885,14 +9838,27 @@
   "odd_minima": 1.47,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 4",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    8
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    3,
+    10
    ]
-  }
+  },
+  "real": "3 chutes no gol"
  },
  {
   "chave": "E0-2026-12-19-Brentford-Newcastle|card_fora|over|1.5",
@@ -6910,14 +9876,27 @@
   "odd_minima": 1.65,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 4",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    8
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    3,
+    10
    ]
-  }
+  },
+  "real": "4 cartões"
  },
  {
   "chave": "E0-2026-12-19-Brentford-Newcastle|esc_fora|under|5.5",
@@ -6935,14 +9914,27 @@
   "odd_minima": 1.76,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 4",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    8
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    3,
+    10
    ]
-  }
+  },
+  "real": "8 escanteios"
  },
  {
   "chave": "E0-2026-12-19-Brentford-Newcastle|gols_total|under|3.5",
@@ -6966,6 +9958,18 @@
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    8
+   ],
+   "cartoes": [
+    1,
+    4
+   ],
+   "chutes_no_gol": [
+    3,
+    10
    ]
   },
   "real": "5 gols"
@@ -6986,14 +9990,27 @@
   "odd_minima": 1.44,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    12,
+    2
+   ],
+   "cartoes": [
+    0,
+    1
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
-  }
+  },
+  "real": "6 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Birmingham-West_Ham|esc_fora|under|6.5",
@@ -7011,14 +10028,27 @@
   "odd_minima": 1.46,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    12,
+    2
+   ],
+   "cartoes": [
+    0,
+    1
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
-  }
+  },
+  "real": "2 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Birmingham-West_Ham|esc_total|over|7.5",
@@ -7036,14 +10066,27 @@
   "odd_minima": 1.49,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "0 x 2",
   "estatisticas": {
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    12,
+    2
+   ],
+   "cartoes": [
+    0,
+    1
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
-  }
+  },
+  "real": "14 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Birmingham-West_Ham|gols_total|under|4.5",
@@ -7067,6 +10110,18 @@
    "intervalo": [
     0,
     1
+   ],
+   "escanteios": [
+    12,
+    2
+   ],
+   "cartoes": [
+    0,
+    1
+   ],
+   "chutes_no_gol": [
+    2,
+    6
    ]
   },
   "real": "2 gols"
@@ -7087,14 +10142,27 @@
   "odd_minima": 1.69,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 4",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    6
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    6,
+    9
    ]
-  }
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "E1-2026-12-19-Bristol_City-Cardiff|esc_fora|under|7.5",
@@ -7112,14 +10180,27 @@
   "odd_minima": 1.59,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 4",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    6
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    6,
+    9
    ]
-  }
+  },
+  "real": "6 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Bristol_City-Cardiff|gols_total|under|3.5",
@@ -7143,6 +10224,18 @@
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    3,
+    6
+   ],
+   "cartoes": [
+    2,
+    2
+   ],
+   "chutes_no_gol": [
+    6,
+    9
    ]
   },
   "real": "5 gols"
@@ -7163,14 +10256,27 @@
   "odd_minima": 1.55,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    14,
+    2
+   ],
+   "cartoes": [
+    1,
+    6
+   ],
+   "chutes_no_gol": [
+    9,
+    2
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Millwall-Charlton|esc_casa|under|7.5",
@@ -7188,14 +10294,27 @@
   "odd_minima": 1.63,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     1
+   ],
+   "escanteios": [
+    14,
+    2
+   ],
+   "cartoes": [
+    1,
+    6
+   ],
+   "chutes_no_gol": [
+    9,
+    2
    ]
-  }
+  },
+  "real": "14 escanteios"
  },
  {
   "chave": "E1-2026-12-19-Swansea-Preston|card_total|under|5.5",
@@ -7213,14 +10332,27 @@
   "odd_minima": 1.45,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    6,
+    5
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "6 cartões"
  },
  {
   "chave": "E1-2026-12-19-Swansea-Preston|chutes_casa|under|6.5",
@@ -7238,14 +10370,27 @@
   "odd_minima": 1.45,
   "confianca": "alta",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 1",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    6,
+    5
+   ],
+   "cartoes": [
+    2,
+    4
+   ],
+   "chutes_no_gol": [
+    5,
+    4
    ]
-  }
+  },
+  "real": "5 chutes no gol"
  },
  {
   "chave": "E1-2026-12-19-Watford-Bolton|gols_1t|under|1.5",
@@ -7269,6 +10414,18 @@
    "intervalo": [
     3,
     1
+   ],
+   "escanteios": [
+    6,
+    10
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
   },
   "real": "4 gols no 1º tempo"
@@ -7289,14 +10446,27 @@
   "odd_minima": 1.6,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     3,
     1
+   ],
+   "escanteios": [
+    6,
+    10
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
-  }
+  },
+  "real": "3 cartões"
  },
  {
   "chave": "E1-2026-12-19-Watford-Bolton|esc_fora|under|5.5",
@@ -7314,14 +10484,27 @@
   "odd_minima": 1.55,
   "confianca": "média",
   "publicado_em": "2026-12-19T06:02-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "3 x 2",
   "estatisticas": {
    "intervalo": [
     3,
     1
+   ],
+   "escanteios": [
+    6,
+    10
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    7,
+    4
    ]
-  }
+  },
+  "real": "10 escanteios"
  },
  {
   "chave": "E1-2026-12-18-West_Brom-Sheffield_United|card_total|under|5.5",
@@ -7339,14 +10522,27 @@
   "odd_minima": 1.65,
   "confianca": "média",
   "publicado_em": "2026-12-18T16:45-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    1
+   ],
+   "cartoes": [
+    2,
+    7
+   ],
+   "chutes_no_gol": [
+    7,
+    0
    ]
-  }
+  },
+  "real": "9 cartões"
  },
  {
   "chave": "E1-2026-12-18-West_Brom-Sheffield_United|card_casa|under|2.5",
@@ -7364,14 +10560,27 @@
   "odd_minima": 1.59,
   "confianca": "média",
   "publicado_em": "2026-12-18T16:45-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    1
+   ],
+   "cartoes": [
+    2,
+    7
+   ],
+   "chutes_no_gol": [
+    7,
+    0
    ]
-  }
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "E1-2026-12-18-West_Brom-Sheffield_United|esc_casa|under|7.5",
@@ -7389,14 +10598,27 @@
   "odd_minima": 1.57,
   "confianca": "média",
   "publicado_em": "2026-12-18T16:45-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    1
+   ],
+   "cartoes": [
+    2,
+    7
+   ],
+   "chutes_no_gol": [
+    7,
+    0
    ]
-  }
+  },
+  "real": "7 escanteios"
  },
  {
   "chave": "E1-2026-12-18-West_Brom-Sheffield_United|chutes_total|over|6.5",
@@ -7414,14 +10636,27 @@
   "odd_minima": 1.79,
   "confianca": "média",
   "publicado_em": "2026-12-18T16:45-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    1
+   ],
+   "cartoes": [
+    2,
+    7
+   ],
+   "chutes_no_gol": [
+    7,
+    0
    ]
-  }
+  },
+  "real": "7 chutes no gol"
  },
  {
   "chave": "E1-2026-12-18-West_Brom-Sheffield_United|gols_total|over|1.5",
@@ -7445,6 +10680,18 @@
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    7,
+    1
+   ],
+   "cartoes": [
+    2,
+    7
+   ],
+   "chutes_no_gol": [
+    7,
+    0
    ]
   },
   "real": "2 gols"
@@ -7465,14 +10712,27 @@
   "odd_minima": 1.53,
   "confianca": "média",
   "publicado_em": "2026-12-18T14:54-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 5",
   "estatisticas": {
    "intervalo": [
     0,
     3
+   ],
+   "escanteios": [
+    8,
+    1
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    8,
+    7
    ]
-  }
+  },
+  "real": "0 cartões"
  },
  {
   "chave": "I1-2026-12-18-Lecce-Inter|chutes_casa|over|3.5",
@@ -7490,14 +10750,27 @@
   "odd_minima": 1.45,
   "confianca": "média",
   "publicado_em": "2026-12-18T14:54-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "1 x 5",
   "estatisticas": {
    "intervalo": [
     0,
     3
+   ],
+   "escanteios": [
+    8,
+    1
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    8,
+    7
    ]
-  }
+  },
+  "real": "8 chutes no gol"
  },
  {
   "chave": "I1-2026-12-18-Lecce-Inter|chutes_total|under|12.5",
@@ -7515,14 +10788,27 @@
   "odd_minima": 1.48,
   "confianca": "alta",
   "publicado_em": "2026-12-18T14:54-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "1 x 5",
   "estatisticas": {
    "intervalo": [
     0,
     3
+   ],
+   "escanteios": [
+    8,
+    1
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    8,
+    7
    ]
-  }
+  },
+  "real": "15 chutes no gol"
  },
  {
   "chave": "I1-2026-12-18-Lecce-Inter|gols_total|under|4.5",
@@ -7546,6 +10832,18 @@
    "intervalo": [
     0,
     3
+   ],
+   "escanteios": [
+    8,
+    1
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    8,
+    7
    ]
   },
   "real": "6 gols"
@@ -7566,14 +10864,27 @@
   "odd_minima": 1.71,
   "confianca": "média",
   "publicado_em": "2026-12-18T14:54-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    8,
+    1
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    9,
+    4
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "D1-2026-12-18-Bayern_Munich-Werder_Bremen|esc_fora|over|2.5",
@@ -7591,14 +10902,27 @@
   "odd_minima": 1.78,
   "confianca": "média",
   "publicado_em": "2026-12-18T14:54-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    8,
+    1
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    9,
+    4
    ]
-  }
+  },
+  "real": "1 escanteio"
  },
  {
   "chave": "D1-2026-12-18-Bayern_Munich-Werder_Bremen|esc_total|under|12.5",
@@ -7616,14 +10940,27 @@
   "odd_minima": 1.56,
   "confianca": "alta",
   "publicado_em": "2026-12-18T14:54-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    8,
+    1
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    9,
+    4
    ]
-  }
+  },
+  "real": "9 escanteios"
  },
  {
   "chave": "D1-2026-12-18-Bayern_Munich-Werder_Bremen|chutes_total|under|13.5",
@@ -7641,14 +10978,27 @@
   "odd_minima": 1.62,
   "confianca": "média",
   "publicado_em": "2026-12-18T14:54-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     1,
     0
+   ],
+   "escanteios": [
+    8,
+    1
+   ],
+   "cartoes": [
+    0,
+    0
+   ],
+   "chutes_no_gol": [
+    9,
+    4
    ]
-  }
+  },
+  "real": "13 chutes no gol"
  },
  {
   "chave": "N1-2026-12-18-Telstar-Willem_II|esc_casa|under|8.5",
@@ -7666,14 +11016,27 @@
   "odd_minima": 1.5,
   "confianca": "alta",
   "publicado_em": "2026-12-18T14:54-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 0",
   "estatisticas": {
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    1,
+    2
+   ],
+   "cartoes": [
+    0,
+    2
+   ],
+   "chutes_no_gol": [
+    2,
+    4
    ]
-  }
+  },
+  "real": "1 escanteio"
  },
  {
   "chave": "N1-2026-12-18-Telstar-Willem_II|btts|sim",
@@ -7697,6 +11060,18 @@
    "intervalo": [
     2,
     0
+   ],
+   "escanteios": [
+    1,
+    2
+   ],
+   "cartoes": [
+    0,
+    2
+   ],
+   "chutes_no_gol": [
+    2,
+    4
    ]
   },
   "real": "2 x 0"
@@ -7717,14 +11092,27 @@
   "odd_minima": 1.64,
   "confianca": "média",
   "publicado_em": "2026-12-18T12:45-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 6",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    8,
+    9
    ]
-  }
+  },
+  "real": "5 cartões"
  },
  {
   "chave": "I1-2026-12-18-Frosinone-Lazio|chutes_fora|under|6.5",
@@ -7742,14 +11130,27 @@
   "odd_minima": 1.46,
   "confianca": "alta",
   "publicado_em": "2026-12-18T12:45-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 6",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    8,
+    9
    ]
-  }
+  },
+  "real": "9 chutes no gol"
  },
  {
   "chave": "I1-2026-12-18-Frosinone-Lazio|card_casa|under|2.5",
@@ -7767,14 +11168,27 @@
   "odd_minima": 1.62,
   "confianca": "média",
   "publicado_em": "2026-12-18T12:45-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 6",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    8,
+    9
    ]
-  }
+  },
+  "real": "2 cartões"
  },
  {
   "chave": "I1-2026-12-18-Frosinone-Lazio|esc_total|under|13.5",
@@ -7792,14 +11206,27 @@
   "odd_minima": 1.46,
   "confianca": "média",
   "publicado_em": "2026-12-18T12:45-03:00",
-  "resultado": null,
+  "resultado": "green",
   "placar": "2 x 6",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    8,
+    9
    ]
-  }
+  },
+  "real": "9 escanteios"
  },
  {
   "chave": "I1-2026-12-18-Frosinone-Lazio|chutes_total|under|12.5",
@@ -7817,14 +11244,27 @@
   "odd_minima": 1.72,
   "confianca": "média",
   "publicado_em": "2026-12-18T12:45-03:00",
-  "resultado": null,
+  "resultado": "red",
   "placar": "2 x 6",
   "estatisticas": {
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    8,
+    9
    ]
-  }
+  },
+  "real": "17 chutes no gol"
  },
  {
   "chave": "I1-2026-12-18-Frosinone-Lazio|gols_total|under|4.5",
@@ -7848,6 +11288,18 @@
    "intervalo": [
     0,
     2
+   ],
+   "escanteios": [
+    5,
+    4
+   ],
+   "cartoes": [
+    2,
+    3
+   ],
+   "chutes_no_gol": [
+    8,
+    9
    ]
   },
   "real": "8 gols"
