@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T17:51-03:00",
+ "gerado_em": "2026-12-22T20:34-03:00",
  "dados_ate": "2026-12-21",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -2551,6 +2551,438 @@
    "dados_suficientes": true
   },
   {
+   "id": "E0-2026-12-26-Tottenham-Bournemouth",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "pais": "Inglaterra",
+   "data": "2026-12-26",
+   "hora": "12:00",
+   "mandante": "Tottenham",
+   "visitante": "Bournemouth",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.68,
+    "gols_visitante": 1.21,
+    "prob": {
+     "casa": 0.485,
+     "empate": 0.24,
+     "fora": 0.275,
+     "over15": 0.784,
+     "over25": 0.553,
+     "over35": 0.329,
+     "btts": 0.572
+    },
+    "gols_1t_esperados": 1.27,
+    "prob_1t": {
+     "over05": 0.72,
+     "over15": 0.363
+    },
+    "escanteios_esperados": 9.9,
+    "escanteios_mandante": 5.9,
+    "escanteios_visitante": 3.9,
+    "prob_escanteios": {
+     "over85": 0.651,
+     "over95": 0.524,
+     "over105": 0.399
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.707,
+     "visitante_over35": 0.549
+    },
+    "cartoes_esperados": 3.7,
+    "cartoes_mandante": 1.4,
+    "cartoes_visitante": 2.3,
+    "prob_cartoes": {
+     "over35": 0.497,
+     "over45": 0.305,
+     "over55": 0.164
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.401,
+     "visitante_over15": 0.664
+    },
+    "chutes_esperados": 8.3,
+    "chutes_mandante": 5.0,
+    "chutes_visitante": 3.3,
+    "prob_chutes": {
+     "over65": 0.722,
+     "over75": 0.588,
+     "over85": 0.449,
+     "over95": 0.321
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.731,
+     "visitante_over35": 0.426
+    }
+   },
+   "mandante_info": {
+    "nome": "Tottenham",
+    "posicao": 12,
+    "pontos": 20,
+    "jogos": 16,
+    "forma": "VEEDD",
+    "forma_lado": "VVVEE",
+    "pontos_ultimos5": 5,
+    "momento": -0.25,
+    "jogos_lado": 8,
+    "gols_pro": 1.38,
+    "gols_contra": 1.0,
+    "escanteios_pro": 8.0,
+    "escanteios_contra": 3.5,
+    "cartoes": 1.4,
+    "chutes_no_gol": 5.4,
+    "gols_1t": 0.75,
+    "over25_pct": 25,
+    "btts_pct": 50,
+    "sem_sofrer_pct": 38
+   },
+   "visitante_info": {
+    "nome": "Bournemouth",
+    "posicao": 11,
+    "pontos": 23,
+    "jogos": 16,
+    "forma": "VEDDE",
+    "forma_lado": "DVVVD",
+    "pontos_ultimos5": 5,
+    "momento": -0.44,
+    "jogos_lado": 7,
+    "gols_pro": 1.71,
+    "gols_contra": 2.14,
+    "escanteios_pro": 4.6,
+    "escanteios_contra": 4.0,
+    "cartoes": 2.9,
+    "chutes_no_gol": 4.3,
+    "gols_1t": 1.86,
+    "over25_pct": 100,
+    "btts_pct": 86,
+    "sem_sofrer_pct": 14
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-01-07",
+     "mandante": "Bournemouth",
+     "visitante": "Tottenham",
+     "placar": "3 x 2",
+     "escanteios": 10,
+     "cartoes": 6
+    },
+    {
+     "data": "2025-08-30",
+     "mandante": "Tottenham",
+     "visitante": "Bournemouth",
+     "placar": "0 x 1",
+     "escanteios": 8,
+     "cartoes": 6
+    },
+    {
+     "data": "2025-03-09",
+     "mandante": "Tottenham",
+     "visitante": "Bournemouth",
+     "placar": "2 x 2",
+     "escanteios": 9,
+     "cartoes": 6
+    },
+    {
+     "data": "2024-12-05",
+     "mandante": "Bournemouth",
+     "visitante": "Tottenham",
+     "placar": "1 x 0",
+     "escanteios": 14,
+     "cartoes": 4
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "gols_1t|under|1.5",
+     "mercado": "Menos de 1,5 gols no 1º tempo",
+     "familia": "1º tempo",
+     "prob": 0.691,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.45,
+     "odd_minima": 1.45,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.653
+     },
+     "confianca": "média",
+     "pontuacao": 0.681,
+     "acerto_teste": 0.681,
+     "frequencia_liga": 0.637,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 65% dos últimos jogos da liga",
+      "Gols esperados no 1º tempo: 1,3",
+      "Nesta liga, 44% dos gols saem no 1º tempo",
+      "Gols no 1º tempo por jogo: Tottenham em casa 0,8, Bournemouth fora 1,9"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
+      "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_total|over|2.5",
+     "mercado": "Mais de 2,5 cartões",
+     "familia": "cartões",
+     "prob": 0.693,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.44,
+     "odd_minima": 1.44,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 15,
+      "times": 0.867,
+      "liga": 0.807
+     },
+     "confianca": "alta",
+     "pontuacao": 0.63,
+     "acerto_teste": 0.63,
+     "frequencia_liga": 0.8,
+     "motivos": [
+      "Bateu em 13 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 81% dos últimos jogos da liga",
+      "Cartões esperados: 3,7 no jogo (1,4 do mandante, 2,3 do visitante); média da liga 4,4",
+      "Cartões por jogo: Tottenham em casa 1,4, Bournemouth fora 2,9"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,44 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "chutes_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.637,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.57,
+     "odd_minima": 1.57,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 15,
+      "times": 0.733,
+      "liga": 0.753
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.756,
+     "motivos": [
+      "Bateu em 11 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 75% dos últimos jogos da liga",
+      "Chutes no gol esperados: 8,3 no jogo (5,0 do mandante, 3,3 do visitante)",
+      "Chutes no gol por jogo: Tottenham em casa 5,4, Bournemouth fora 4,3"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,57 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_fora|over|1.5",
+     "mercado": "Visitante: mais de 1,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.671,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.49,
+     "odd_minima": 1.49,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 15,
+      "times": 0.733,
+      "liga": 0.767
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.75,
+     "motivos": [
+      "Bateu em 11 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 77% dos últimos jogos da liga",
+      "Cartões esperados: 3,7 no jogo (1,4 do mandante, 2,3 do visitante); média da liga 4,4",
+      "Cartões por jogo: Tottenham em casa 1,4, Bournemouth fora 2,9"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "esc_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.603,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.66,
+     "odd_minima": 1.66,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.7
+     },
+     "confianca": "média",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.7,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 70% dos últimos jogos da liga",
+      "Escanteios esperados: 9,9 no jogo (5,9 do mandante, 3,9 do visitante); média da liga 9,8",
+      "Tottenham em casa: 8,0 a favor e 3,5 contra",
+      "Bournemouth fora: 4,6 a favor e 4,0 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,66 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|under|11.5",
+     "mercado": "Menos de 11,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.698,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.43,
+     "odd_minima": 1.43,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 15,
+      "times": 0.733,
+      "liga": 0.727
+     },
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.744,
+     "motivos": [
+      "Bateu em 11 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 73% dos últimos jogos da liga",
+      "Escanteios esperados: 9,9 no jogo (5,9 do mandante, 3,9 do visitante); média da liga 9,8",
+      "Tottenham em casa: 8,0 a favor e 3,5 contra",
+      "Bournemouth fora: 4,6 a favor e 4,0 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,43 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|over|7.5",
+     "mercado": "Mais de 7,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.583,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.72,
+     "odd_minima": 1.72,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.66
+     },
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.656,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 66% dos últimos jogos da liga",
+      "Chutes no gol esperados: 8,3 no jogo (5,0 do mandante, 3,3 do visitante)",
+      "Chutes no gol por jogo: Tottenham em casa 5,4, Bournemouth fora 4,3"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,72 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "familia": "gols",
+     "prob": 0.627,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.59,
+     "odd_minima": 1.59,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.673
+     },
+     "confianca": "média",
+     "pontuacao": 0.592,
+     "acerto_teste": 0.592,
+     "frequencia_liga": 0.675,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 67% dos últimos jogos da liga",
+      "Gols esperados: 1,7 x 1,2",
+      "Tottenham em casa: 1,4 gols pró e 1,0 contra por jogo",
+      "Bournemouth fora: 1,7 gols pró e 2,1 contra por jogo",
+      "Mais de 2,5 gols em 25% dos jogos do mandante em casa e 100% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,59 ou maior",
+      "Bournemouth teve mais de 2,5 gols em 100% dos jogos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "res|1x",
+     "mercado": "Dupla chance: mandante ou empate",
+     "familia": "resultado",
+     "prob": 0.572,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.75,
+     "odd_minima": 1.75,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.72
+     },
+     "confianca": "média",
+     "pontuacao": 0.485,
+     "acerto_teste": 0.485,
+     "frequencia_liga": 0.725,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 72% dos últimos jogos da liga",
+      "Gols esperados: 1,7 x 1,2",
+      "Tabela: Tottenham 12º (20 pts), Bournemouth 11º (23 pts)",
+      "Últimos 5: Tottenham VEEDD, Bournemouth VEDDE"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,75 ou maior",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [],
+   "dados_suficientes": true
+  },
+  {
    "id": "E0-2026-12-26-Everton-Sunderland",
    "liga": "E0",
    "liga_nome": "Premier League",
@@ -3008,438 +3440,6 @@
    "dados_suficientes": true
   },
   {
-   "id": "E0-2026-12-26-Tottenham-Bournemouth",
-   "liga": "E0",
-   "liga_nome": "Premier League",
-   "pais": "Inglaterra",
-   "data": "2026-12-26",
-   "hora": "12:00",
-   "mandante": "Tottenham",
-   "visitante": "Bournemouth",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.68,
-    "gols_visitante": 1.21,
-    "prob": {
-     "casa": 0.485,
-     "empate": 0.24,
-     "fora": 0.275,
-     "over15": 0.784,
-     "over25": 0.553,
-     "over35": 0.329,
-     "btts": 0.572
-    },
-    "gols_1t_esperados": 1.27,
-    "prob_1t": {
-     "over05": 0.72,
-     "over15": 0.363
-    },
-    "escanteios_esperados": 9.9,
-    "escanteios_mandante": 5.9,
-    "escanteios_visitante": 3.9,
-    "prob_escanteios": {
-     "over85": 0.651,
-     "over95": 0.524,
-     "over105": 0.399
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.707,
-     "visitante_over35": 0.549
-    },
-    "cartoes_esperados": 3.7,
-    "cartoes_mandante": 1.4,
-    "cartoes_visitante": 2.3,
-    "prob_cartoes": {
-     "over35": 0.497,
-     "over45": 0.305,
-     "over55": 0.164
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.401,
-     "visitante_over15": 0.664
-    },
-    "chutes_esperados": 8.3,
-    "chutes_mandante": 5.0,
-    "chutes_visitante": 3.3,
-    "prob_chutes": {
-     "over65": 0.722,
-     "over75": 0.588,
-     "over85": 0.449,
-     "over95": 0.321
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.731,
-     "visitante_over35": 0.426
-    }
-   },
-   "mandante_info": {
-    "nome": "Tottenham",
-    "posicao": 12,
-    "pontos": 20,
-    "jogos": 16,
-    "forma": "VEEDD",
-    "forma_lado": "VVVEE",
-    "pontos_ultimos5": 5,
-    "momento": -0.25,
-    "jogos_lado": 8,
-    "gols_pro": 1.38,
-    "gols_contra": 1.0,
-    "escanteios_pro": 8.0,
-    "escanteios_contra": 3.5,
-    "cartoes": 1.4,
-    "chutes_no_gol": 5.4,
-    "gols_1t": 0.75,
-    "over25_pct": 25,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 38
-   },
-   "visitante_info": {
-    "nome": "Bournemouth",
-    "posicao": 11,
-    "pontos": 23,
-    "jogos": 16,
-    "forma": "VEDDE",
-    "forma_lado": "DVVVD",
-    "pontos_ultimos5": 5,
-    "momento": -0.44,
-    "jogos_lado": 7,
-    "gols_pro": 1.71,
-    "gols_contra": 2.14,
-    "escanteios_pro": 4.6,
-    "escanteios_contra": 4.0,
-    "cartoes": 2.9,
-    "chutes_no_gol": 4.3,
-    "gols_1t": 1.86,
-    "over25_pct": 100,
-    "btts_pct": 86,
-    "sem_sofrer_pct": 14
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2026-01-07",
-     "mandante": "Bournemouth",
-     "visitante": "Tottenham",
-     "placar": "3 x 2",
-     "escanteios": 10,
-     "cartoes": 6
-    },
-    {
-     "data": "2025-08-30",
-     "mandante": "Tottenham",
-     "visitante": "Bournemouth",
-     "placar": "0 x 1",
-     "escanteios": 8,
-     "cartoes": 6
-    },
-    {
-     "data": "2025-03-09",
-     "mandante": "Tottenham",
-     "visitante": "Bournemouth",
-     "placar": "2 x 2",
-     "escanteios": 9,
-     "cartoes": 6
-    },
-    {
-     "data": "2024-12-05",
-     "mandante": "Bournemouth",
-     "visitante": "Tottenham",
-     "placar": "1 x 0",
-     "escanteios": 14,
-     "cartoes": 4
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "gols_1t|under|1.5",
-     "mercado": "Menos de 1,5 gols no 1º tempo",
-     "familia": "1º tempo",
-     "prob": 0.691,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.45,
-     "odd_minima": 1.45,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 10,
-      "times_n": 15,
-      "times": 0.667,
-      "liga": 0.653
-     },
-     "confianca": "média",
-     "pontuacao": 0.681,
-     "acerto_teste": 0.681,
-     "frequencia_liga": 0.637,
-     "motivos": [
-      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 65% dos últimos jogos da liga",
-      "Gols esperados no 1º tempo: 1,3",
-      "Nesta liga, 44% dos gols saem no 1º tempo",
-      "Gols no 1º tempo por jogo: Tottenham em casa 0,8, Bournemouth fora 1,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
-      "Primeiros tempos costumam ser mais estudados: poucos lances mudam o resultado",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "card_total|over|2.5",
-     "mercado": "Mais de 2,5 cartões",
-     "familia": "cartões",
-     "prob": 0.693,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.44,
-     "odd_minima": 1.44,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 15,
-      "times": 0.867,
-      "liga": 0.807
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.8,
-     "motivos": [
-      "Bateu em 13 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 81% dos últimos jogos da liga",
-      "Cartões esperados: 3,7 no jogo (1,4 do mandante, 2,3 do visitante); média da liga 4,4",
-      "Cartões por jogo: Tottenham em casa 1,4, Bournemouth fora 2,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,44 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "chutes_fora|over|2.5",
-     "mercado": "Visitante: mais de 2,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.637,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.57,
-     "odd_minima": 1.57,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 15,
-      "times": 0.733,
-      "liga": 0.753
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.756,
-     "motivos": [
-      "Bateu em 11 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 75% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,3 no jogo (5,0 do mandante, 3,3 do visitante)",
-      "Chutes no gol por jogo: Tottenham em casa 5,4, Bournemouth fora 4,3"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,57 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "card_fora|over|1.5",
-     "mercado": "Visitante: mais de 1,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.671,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.49,
-     "odd_minima": 1.49,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 15,
-      "times": 0.733,
-      "liga": 0.767
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.75,
-     "motivos": [
-      "Bateu em 11 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 77% dos últimos jogos da liga",
-      "Cartões esperados: 3,7 no jogo (1,4 do mandante, 2,3 do visitante); média da liga 4,4",
-      "Cartões por jogo: Tottenham em casa 1,4, Bournemouth fora 2,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "esc_casa|under|6.5",
-     "mercado": "Mandante: menos de 6,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.603,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.66,
-     "odd_minima": 1.66,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 10,
-      "times_n": 15,
-      "times": 0.667,
-      "liga": 0.7
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.7,
-     "motivos": [
-      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 70% dos últimos jogos da liga",
-      "Escanteios esperados: 9,9 no jogo (5,9 do mandante, 3,9 do visitante); média da liga 9,8",
-      "Tottenham em casa: 8,0 a favor e 3,5 contra",
-      "Bournemouth fora: 4,6 a favor e 4,0 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,66 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|under|11.5",
-     "mercado": "Menos de 11,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.698,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.43,
-     "odd_minima": 1.43,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 15,
-      "times": 0.733,
-      "liga": 0.727
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.744,
-     "motivos": [
-      "Bateu em 11 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 73% dos últimos jogos da liga",
-      "Escanteios esperados: 9,9 no jogo (5,9 do mandante, 3,9 do visitante); média da liga 9,8",
-      "Tottenham em casa: 8,0 a favor e 3,5 contra",
-      "Bournemouth fora: 4,6 a favor e 4,0 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,43 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|over|7.5",
-     "mercado": "Mais de 7,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.583,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.72,
-     "odd_minima": 1.72,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 10,
-      "times_n": 15,
-      "times": 0.667,
-      "liga": 0.66
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.656,
-     "motivos": [
-      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 66% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,3 no jogo (5,0 do mandante, 3,3 do visitante)",
-      "Chutes no gol por jogo: Tottenham em casa 5,4, Bournemouth fora 4,3"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,72 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.627,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.59,
-     "odd_minima": 1.59,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 10,
-      "times_n": 15,
-      "times": 0.667,
-      "liga": 0.673
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.675,
-     "motivos": [
-      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 67% dos últimos jogos da liga",
-      "Gols esperados: 1,7 x 1,2",
-      "Tottenham em casa: 1,4 gols pró e 1,0 contra por jogo",
-      "Bournemouth fora: 1,7 gols pró e 2,1 contra por jogo",
-      "Mais de 2,5 gols em 25% dos jogos do mandante em casa e 100% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,59 ou maior",
-      "Bournemouth teve mais de 2,5 gols em 100% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "res|1x",
-     "mercado": "Dupla chance: mandante ou empate",
-     "familia": "resultado",
-     "prob": 0.572,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.75,
-     "odd_minima": 1.75,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 10,
-      "times_n": 15,
-      "times": 0.667,
-      "liga": 0.72
-     },
-     "confianca": "média",
-     "pontuacao": 0.485,
-     "acerto_teste": 0.485,
-     "frequencia_liga": 0.725,
-     "motivos": [
-      "Bateu em 10 dos 15 últimos jogos (Tottenham em casa e Bournemouth fora) e em 72% dos últimos jogos da liga",
-      "Gols esperados: 1,7 x 1,2",
-      "Tabela: Tottenham 12º (20 pts), Bournemouth 11º (23 pts)",
-      "Últimos 5: Tottenham VEEDD, Bournemouth VEDDE"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,75 ou maior",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
    "id": "E0-2026-12-26-Fulham-Brighton",
    "liga": "E0",
    "liga_nome": "Premier League",
@@ -3712,6 +3712,219 @@
    ],
    "destaques": [
     "Brighton não sofreu gol em 62% dos jogos fora"
+   ],
+   "dados_suficientes": true
+  },
+  {
+   "id": "E1-2026-12-26-QPR-Bristol_City",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "pais": "Inglaterra",
+   "data": "2026-12-26",
+   "hora": "12:00",
+   "mandante": "QPR",
+   "visitante": "Bristol City",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.84,
+    "gols_visitante": 1.07,
+    "prob": {
+     "casa": 0.553,
+     "empate": 0.228,
+     "fora": 0.219,
+     "over15": 0.787,
+     "over25": 0.556,
+     "over35": 0.332,
+     "btts": 0.553
+    },
+    "gols_1t_esperados": 1.35,
+    "prob_1t": {
+     "over05": 0.741,
+     "over15": 0.391
+    },
+    "escanteios_esperados": 10.7,
+    "escanteios_mandante": 7.0,
+    "escanteios_visitante": 3.7,
+    "prob_escanteios": {
+     "over85": 0.737,
+     "over95": 0.622,
+     "over105": 0.5
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.824,
+     "visitante_over35": 0.506
+    },
+    "cartoes_esperados": 2.6,
+    "cartoes_mandante": 1.3,
+    "cartoes_visitante": 1.4,
+    "prob_cartoes": {
+     "over35": 0.275,
+     "over45": 0.13,
+     "over55": 0.053
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.368,
+     "visitante_over15": 0.395
+    },
+    "chutes_esperados": 8.2,
+    "chutes_mandante": 4.5,
+    "chutes_visitante": 3.7,
+    "prob_chutes": {
+     "over65": 0.71,
+     "over75": 0.574,
+     "over85": 0.435,
+     "over95": 0.308
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.661,
+     "visitante_over35": 0.501
+    }
+   },
+   "mandante_info": {
+    "nome": "QPR",
+    "posicao": 11,
+    "pontos": 32,
+    "jogos": 22,
+    "forma": "EDDVD",
+    "forma_lado": "EVEDV",
+    "pontos_ultimos5": 4,
+    "momento": -0.65,
+    "jogos_lado": 11,
+    "gols_pro": 1.82,
+    "gols_contra": 1.0,
+    "escanteios_pro": 6.8,
+    "escanteios_contra": 3.6,
+    "cartoes": 1.5,
+    "chutes_no_gol": 5.2,
+    "gols_1t": 1.64,
+    "over25_pct": 55,
+    "btts_pct": 64,
+    "sem_sofrer_pct": 18
+   },
+   "visitante_info": {
+    "nome": "Bristol City",
+    "posicao": 22,
+    "pontos": 19,
+    "jogos": 22,
+    "forma": "DDDDD",
+    "forma_lado": "VDDDD",
+    "pontos_ultimos5": 0,
+    "momento": -0.86,
+    "jogos_lado": 11,
+    "gols_pro": 1.09,
+    "gols_contra": 1.73,
+    "escanteios_pro": 4.4,
+    "escanteios_contra": 6.3,
+    "cartoes": 1.1,
+    "chutes_no_gol": 4.1,
+    "gols_1t": 0.91,
+    "over25_pct": 55,
+    "btts_pct": 55,
+    "sem_sofrer_pct": 9
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-04-11",
+     "mandante": "QPR",
+     "visitante": "Bristol City",
+     "placar": "0 x 0",
+     "escanteios": 9,
+     "cartoes": 6
+    },
+    {
+     "data": "2025-10-04",
+     "mandante": "Bristol City",
+     "visitante": "QPR",
+     "placar": "1 x 2",
+     "escanteios": 5,
+     "cartoes": 6
+    },
+    {
+     "data": "2025-04-12",
+     "mandante": "QPR",
+     "visitante": "Bristol City",
+     "placar": "1 x 1",
+     "escanteios": 9,
+     "cartoes": 3
+    },
+    {
+     "data": "2024-12-14",
+     "mandante": "Bristol City",
+     "visitante": "QPR",
+     "placar": "1 x 1",
+     "escanteios": 13,
+     "cartoes": 3
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|under|4.5",
+     "mercado": "Visitante: menos de 4,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.681,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.47,
+     "odd_minima": 1.47,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.653
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.659,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (QPR em casa e Bristol City fora) e em 65% dos últimos jogos da liga",
+      "Chutes no gol esperados: 8,2 no jogo (4,5 do mandante, 3,7 do visitante)",
+      "Chutes no gol por jogo: QPR em casa 5,2, Bristol City fora 4,1"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "res|1x",
+     "mercado": "Dupla chance: mandante ou empate",
+     "familia": "resultado",
+     "prob": 0.616,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.62,
+     "odd_minima": 1.62,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 14,
+      "times_n": 16,
+      "times": 0.875,
+      "liga": 0.727
+     },
+     "confianca": "alta",
+     "pontuacao": 0.485,
+     "acerto_teste": 0.485,
+     "frequencia_liga": 0.712,
+     "motivos": [
+      "Bateu em 14 dos 16 últimos jogos (QPR em casa e Bristol City fora) e em 73% dos últimos jogos da liga",
+      "Gols esperados: 1,8 x 1,1",
+      "Tabela: QPR 11º (32 pts), Bristol City 22º (19 pts)",
+      "Últimos 5: QPR EDDVD, Bristol City DDDDD"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Bristol City vem de 5 derrotas seguidas",
+    "Bristol City em baixa: rendimento recente bem abaixo da média da temporada"
    ],
    "dados_suficientes": true
   },
@@ -4828,177 +5041,227 @@
    "dados_suficientes": true
   },
   {
-   "id": "E1-2026-12-26-QPR-Bristol_City",
+   "id": "E1-2026-12-26-Charlton-Southampton",
    "liga": "E1",
    "liga_nome": "Championship",
    "pais": "Inglaterra",
    "data": "2026-12-26",
    "hora": "12:00",
-   "mandante": "QPR",
-   "visitante": "Bristol City",
+   "mandante": "Charlton",
+   "visitante": "Southampton",
    "arbitro": null,
    "odds": {},
    "previsao": {
-    "gols_mandante": 1.84,
-    "gols_visitante": 1.07,
+    "gols_mandante": 1.49,
+    "gols_visitante": 0.99,
     "prob": {
-     "casa": 0.553,
-     "empate": 0.228,
-     "fora": 0.219,
-     "over15": 0.787,
-     "over25": 0.556,
-     "over35": 0.332,
-     "btts": 0.553
+     "casa": 0.486,
+     "empate": 0.261,
+     "fora": 0.252,
+     "over15": 0.709,
+     "over25": 0.451,
+     "over35": 0.238,
+     "btts": 0.487
     },
-    "gols_1t_esperados": 1.35,
+    "gols_1t_esperados": 1.15,
     "prob_1t": {
-     "over05": 0.741,
-     "over15": 0.391
+     "over05": 0.684,
+     "over15": 0.32
     },
-    "escanteios_esperados": 10.7,
-    "escanteios_mandante": 7.0,
-    "escanteios_visitante": 3.7,
+    "escanteios_esperados": 11.4,
+    "escanteios_mandante": 5.6,
+    "escanteios_visitante": 5.8,
     "prob_escanteios": {
-     "over85": 0.737,
-     "over95": 0.622,
-     "over105": 0.5
+     "over85": 0.802,
+     "over95": 0.702,
+     "over105": 0.588
     },
     "prob_escanteios_times": {
-     "mandante_over45": 0.824,
-     "visitante_over35": 0.506
+     "mandante_over45": 0.653,
+     "visitante_over35": 0.834
     },
-    "cartoes_esperados": 2.6,
-    "cartoes_mandante": 1.3,
-    "cartoes_visitante": 1.4,
+    "cartoes_esperados": 4.0,
+    "cartoes_mandante": 2.3,
+    "cartoes_visitante": 1.7,
     "prob_cartoes": {
-     "over35": 0.275,
-     "over45": 0.13,
-     "over55": 0.053
+     "over35": 0.559,
+     "over45": 0.363,
+     "over55": 0.209
     },
     "prob_cartoes_times": {
-     "mandante_over15": 0.368,
-     "visitante_over15": 0.395
+     "mandante_over15": 0.66,
+     "visitante_over15": 0.506
     },
-    "chutes_esperados": 8.2,
-    "chutes_mandante": 4.5,
-    "chutes_visitante": 3.7,
+    "chutes_esperados": 9.5,
+    "chutes_mandante": 5.4,
+    "chutes_visitante": 4.1,
     "prob_chutes": {
-     "over65": 0.71,
-     "over75": 0.574,
-     "over85": 0.435,
-     "over95": 0.308
+     "over65": 0.831,
+     "over75": 0.726,
+     "over85": 0.602,
+     "over95": 0.472
     },
     "prob_chutes_times": {
-     "mandante_over35": 0.661,
-     "visitante_over35": 0.501
+     "mandante_over35": 0.785,
+     "visitante_over35": 0.579
     }
    },
    "mandante_info": {
-    "nome": "QPR",
-    "posicao": 11,
-    "pontos": 32,
+    "nome": "Charlton",
+    "posicao": 17,
+    "pontos": 25,
     "jogos": 22,
-    "forma": "EDDVD",
-    "forma_lado": "EVEDV",
-    "pontos_ultimos5": 4,
-    "momento": -0.65,
+    "forma": "DVDEE",
+    "forma_lado": "DVVVE",
+    "pontos_ultimos5": 5,
+    "momento": -0.14,
     "jogos_lado": 11,
-    "gols_pro": 1.82,
-    "gols_contra": 1.0,
-    "escanteios_pro": 6.8,
-    "escanteios_contra": 3.6,
-    "cartoes": 1.5,
-    "chutes_no_gol": 5.2,
-    "gols_1t": 1.64,
-    "over25_pct": 55,
-    "btts_pct": 64,
-    "sem_sofrer_pct": 18
+    "gols_pro": 1.27,
+    "gols_contra": 0.82,
+    "escanteios_pro": 5.2,
+    "escanteios_contra": 5.4,
+    "cartoes": 1.8,
+    "chutes_no_gol": 3.9,
+    "gols_1t": 1.18,
+    "over25_pct": 45,
+    "btts_pct": 55,
+    "sem_sofrer_pct": 36
    },
    "visitante_info": {
-    "nome": "Bristol City",
-    "posicao": 22,
-    "pontos": 19,
+    "nome": "Southampton",
+    "posicao": 5,
+    "pontos": 39,
     "jogos": 22,
-    "forma": "DDDDD",
-    "forma_lado": "VDDDD",
-    "pontos_ultimos5": 0,
-    "momento": -0.86,
+    "forma": "VDEDV",
+    "forma_lado": "EDEDD",
+    "pontos_ultimos5": 7,
+    "momento": -0.37,
     "jogos_lado": 11,
     "gols_pro": 1.09,
     "gols_contra": 1.73,
-    "escanteios_pro": 4.4,
-    "escanteios_contra": 6.3,
-    "cartoes": 1.1,
-    "chutes_no_gol": 4.1,
-    "gols_1t": 0.91,
-    "over25_pct": 55,
-    "btts_pct": 55,
+    "escanteios_pro": 5.5,
+    "escanteios_contra": 6.1,
+    "cartoes": 2.1,
+    "chutes_no_gol": 4.5,
+    "gols_1t": 1.27,
+    "over25_pct": 45,
+    "btts_pct": 82,
     "sem_sofrer_pct": 9
    },
    "arbitro_info": null,
    "confronto_direto": [
     {
-     "data": "2026-04-11",
-     "mandante": "QPR",
-     "visitante": "Bristol City",
-     "placar": "0 x 0",
-     "escanteios": 9,
-     "cartoes": 6
-    },
-    {
-     "data": "2025-10-04",
-     "mandante": "Bristol City",
-     "visitante": "QPR",
-     "placar": "1 x 2",
-     "escanteios": 5,
-     "cartoes": 6
-    },
-    {
-     "data": "2025-04-12",
-     "mandante": "QPR",
-     "visitante": "Bristol City",
+     "data": "2026-02-21",
+     "mandante": "Southampton",
+     "visitante": "Charlton",
      "placar": "1 x 1",
-     "escanteios": 9,
+     "escanteios": 11,
      "cartoes": 3
     },
     {
-     "data": "2024-12-14",
-     "mandante": "Bristol City",
-     "visitante": "QPR",
-     "placar": "1 x 1",
-     "escanteios": 13,
-     "cartoes": 3
+     "data": "2025-11-22",
+     "mandante": "Charlton",
+     "visitante": "Southampton",
+     "placar": "1 x 5",
+     "escanteios": 7,
+     "cartoes": 4
     }
    ],
    "dicas": [
     {
-     "mercado_id": "chutes_fora|under|4.5",
-     "mercado": "Visitante: menos de 4,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.681,
+     "mercado_id": "esc_fora|under|6.5",
+     "mercado": "Visitante: menos de 6,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.62,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.47,
-     "odd_minima": 1.47,
+     "odd_justa": 1.61,
+     "odd_minima": 1.61,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.793
+     },
+     "confianca": "alta",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.784,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Charlton em casa e Southampton fora) e em 79% dos últimos jogos da liga",
+      "Escanteios esperados: 11,4 no jogo (5,6 do mandante, 5,8 do visitante); média da liga 10,5",
+      "Charlton em casa: 5,2 a favor e 5,4 contra",
+      "Southampton fora: 5,5 a favor e 6,1 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,61 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|under|12.5",
+     "mercado": "Menos de 12,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.63,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.59,
+     "odd_minima": 1.59,
      "sem_odd": true,
      "concordancia": {
       "times_ok": 12,
       "times_n": 16,
       "times": 0.75,
-      "liga": 0.653
+      "liga": 0.7
      },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.659,
+     "confianca": "alta",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.712,
      "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (QPR em casa e Bristol City fora) e em 65% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,2 no jogo (4,5 do mandante, 3,7 do visitante)",
-      "Chutes no gol por jogo: QPR em casa 5,2, Bristol City fora 4,1"
+      "Bateu em 12 dos 16 últimos jogos (Charlton em casa e Southampton fora) e em 70% dos últimos jogos da liga",
+      "Escanteios esperados: 11,4 no jogo (5,6 do mandante, 5,8 do visitante); média da liga 10,5",
+      "Charlton em casa: 5,2 a favor e 5,4 contra",
+      "Southampton fora: 5,5 a favor e 6,1 contra"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,59 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|over|1.5",
+     "mercado": "Mais de 1,5 gols",
+     "familia": "gols",
+     "prob": 0.662,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.51,
+     "odd_minima": 1.51,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.767
+     },
+     "confianca": "alta",
+     "pontuacao": 0.592,
+     "acerto_teste": 0.592,
+     "frequencia_liga": 0.773,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Charlton em casa e Southampton fora) e em 77% dos últimos jogos da liga",
+      "Gols esperados: 1,5 x 1,0",
+      "Charlton em casa: 1,3 gols pró e 0,8 contra por jogo",
+      "Southampton fora: 1,1 gols pró e 1,7 contra por jogo",
+      "Mais de 2,5 gols em 45% dos jogos do mandante em casa e 45% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,51 ou maior",
+      "Southampton marca pouco: 1,1 gol por jogo",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     },
@@ -5006,16 +5269,16 @@
      "mercado_id": "res|1x",
      "mercado": "Dupla chance: mandante ou empate",
      "familia": "resultado",
-     "prob": 0.616,
+     "prob": 0.59,
      "odd": null,
      "valor": null,
-     "odd_justa": 1.62,
-     "odd_minima": 1.62,
+     "odd_justa": 1.7,
+     "odd_minima": 1.7,
      "sem_odd": true,
      "concordancia": {
-      "times_ok": 14,
+      "times_ok": 12,
       "times_n": 16,
-      "times": 0.875,
+      "times": 0.75,
       "liga": 0.727
      },
      "confianca": "alta",
@@ -5023,21 +5286,18 @@
      "acerto_teste": 0.485,
      "frequencia_liga": 0.712,
      "motivos": [
-      "Bateu em 14 dos 16 últimos jogos (QPR em casa e Bristol City fora) e em 73% dos últimos jogos da liga",
-      "Gols esperados: 1,8 x 1,1",
-      "Tabela: QPR 11º (32 pts), Bristol City 22º (19 pts)",
-      "Últimos 5: QPR EDDVD, Bristol City DDDDD"
+      "Bateu em 12 dos 16 últimos jogos (Charlton em casa e Southampton fora) e em 73% dos últimos jogos da liga",
+      "Gols esperados: 1,5 x 1,0",
+      "Tabela: Charlton 17º (25 pts), Southampton 5º (39 pts)",
+      "Últimos 5: Charlton DVDEE, Southampton VDEDV"
      ],
      "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,70 ou maior",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     }
    ],
-   "destaques": [
-    "Bristol City vem de 5 derrotas seguidas",
-    "Bristol City em baixa: rendimento recente bem abaixo da média da temporada"
-   ],
+   "destaques": [],
    "dados_suficientes": true
   },
   {
@@ -6100,266 +6360,6 @@
      ],
      "riscos": [
       "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,56 ou maior",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2026-12-26-Charlton-Southampton",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2026-12-26",
-   "hora": "12:00",
-   "mandante": "Charlton",
-   "visitante": "Southampton",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.49,
-    "gols_visitante": 0.99,
-    "prob": {
-     "casa": 0.486,
-     "empate": 0.261,
-     "fora": 0.252,
-     "over15": 0.709,
-     "over25": 0.451,
-     "over35": 0.238,
-     "btts": 0.487
-    },
-    "gols_1t_esperados": 1.15,
-    "prob_1t": {
-     "over05": 0.684,
-     "over15": 0.32
-    },
-    "escanteios_esperados": 11.4,
-    "escanteios_mandante": 5.6,
-    "escanteios_visitante": 5.8,
-    "prob_escanteios": {
-     "over85": 0.802,
-     "over95": 0.702,
-     "over105": 0.588
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.653,
-     "visitante_over35": 0.834
-    },
-    "cartoes_esperados": 4.0,
-    "cartoes_mandante": 2.3,
-    "cartoes_visitante": 1.7,
-    "prob_cartoes": {
-     "over35": 0.559,
-     "over45": 0.363,
-     "over55": 0.209
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.66,
-     "visitante_over15": 0.506
-    },
-    "chutes_esperados": 9.5,
-    "chutes_mandante": 5.4,
-    "chutes_visitante": 4.1,
-    "prob_chutes": {
-     "over65": 0.831,
-     "over75": 0.726,
-     "over85": 0.602,
-     "over95": 0.472
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.785,
-     "visitante_over35": 0.579
-    }
-   },
-   "mandante_info": {
-    "nome": "Charlton",
-    "posicao": 17,
-    "pontos": 25,
-    "jogos": 22,
-    "forma": "DVDEE",
-    "forma_lado": "DVVVE",
-    "pontos_ultimos5": 5,
-    "momento": -0.14,
-    "jogos_lado": 11,
-    "gols_pro": 1.27,
-    "gols_contra": 0.82,
-    "escanteios_pro": 5.2,
-    "escanteios_contra": 5.4,
-    "cartoes": 1.8,
-    "chutes_no_gol": 3.9,
-    "gols_1t": 1.18,
-    "over25_pct": 45,
-    "btts_pct": 55,
-    "sem_sofrer_pct": 36
-   },
-   "visitante_info": {
-    "nome": "Southampton",
-    "posicao": 5,
-    "pontos": 39,
-    "jogos": 22,
-    "forma": "VDEDV",
-    "forma_lado": "EDEDD",
-    "pontos_ultimos5": 7,
-    "momento": -0.37,
-    "jogos_lado": 11,
-    "gols_pro": 1.09,
-    "gols_contra": 1.73,
-    "escanteios_pro": 5.5,
-    "escanteios_contra": 6.1,
-    "cartoes": 2.1,
-    "chutes_no_gol": 4.5,
-    "gols_1t": 1.27,
-    "over25_pct": 45,
-    "btts_pct": 82,
-    "sem_sofrer_pct": 9
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2026-02-21",
-     "mandante": "Southampton",
-     "visitante": "Charlton",
-     "placar": "1 x 1",
-     "escanteios": 11,
-     "cartoes": 3
-    },
-    {
-     "data": "2025-11-22",
-     "mandante": "Charlton",
-     "visitante": "Southampton",
-     "placar": "1 x 5",
-     "escanteios": 7,
-     "cartoes": 4
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "esc_fora|under|6.5",
-     "mercado": "Visitante: menos de 6,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.62,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.61,
-     "odd_minima": 1.61,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.793
-     },
-     "confianca": "alta",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.784,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Charlton em casa e Southampton fora) e em 79% dos últimos jogos da liga",
-      "Escanteios esperados: 11,4 no jogo (5,6 do mandante, 5,8 do visitante); média da liga 10,5",
-      "Charlton em casa: 5,2 a favor e 5,4 contra",
-      "Southampton fora: 5,5 a favor e 6,1 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,61 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|under|12.5",
-     "mercado": "Menos de 12,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.63,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.59,
-     "odd_minima": 1.59,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.7
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.712,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Charlton em casa e Southampton fora) e em 70% dos últimos jogos da liga",
-      "Escanteios esperados: 11,4 no jogo (5,6 do mandante, 5,8 do visitante); média da liga 10,5",
-      "Charlton em casa: 5,2 a favor e 5,4 contra",
-      "Southampton fora: 5,5 a favor e 6,1 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,59 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|over|1.5",
-     "mercado": "Mais de 1,5 gols",
-     "familia": "gols",
-     "prob": 0.662,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.51,
-     "odd_minima": 1.51,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.767
-     },
-     "confianca": "alta",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.773,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Charlton em casa e Southampton fora) e em 77% dos últimos jogos da liga",
-      "Gols esperados: 1,5 x 1,0",
-      "Charlton em casa: 1,3 gols pró e 0,8 contra por jogo",
-      "Southampton fora: 1,1 gols pró e 1,7 contra por jogo",
-      "Mais de 2,5 gols em 45% dos jogos do mandante em casa e 45% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,51 ou maior",
-      "Southampton marca pouco: 1,1 gol por jogo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "res|1x",
-     "mercado": "Dupla chance: mandante ou empate",
-     "familia": "resultado",
-     "prob": 0.59,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.7,
-     "odd_minima": 1.7,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.727
-     },
-     "confianca": "alta",
-     "pontuacao": 0.485,
-     "acerto_teste": 0.485,
-     "frequencia_liga": 0.712,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Charlton em casa e Southampton fora) e em 73% dos últimos jogos da liga",
-      "Gols esperados: 1,5 x 1,0",
-      "Tabela: Charlton 17º (25 pts), Southampton 5º (39 pts)",
-      "Últimos 5: Charlton DVDEE, Southampton VDEDV"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,70 ou maior",
       "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
      ]
     }
@@ -9822,84 +9822,6 @@
     "data": "2026-12-26",
     "hora": "12:00",
     "liga_nome": "Premier League",
-    "mandante": "Everton",
-    "visitante": "Sunderland",
-    "mercado": "Visitante: mais de 1,5 cartões",
-    "prob": 0.611,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Premier League",
-    "mandante": "Everton",
-    "visitante": "Sunderland",
-    "mercado": "Visitante: mais de 2,5 escanteios",
-    "prob": 0.652,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Premier League",
-    "mandante": "Everton",
-    "visitante": "Sunderland",
-    "mercado": "Menos de 3,5 gols",
-    "prob": 0.632,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Premier League",
-    "mandante": "Everton",
-    "visitante": "Sunderland",
-    "mercado": "Dupla chance: mandante ou empate",
-    "prob": 0.583,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Premier League",
-    "mandante": "Ipswich",
-    "visitante": "Brentford",
-    "mercado": "Mais de 6,5 escanteios",
-    "prob": 0.654,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Premier League",
-    "mandante": "Ipswich",
-    "visitante": "Brentford",
-    "mercado": "Menos de 3,5 gols",
-    "prob": 0.619,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Premier League",
     "mandante": "Tottenham",
     "visitante": "Bournemouth",
     "mercado": "Menos de 1,5 gols no 1º tempo",
@@ -10017,6 +9939,84 @@
     "data": "2026-12-26",
     "hora": "12:00",
     "liga_nome": "Premier League",
+    "mandante": "Everton",
+    "visitante": "Sunderland",
+    "mercado": "Visitante: mais de 1,5 cartões",
+    "prob": 0.611,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Premier League",
+    "mandante": "Everton",
+    "visitante": "Sunderland",
+    "mercado": "Visitante: mais de 2,5 escanteios",
+    "prob": 0.652,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Premier League",
+    "mandante": "Everton",
+    "visitante": "Sunderland",
+    "mercado": "Menos de 3,5 gols",
+    "prob": 0.632,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Premier League",
+    "mandante": "Everton",
+    "visitante": "Sunderland",
+    "mercado": "Dupla chance: mandante ou empate",
+    "prob": 0.583,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Premier League",
+    "mandante": "Ipswich",
+    "visitante": "Brentford",
+    "mercado": "Mais de 6,5 escanteios",
+    "prob": 0.654,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Premier League",
+    "mandante": "Ipswich",
+    "visitante": "Brentford",
+    "mercado": "Menos de 3,5 gols",
+    "prob": 0.619,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Premier League",
     "mandante": "Fulham",
     "visitante": "Brighton",
     "mercado": "Mais de 2,5 cartões",
@@ -10069,38 +10069,38 @@
     "data": "2026-12-26",
     "hora": "12:00",
     "liga_nome": "Championship",
+    "mandante": "QPR",
+    "visitante": "Bristol City",
+    "mercado": "Visitante: menos de 4,5 chutes no gol",
+    "prob": 0.681,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Championship",
+    "mandante": "QPR",
+    "visitante": "Bristol City",
+    "mercado": "Dupla chance: mandante ou empate",
+    "prob": 0.616,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2026-12-26",
+    "hora": "12:00",
+    "liga_nome": "Championship",
     "mandante": "Portsmouth",
     "visitante": "Watford",
     "mercado": "Visitante: menos de 4,5 chutes no gol",
     "prob": 0.667,
     "odd": null,
     "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Championship",
-    "mandante": "Portsmouth",
-    "visitante": "Watford",
-    "mercado": "Mandante: menos de 2,5 cartões",
-    "prob": 0.647,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2026-12-26",
-    "hora": "12:00",
-    "liga_nome": "Championship",
-    "mandante": "Portsmouth",
-    "visitante": "Watford",
-    "mercado": "Mandante: menos de 7,5 escanteios",
-    "prob": 0.677,
-    "odd": null,
-    "confianca": "alta",
     "resultado": null,
     "placar": null
    }
@@ -10155,7 +10155,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "aguardando resultado"
   },
   {
    "id": "P1-2026-12-22-Sp_Braga-Academico_Viseu",
