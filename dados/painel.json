@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T13:35-03:00",
+ "gerado_em": "2026-12-25T16:04-03:00",
  "dados_ate": "2026-12-22",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -11162,542 +11162,6 @@
    "dados_suficientes": true
   },
   {
-   "id": "E1-2026-12-29-Watford-Wolves",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2026-12-29",
-   "hora": "16:45",
-   "mandante": "Watford",
-   "visitante": "Wolves",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.06,
-    "gols_visitante": 1.61,
-    "prob": {
-     "casa": 0.25,
-     "empate": 0.248,
-     "fora": 0.502,
-     "over15": 0.746,
-     "over25": 0.5,
-     "over35": 0.28,
-     "btts": 0.524
-    },
-    "gols_1t_esperados": 1.24,
-    "prob_1t": {
-     "over05": 0.711,
-     "over15": 0.353
-    },
-    "escanteios_esperados": 10.9,
-    "escanteios_mandante": 3.8,
-    "escanteios_visitante": 7.1,
-    "prob_escanteios": {
-     "over85": 0.759,
-     "over95": 0.649,
-     "over105": 0.528
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.337,
-     "visitante_over35": 0.922
-    },
-    "cartoes_esperados": 4.7,
-    "cartoes_mandante": 3.0,
-    "cartoes_visitante": 1.8,
-    "prob_cartoes": {
-     "over35": 0.697,
-     "over45": 0.514,
-     "over55": 0.339
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.8,
-     "visitante_over15": 0.523
-    },
-    "chutes_esperados": 8.3,
-    "chutes_mandante": 3.6,
-    "chutes_visitante": 4.6,
-    "prob_chutes": {
-     "over65": 0.717,
-     "over75": 0.583,
-     "over85": 0.444,
-     "over95": 0.316
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.489,
-     "visitante_over35": 0.681
-    }
-   },
-   "mandante_info": {
-    "nome": "Watford",
-    "posicao": 20,
-    "pontos": 20,
-    "jogos": 22,
-    "forma": "EDEDV",
-    "forma_lado": "VEDDV",
-    "pontos_ultimos5": 5,
-    "momento": 0.09,
-    "jogos_lado": 11,
-    "gols_pro": 1.18,
-    "gols_contra": 1.27,
-    "escanteios_pro": 4.7,
-    "escanteios_contra": 5.9,
-    "cartoes": 2.6,
-    "chutes_no_gol": 4.1,
-    "gols_1t": 1.27,
-    "over25_pct": 55,
-    "btts_pct": 55,
-    "sem_sofrer_pct": 27
-   },
-   "visitante_info": {
-    "nome": "Wolves",
-    "posicao": 2,
-    "pontos": 42,
-    "jogos": 22,
-    "forma": "EVVED",
-    "forma_lado": "VEEVD",
-    "pontos_ultimos5": 8,
-    "momento": -0.31,
-    "jogos_lado": 11,
-    "gols_pro": 1.36,
-    "gols_contra": 1.27,
-    "escanteios_pro": 6.5,
-    "escanteios_contra": 3.9,
-    "cartoes": 1.5,
-    "chutes_no_gol": 4.6,
-    "gols_1t": 1.36,
-    "over25_pct": 55,
-    "btts_pct": 64,
-    "sem_sofrer_pct": 27
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2026-10-24",
-     "mandante": "Wolves",
-     "visitante": "Watford",
-     "placar": "1 x 0",
-     "escanteios": 16,
-     "cartoes": 7
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "chutes_fora|under|5.5",
-     "mercado": "Visitante: menos de 5,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.669,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.74
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.754,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 74% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,3 no jogo (3,6 do mandante, 4,6 do visitante)",
-      "Chutes no gol por jogo: Watford em casa 4,1, Wolves fora 4,6"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "card_casa|under|3.5",
-     "mercado": "Mandante: menos de 3,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.656,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.52,
-     "odd_minima": 1.52,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.847
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.856,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 85% dos últimos jogos da liga",
-      "Cartões esperados: 4,7 no jogo (3,0 do mandante, 1,8 do visitante); média da liga 4,0",
-      "Cartões por jogo: Watford em casa 2,6, Wolves fora 1,5"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|7.5",
-     "mercado": "Visitante: menos de 7,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.576,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.74,
-     "odd_minima": 1.74,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.86
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.856,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 86% dos últimos jogos da liga",
-      "Escanteios esperados: 10,9 no jogo (3,8 do mandante, 7,1 do visitante); média da liga 10,5",
-      "Watford em casa: 4,7 a favor e 5,9 contra",
-      "Wolves fora: 6,5 a favor e 3,9 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,74 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|under|12.5",
-     "mercado": "Menos de 12,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.684,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.46,
-     "odd_minima": 1.46,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.7
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.712,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 70% dos últimos jogos da liga",
-      "Escanteios esperados: 10,9 no jogo (3,8 do mandante, 7,1 do visitante); média da liga 10,5",
-      "Watford em casa: 4,7 a favor e 5,9 contra",
-      "Wolves fora: 6,5 a favor e 3,9 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.673,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.49,
-     "odd_minima": 1.49,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.667
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.659,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 67% dos últimos jogos da liga",
-      "Gols esperados: 1,1 x 1,6",
-      "Watford em casa: 1,2 gols pró e 1,3 contra por jogo",
-      "Wolves fora: 1,4 gols pró e 1,3 contra por jogo",
-      "Mais de 2,5 gols em 55% dos jogos do mandante em casa e 55% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
-      "Watford teve mais de 2,5 gols em 55% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2026-12-29-Middlesbrough-Bolton",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2026-12-29",
-   "hora": "16:45",
-   "mandante": "Middlesbrough",
-   "visitante": "Bolton",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 2.09,
-    "gols_visitante": 1.19,
-    "prob": {
-     "casa": 0.579,
-     "empate": 0.209,
-     "fora": 0.213,
-     "over15": 0.839,
-     "over25": 0.637,
-     "over35": 0.415,
-     "btts": 0.611
-    },
-    "gols_1t_esperados": 1.52,
-    "prob_1t": {
-     "over05": 0.782,
-     "over15": 0.45
-    },
-    "escanteios_esperados": 10.5,
-    "escanteios_mandante": 6.5,
-    "escanteios_visitante": 4.0,
-    "prob_escanteios": {
-     "over85": 0.724,
-     "over95": 0.607,
-     "over105": 0.483
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.78,
-     "visitante_over35": 0.566
-    },
-    "cartoes_esperados": 2.8,
-    "cartoes_mandante": 1.1,
-    "cartoes_visitante": 1.7,
-    "prob_cartoes": {
-     "over35": 0.305,
-     "over45": 0.15,
-     "over55": 0.064
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.293,
-     "visitante_over15": 0.51
-    },
-    "chutes_esperados": 9.0,
-    "chutes_mandante": 5.4,
-    "chutes_visitante": 3.5,
-    "prob_chutes": {
-     "over65": 0.789,
-     "over75": 0.671,
-     "over85": 0.539,
-     "over95": 0.407
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.792,
-     "visitante_over35": 0.466
-    }
-   },
-   "mandante_info": {
-    "nome": "Middlesbrough",
-    "posicao": 1,
-    "pontos": 45,
-    "jogos": 22,
-    "forma": "DEVVV",
-    "forma_lado": "VVVEV",
-    "pontos_ultimos5": 10,
-    "momento": -0.05,
-    "jogos_lado": 11,
-    "gols_pro": 2.09,
-    "gols_contra": 1.0,
-    "escanteios_pro": 6.5,
-    "escanteios_contra": 3.8,
-    "cartoes": 1.4,
-    "chutes_no_gol": 6.1,
-    "gols_1t": 1.36,
-    "over25_pct": 64,
-    "btts_pct": 64,
-    "sem_sofrer_pct": 36
-   },
-   "visitante_info": {
-    "nome": "Bolton",
-    "posicao": 13,
-    "pontos": 30,
-    "jogos": 22,
-    "forma": "VVVVD",
-    "forma_lado": "VDVVD",
-    "pontos_ultimos5": 12,
-    "momento": 1.04,
-    "jogos_lado": 11,
-    "gols_pro": 1.73,
-    "gols_contra": 1.82,
-    "escanteios_pro": 4.6,
-    "escanteios_contra": 6.0,
-    "cartoes": 2.0,
-    "chutes_no_gol": 4.6,
-    "gols_1t": 1.55,
-    "over25_pct": 73,
-    "btts_pct": 64,
-    "sem_sofrer_pct": 27
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2026-10-23",
-     "mandante": "Bolton",
-     "visitante": "Middlesbrough",
-     "placar": "1 x 5",
-     "escanteios": 14,
-     "cartoes": 1
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "chutes_fora|over|2.5",
-     "mercado": "Visitante: mais de 2,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.672,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.49,
-     "odd_minima": 1.49,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.7
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.72,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Middlesbrough em casa e Bolton fora) e em 70% dos últimos jogos da liga",
-      "Chutes no gol esperados: 9,0 no jogo (5,4 do mandante, 3,5 do visitante)",
-      "Chutes no gol por jogo: Middlesbrough em casa 6,1, Bolton fora 4,6"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "card_casa|over|0.5",
-     "mercado": "Mandante: mais de 0,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.667,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.9
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.86,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Middlesbrough em casa e Bolton fora) e em 90% dos últimos jogos da liga",
-      "Cartões esperados: 2,8 no jogo (1,1 do mandante, 1,7 do visitante); média da liga 4,0",
-      "Cartões por jogo: Middlesbrough em casa 1,4, Bolton fora 2,0"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "esc_casa|under|7.5",
-     "mercado": "Mandante: menos de 7,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.655,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.53,
-     "odd_minima": 1.53,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.747
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.75,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Middlesbrough em casa e Bolton fora) e em 75% dos últimos jogos da liga",
-      "Escanteios esperados: 10,5 no jogo (6,5 do mandante, 4,0 do visitante); média da liga 10,5",
-      "Middlesbrough em casa: 6,5 a favor e 3,8 contra",
-      "Bolton fora: 4,6 a favor e 6,0 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "res|1x",
-     "mercado": "Dupla chance: mandante ou empate",
-     "familia": "resultado",
-     "prob": 0.621,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.61,
-     "odd_minima": 1.61,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.727
-     },
-     "confianca": "média",
-     "pontuacao": 0.485,
-     "acerto_teste": 0.485,
-     "frequencia_liga": 0.712,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Middlesbrough em casa e Bolton fora) e em 73% dos últimos jogos da liga",
-      "Gols esperados: 2,1 x 1,2",
-      "Tabela: Middlesbrough 1º (45 pts), Bolton 13º (30 pts)",
-      "Últimos 5: Middlesbrough DEVVV, Bolton VVVVD"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,61 ou maior",
-      "Bolton vem em alta: 12 pontos nos últimos 5 jogos",
-      "Bolton venceu 4 dos últimos 5"
-     ]
-    }
-   ],
-   "destaques": [
-    "Middlesbrough vem de 3 vitórias seguidas",
-    "Bolton em alta: rendimento recente bem acima da média da temporada"
-   ],
-   "dados_suficientes": true
-  },
-  {
    "id": "E1-2026-12-29-Norwich-Charlton",
    "liga": "E1",
    "liga_nome": "Championship",
@@ -12528,6 +11992,542 @@
     }
    ],
    "destaques": [],
+   "dados_suficientes": true
+  },
+  {
+   "id": "E1-2026-12-29-Watford-Wolves",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "pais": "Inglaterra",
+   "data": "2026-12-29",
+   "hora": "16:45",
+   "mandante": "Watford",
+   "visitante": "Wolves",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.06,
+    "gols_visitante": 1.61,
+    "prob": {
+     "casa": 0.25,
+     "empate": 0.248,
+     "fora": 0.502,
+     "over15": 0.746,
+     "over25": 0.5,
+     "over35": 0.28,
+     "btts": 0.524
+    },
+    "gols_1t_esperados": 1.24,
+    "prob_1t": {
+     "over05": 0.711,
+     "over15": 0.353
+    },
+    "escanteios_esperados": 10.9,
+    "escanteios_mandante": 3.8,
+    "escanteios_visitante": 7.1,
+    "prob_escanteios": {
+     "over85": 0.759,
+     "over95": 0.649,
+     "over105": 0.528
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.337,
+     "visitante_over35": 0.922
+    },
+    "cartoes_esperados": 4.7,
+    "cartoes_mandante": 3.0,
+    "cartoes_visitante": 1.8,
+    "prob_cartoes": {
+     "over35": 0.697,
+     "over45": 0.514,
+     "over55": 0.339
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.8,
+     "visitante_over15": 0.523
+    },
+    "chutes_esperados": 8.3,
+    "chutes_mandante": 3.6,
+    "chutes_visitante": 4.6,
+    "prob_chutes": {
+     "over65": 0.717,
+     "over75": 0.583,
+     "over85": 0.444,
+     "over95": 0.316
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.489,
+     "visitante_over35": 0.681
+    }
+   },
+   "mandante_info": {
+    "nome": "Watford",
+    "posicao": 20,
+    "pontos": 20,
+    "jogos": 22,
+    "forma": "EDEDV",
+    "forma_lado": "VEDDV",
+    "pontos_ultimos5": 5,
+    "momento": 0.09,
+    "jogos_lado": 11,
+    "gols_pro": 1.18,
+    "gols_contra": 1.27,
+    "escanteios_pro": 4.7,
+    "escanteios_contra": 5.9,
+    "cartoes": 2.6,
+    "chutes_no_gol": 4.1,
+    "gols_1t": 1.27,
+    "over25_pct": 55,
+    "btts_pct": 55,
+    "sem_sofrer_pct": 27
+   },
+   "visitante_info": {
+    "nome": "Wolves",
+    "posicao": 2,
+    "pontos": 42,
+    "jogos": 22,
+    "forma": "EVVED",
+    "forma_lado": "VEEVD",
+    "pontos_ultimos5": 8,
+    "momento": -0.31,
+    "jogos_lado": 11,
+    "gols_pro": 1.36,
+    "gols_contra": 1.27,
+    "escanteios_pro": 6.5,
+    "escanteios_contra": 3.9,
+    "cartoes": 1.5,
+    "chutes_no_gol": 4.6,
+    "gols_1t": 1.36,
+    "over25_pct": 55,
+    "btts_pct": 64,
+    "sem_sofrer_pct": 27
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-10-24",
+     "mandante": "Wolves",
+     "visitante": "Watford",
+     "placar": "1 x 0",
+     "escanteios": 16,
+     "cartoes": 7
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|under|5.5",
+     "mercado": "Visitante: menos de 5,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.669,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.5,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.74
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.754,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 74% dos últimos jogos da liga",
+      "Chutes no gol esperados: 8,3 no jogo (3,6 do mandante, 4,6 do visitante)",
+      "Chutes no gol por jogo: Watford em casa 4,1, Wolves fora 4,6"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_casa|under|3.5",
+     "mercado": "Mandante: menos de 3,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.656,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.52,
+     "odd_minima": 1.52,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.847
+     },
+     "confianca": "alta",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.856,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 85% dos últimos jogos da liga",
+      "Cartões esperados: 4,7 no jogo (3,0 do mandante, 1,8 do visitante); média da liga 4,0",
+      "Cartões por jogo: Watford em casa 2,6, Wolves fora 1,5"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "esc_fora|under|7.5",
+     "mercado": "Visitante: menos de 7,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.576,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.74,
+     "odd_minima": 1.74,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.86
+     },
+     "confianca": "média",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.856,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 86% dos últimos jogos da liga",
+      "Escanteios esperados: 10,9 no jogo (3,8 do mandante, 7,1 do visitante); média da liga 10,5",
+      "Watford em casa: 4,7 a favor e 5,9 contra",
+      "Wolves fora: 6,5 a favor e 3,9 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,74 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|under|12.5",
+     "mercado": "Menos de 12,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.684,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.46,
+     "odd_minima": 1.46,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.7
+     },
+     "confianca": "alta",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.712,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 70% dos últimos jogos da liga",
+      "Escanteios esperados: 10,9 no jogo (3,8 do mandante, 7,1 do visitante); média da liga 10,5",
+      "Watford em casa: 4,7 a favor e 5,9 contra",
+      "Wolves fora: 6,5 a favor e 3,9 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|under|3.5",
+     "mercado": "Menos de 3,5 gols",
+     "familia": "gols",
+     "prob": 0.673,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.49,
+     "odd_minima": 1.49,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.667
+     },
+     "confianca": "média",
+     "pontuacao": 0.592,
+     "acerto_teste": 0.592,
+     "frequencia_liga": 0.659,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Watford em casa e Wolves fora) e em 67% dos últimos jogos da liga",
+      "Gols esperados: 1,1 x 1,6",
+      "Watford em casa: 1,2 gols pró e 1,3 contra por jogo",
+      "Wolves fora: 1,4 gols pró e 1,3 contra por jogo",
+      "Mais de 2,5 gols em 55% dos jogos do mandante em casa e 55% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
+      "Watford teve mais de 2,5 gols em 55% dos jogos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [],
+   "dados_suficientes": true
+  },
+  {
+   "id": "E1-2026-12-29-Middlesbrough-Bolton",
+   "liga": "E1",
+   "liga_nome": "Championship",
+   "pais": "Inglaterra",
+   "data": "2026-12-29",
+   "hora": "16:45",
+   "mandante": "Middlesbrough",
+   "visitante": "Bolton",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 2.09,
+    "gols_visitante": 1.19,
+    "prob": {
+     "casa": 0.579,
+     "empate": 0.209,
+     "fora": 0.213,
+     "over15": 0.839,
+     "over25": 0.637,
+     "over35": 0.415,
+     "btts": 0.611
+    },
+    "gols_1t_esperados": 1.52,
+    "prob_1t": {
+     "over05": 0.782,
+     "over15": 0.45
+    },
+    "escanteios_esperados": 10.5,
+    "escanteios_mandante": 6.5,
+    "escanteios_visitante": 4.0,
+    "prob_escanteios": {
+     "over85": 0.724,
+     "over95": 0.607,
+     "over105": 0.483
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.78,
+     "visitante_over35": 0.566
+    },
+    "cartoes_esperados": 2.8,
+    "cartoes_mandante": 1.1,
+    "cartoes_visitante": 1.7,
+    "prob_cartoes": {
+     "over35": 0.305,
+     "over45": 0.15,
+     "over55": 0.064
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.293,
+     "visitante_over15": 0.51
+    },
+    "chutes_esperados": 9.0,
+    "chutes_mandante": 5.4,
+    "chutes_visitante": 3.5,
+    "prob_chutes": {
+     "over65": 0.789,
+     "over75": 0.671,
+     "over85": 0.539,
+     "over95": 0.407
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.792,
+     "visitante_over35": 0.466
+    }
+   },
+   "mandante_info": {
+    "nome": "Middlesbrough",
+    "posicao": 1,
+    "pontos": 45,
+    "jogos": 22,
+    "forma": "DEVVV",
+    "forma_lado": "VVVEV",
+    "pontos_ultimos5": 10,
+    "momento": -0.05,
+    "jogos_lado": 11,
+    "gols_pro": 2.09,
+    "gols_contra": 1.0,
+    "escanteios_pro": 6.5,
+    "escanteios_contra": 3.8,
+    "cartoes": 1.4,
+    "chutes_no_gol": 6.1,
+    "gols_1t": 1.36,
+    "over25_pct": 64,
+    "btts_pct": 64,
+    "sem_sofrer_pct": 36
+   },
+   "visitante_info": {
+    "nome": "Bolton",
+    "posicao": 13,
+    "pontos": 30,
+    "jogos": 22,
+    "forma": "VVVVD",
+    "forma_lado": "VDVVD",
+    "pontos_ultimos5": 12,
+    "momento": 1.04,
+    "jogos_lado": 11,
+    "gols_pro": 1.73,
+    "gols_contra": 1.82,
+    "escanteios_pro": 4.6,
+    "escanteios_contra": 6.0,
+    "cartoes": 2.0,
+    "chutes_no_gol": 4.6,
+    "gols_1t": 1.55,
+    "over25_pct": 73,
+    "btts_pct": 64,
+    "sem_sofrer_pct": 27
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-10-23",
+     "mandante": "Bolton",
+     "visitante": "Middlesbrough",
+     "placar": "1 x 5",
+     "escanteios": 14,
+     "cartoes": 1
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "chutes_fora|over|2.5",
+     "mercado": "Visitante: mais de 2,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.672,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.49,
+     "odd_minima": 1.49,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.7
+     },
+     "confianca": "alta",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.72,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Middlesbrough em casa e Bolton fora) e em 70% dos últimos jogos da liga",
+      "Chutes no gol esperados: 9,0 no jogo (5,4 do mandante, 3,5 do visitante)",
+      "Chutes no gol por jogo: Middlesbrough em casa 6,1, Bolton fora 4,6"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_casa|over|0.5",
+     "mercado": "Mandante: mais de 0,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.667,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.5,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.9
+     },
+     "confianca": "alta",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.86,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Middlesbrough em casa e Bolton fora) e em 90% dos últimos jogos da liga",
+      "Cartões esperados: 2,8 no jogo (1,1 do mandante, 1,7 do visitante); média da liga 4,0",
+      "Cartões por jogo: Middlesbrough em casa 1,4, Bolton fora 2,0"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "esc_casa|under|7.5",
+     "mercado": "Mandante: menos de 7,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.655,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.53,
+     "odd_minima": 1.53,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.747
+     },
+     "confianca": "média",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.75,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Middlesbrough em casa e Bolton fora) e em 75% dos últimos jogos da liga",
+      "Escanteios esperados: 10,5 no jogo (6,5 do mandante, 4,0 do visitante); média da liga 10,5",
+      "Middlesbrough em casa: 6,5 a favor e 3,8 contra",
+      "Bolton fora: 4,6 a favor e 6,0 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "res|1x",
+     "mercado": "Dupla chance: mandante ou empate",
+     "familia": "resultado",
+     "prob": 0.621,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.61,
+     "odd_minima": 1.61,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.727
+     },
+     "confianca": "média",
+     "pontuacao": 0.485,
+     "acerto_teste": 0.485,
+     "frequencia_liga": 0.712,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Middlesbrough em casa e Bolton fora) e em 73% dos últimos jogos da liga",
+      "Gols esperados: 2,1 x 1,2",
+      "Tabela: Middlesbrough 1º (45 pts), Bolton 13º (30 pts)",
+      "Últimos 5: Middlesbrough DEVVV, Bolton VVVVD"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,61 ou maior",
+      "Bolton vem em alta: 12 pontos nos últimos 5 jogos",
+      "Bolton venceu 4 dos últimos 5"
+     ]
+    }
+   ],
+   "destaques": [
+    "Middlesbrough vem de 3 vitórias seguidas",
+    "Bolton em alta: rendimento recente bem acima da média da temporada"
+   ],
    "dados_suficientes": true
   },
   {
