@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T13:10-03:00",
+ "gerado_em": "2026-12-27T15:15-03:00",
  "dados_ate": "2026-12-22",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -18870,11 +18870,11 @@
  "historico": {
   "inicio": "2026-12-14",
   "publicadas": 655,
-  "fechadas": 315,
-  "pendentes": 340,
-  "greens": 213,
+  "fechadas": 316,
+  "pendentes": 339,
+  "greens": 214,
   "reds": 102,
-  "taxa": 0.676,
+  "taxa": 0.677,
   "com_odd": 4,
   "lucro_unidades": 2.77,
   "roi": 0.693,
@@ -18916,16 +18916,16 @@
     "taxa": 0.8
    },
    {
-    "mercado": "Mandante: menos de 2,5 cartões",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
     "dicas": 9,
     "greens": 7,
     "taxa": 0.778
    },
    {
-    "mercado": "Menos de 1,5 gols no 1º tempo",
-    "dicas": 8,
-    "greens": 6,
-    "taxa": 0.75
+    "mercado": "Mandante: menos de 2,5 cartões",
+    "dicas": 9,
+    "greens": 7,
+    "taxa": 0.778
    },
    {
     "mercado": "Mandante: menos de 6,5 chutes no gol",
@@ -20109,6 +20109,56 @@
  },
  "resultados": [
   {
+   "id": "E0-2026-12-27-Man_United-Nott'm_Forest",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "data": "2026-12-27",
+   "hora": "13:30",
+   "mandante": "Man United",
+   "visitante": "Nott'm Forest",
+   "placar": null,
+   "estatisticas": null,
+   "dicas": [
+    {
+     "mercado_id": "esc_casa|over|3.5",
+     "mercado": "Mandante: mais de 3,5 escanteios",
+     "prob": 0.692,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "card_fora|over|1.5",
+     "mercado": "Visitante: mais de 1,5 cartões",
+     "prob": 0.651,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "prob": 0.638,
+     "odd": null,
+     "confianca": "média",
+     "resultado": null,
+     "real": null
+    },
+    {
+     "mercado_id": "gols_total|under|4.5",
+     "mercado": "Menos de 4,5 gols",
+     "prob": 0.587,
+     "odd": null,
+     "confianca": "alta",
+     "resultado": null,
+     "real": null
+    }
+   ],
+   "situacao": "em andamento"
+  },
+  {
    "id": "P1-2026-12-27-Santa_Clara-Estrela",
    "liga": "P1",
    "liga_nome": "Primeira Liga",
@@ -20174,7 +20224,7 @@
      "real": null
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "aguardando resultado"
   },
   {
    "id": "E0-2026-12-27-Coventry-Chelsea",
@@ -20184,8 +20234,13 @@
    "hora": "11:00",
    "mandante": "Coventry",
    "visitante": "Chelsea",
-   "placar": null,
-   "estatisticas": null,
+   "placar": "1 x 3",
+   "estatisticas": {
+    "intervalo": [
+     0,
+     1
+    ]
+   },
    "dicas": [
     {
      "mercado_id": "chutes_fora|under|5.5",
@@ -20229,11 +20284,11 @@
      "prob": 0.606,
      "odd": null,
      "confianca": "média",
-     "resultado": null,
-     "real": null
+     "resultado": "green",
+     "real": "1 gol no 1º tempo"
     }
    ],
-   "situacao": "em andamento"
+   "situacao": "encerrado"
   },
   {
    "id": "E0-2026-12-26-Newcastle-Man_City",
@@ -25795,20 +25850,33 @@
     "odd_justa": 1.54
    },
    {
-    "jogo_id": "E0-2026-12-27-Man_United-Nott'm_Forest",
-    "mercado_id": "card_fora|over|1.5",
-    "mandante": "Man United",
-    "visitante": "Nott'm Forest",
-    "liga_nome": "Premier League",
-    "data": "2026-12-27",
-    "hora": "13:30",
-    "mercado": "Visitante: mais de 1,5 cartões",
-    "prob": 0.651,
+    "jogo_id": "P1-2026-12-28-Maritimo-Sp_Braga",
+    "mercado_id": "gols_1t|over|0.5",
+    "mandante": "Maritimo",
+    "visitante": "Sp Braga",
+    "liga_nome": "Primeira Liga",
+    "data": "2026-12-28",
+    "hora": "15:00",
+    "mercado": "Mais de 0,5 gols no 1º tempo",
+    "prob": 0.684,
     "odd": null,
-    "odd_justa": 1.54
+    "odd_justa": 1.46
+   },
+   {
+    "jogo_id": "E1-2026-12-29-Bristol_City-Stoke",
+    "mercado_id": "gols_1t|under|1.5",
+    "mandante": "Bristol City",
+    "visitante": "Stoke",
+    "liga_nome": "Championship",
+    "data": "2026-12-29",
+    "hora": "16:45",
+    "mercado": "Menos de 1,5 gols no 1º tempo",
+    "prob": 0.699,
+    "odd": null,
+    "odd_justa": 1.43
    }
   ],
-  "prob": 0.422,
-  "odd_justa": 2.37
+  "prob": 0.31,
+  "odd_justa": 3.22
  }
 }
