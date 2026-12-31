@@ -14,7 +14,7 @@
   "odd": null,
   "odd_minima": 1.62,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -33,7 +33,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -52,7 +52,7 @@
   "odd": null,
   "odd_minima": 1.63,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -71,7 +71,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -90,7 +90,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -109,7 +109,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -128,7 +128,7 @@
   "odd": null,
   "odd_minima": 1.58,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -147,7 +147,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -166,83 +166,7 @@
   "odd": null,
   "odd_minima": 1.6,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-05-Nott'm_Forest-Hull|chutes_fora|over|1.5",
-  "jogo_id": "E0-2027-01-05-Nott'm_Forest-Hull",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-05",
-  "hora": "16:30",
-  "mandante": "Nott'm Forest",
-  "visitante": "Hull",
-  "mercado_id": "chutes_fora|over|1.5",
-  "mercado": "Visitante: mais de 1,5 chutes no gol",
-  "prob": 0.698,
-  "odd": null,
-  "odd_minima": 1.43,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-05-Nott'm_Forest-Hull|esc_casa|under|6.5",
-  "jogo_id": "E0-2027-01-05-Nott'm_Forest-Hull",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-05",
-  "hora": "16:30",
-  "mandante": "Nott'm Forest",
-  "visitante": "Hull",
-  "mercado_id": "esc_casa|under|6.5",
-  "mercado": "Mandante: menos de 6,5 escanteios",
-  "prob": 0.653,
-  "odd": null,
-  "odd_minima": 1.53,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-05-Nott'm_Forest-Hull|esc_total|over|8.5",
-  "jogo_id": "E0-2027-01-05-Nott'm_Forest-Hull",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-05",
-  "hora": "16:30",
-  "mandante": "Nott'm Forest",
-  "visitante": "Hull",
-  "mercado_id": "esc_total|over|8.5",
-  "mercado": "Mais de 8,5 escanteios",
-  "prob": 0.614,
-  "odd": null,
-  "odd_minima": 1.63,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-05-Nott'm_Forest-Hull|chutes_total|over|5.5",
-  "jogo_id": "E0-2027-01-05-Nott'm_Forest-Hull",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-05",
-  "hora": "16:30",
-  "mandante": "Nott'm Forest",
-  "visitante": "Hull",
-  "mercado_id": "chutes_total|over|5.5",
-  "mercado": "Mais de 5,5 chutes no gol",
-  "prob": 0.7,
-  "odd": null,
-  "odd_minima": 1.43,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -261,7 +185,7 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -280,7 +204,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -299,7 +223,7 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -318,7 +242,83 @@
   "odd": null,
   "odd_minima": 1.64,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-05-Nott'm_Forest-Hull|chutes_fora|over|1.5",
+  "jogo_id": "E0-2027-01-05-Nott'm_Forest-Hull",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-05",
+  "hora": "16:30",
+  "mandante": "Nott'm Forest",
+  "visitante": "Hull",
+  "mercado_id": "chutes_fora|over|1.5",
+  "mercado": "Visitante: mais de 1,5 chutes no gol",
+  "prob": 0.698,
+  "odd": null,
+  "odd_minima": 1.43,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-05-Nott'm_Forest-Hull|esc_casa|under|6.5",
+  "jogo_id": "E0-2027-01-05-Nott'm_Forest-Hull",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-05",
+  "hora": "16:30",
+  "mandante": "Nott'm Forest",
+  "visitante": "Hull",
+  "mercado_id": "esc_casa|under|6.5",
+  "mercado": "Mandante: menos de 6,5 escanteios",
+  "prob": 0.653,
+  "odd": null,
+  "odd_minima": 1.53,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-05-Nott'm_Forest-Hull|esc_total|over|8.5",
+  "jogo_id": "E0-2027-01-05-Nott'm_Forest-Hull",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-05",
+  "hora": "16:30",
+  "mandante": "Nott'm Forest",
+  "visitante": "Hull",
+  "mercado_id": "esc_total|over|8.5",
+  "mercado": "Mais de 8,5 escanteios",
+  "prob": 0.614,
+  "odd": null,
+  "odd_minima": 1.63,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-05-Nott'm_Forest-Hull|chutes_total|over|5.5",
+  "jogo_id": "E0-2027-01-05-Nott'm_Forest-Hull",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-05",
+  "hora": "16:30",
+  "mandante": "Nott'm Forest",
+  "visitante": "Hull",
+  "mercado_id": "chutes_total|over|5.5",
+  "mercado": "Mais de 5,5 chutes no gol",
+  "prob": 0.7,
+  "odd": null,
+  "odd_minima": 1.43,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -337,7 +337,7 @@
   "odd": null,
   "odd_minima": 1.58,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -356,7 +356,7 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -375,7 +375,7 @@
   "odd": null,
   "odd_minima": 1.55,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -394,7 +394,7 @@
   "odd": null,
   "odd_minima": 1.45,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -413,7 +413,7 @@
   "odd": null,
   "odd_minima": 1.44,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -432,7 +432,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -451,7 +451,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -470,7 +470,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -489,7 +489,7 @@
   "odd": null,
   "odd_minima": 1.67,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -508,7 +508,7 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -527,7 +527,7 @@
   "odd": null,
   "odd_minima": 1.75,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -546,7 +546,7 @@
   "odd": null,
   "odd_minima": 1.43,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -565,7 +565,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -584,7 +584,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -603,7 +603,7 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -622,7 +622,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -641,7 +641,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -660,7 +660,7 @@
   "odd": null,
   "odd_minima": 1.44,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -679,7 +679,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -698,7 +698,7 @@
   "odd": null,
   "odd_minima": 1.52,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -717,7 +717,7 @@
   "odd": null,
   "odd_minima": 1.47,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -736,7 +736,7 @@
   "odd": null,
   "odd_minima": 1.45,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -755,7 +755,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -774,7 +774,7 @@
   "odd": null,
   "odd_minima": 1.78,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -793,7 +793,7 @@
   "odd": null,
   "odd_minima": 1.68,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -812,7 +812,7 @@
   "odd": null,
   "odd_minima": 1.6,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -831,7 +831,7 @@
   "odd": null,
   "odd_minima": 1.52,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -850,7 +850,7 @@
   "odd": null,
   "odd_minima": 1.43,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -869,7 +869,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -888,7 +888,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -907,7 +907,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -926,7 +926,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -945,7 +945,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -964,7 +964,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -983,7 +983,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1002,7 +1002,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1021,7 +1021,7 @@
   "odd": null,
   "odd_minima": 1.43,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1040,7 +1040,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1059,7 +1059,7 @@
   "odd": null,
   "odd_minima": 1.74,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1078,7 +1078,7 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1097,7 +1097,7 @@
   "odd": null,
   "odd_minima": 1.64,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1116,7 +1116,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1135,7 +1135,7 @@
   "odd": null,
   "odd_minima": 1.43,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1154,7 +1154,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1173,7 +1173,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1192,7 +1192,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1211,7 +1211,7 @@
   "odd": null,
   "odd_minima": 1.64,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1230,7 +1230,7 @@
   "odd": null,
   "odd_minima": 1.54,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1249,7 +1249,7 @@
   "odd": null,
   "odd_minima": 1.52,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1268,7 +1268,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1287,7 +1287,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1306,7 +1306,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1325,7 +1325,7 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1344,7 +1344,7 @@
   "odd": null,
   "odd_minima": 1.58,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1363,7 +1363,7 @@
   "odd": null,
   "odd_minima": 1.47,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1382,7 +1382,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1401,7 +1401,7 @@
   "odd": null,
   "odd_minima": 1.77,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1420,7 +1420,7 @@
   "odd": null,
   "odd_minima": 1.72,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1439,7 +1439,7 @@
   "odd": null,
   "odd_minima": 1.45,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1458,7 +1458,7 @@
   "odd": null,
   "odd_minima": 1.52,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1477,7 +1477,7 @@
   "odd": null,
   "odd_minima": 1.43,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1496,7 +1496,7 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1515,7 +1515,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1534,7 +1534,7 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1553,7 +1553,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1572,7 +1572,7 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1591,7 +1591,7 @@
   "odd": null,
   "odd_minima": 1.55,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1610,7 +1610,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1629,7 +1629,7 @@
   "odd": null,
   "odd_minima": 1.52,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1648,7 +1648,7 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1667,7 +1667,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1686,7 +1686,7 @@
   "odd": null,
   "odd_minima": 1.61,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1705,7 +1705,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1724,7 +1724,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1743,7 +1743,7 @@
   "odd": null,
   "odd_minima": 1.62,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1762,7 +1762,7 @@
   "odd": null,
   "odd_minima": 1.74,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1781,7 +1781,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1800,7 +1800,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1819,7 +1819,7 @@
   "odd": null,
   "odd_minima": 1.65,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1838,7 +1838,7 @@
   "odd": null,
   "odd_minima": 1.62,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1857,7 +1857,7 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1876,7 +1876,7 @@
   "odd": null,
   "odd_minima": 1.64,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1895,7 +1895,7 @@
   "odd": null,
   "odd_minima": 1.7,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1914,7 +1914,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1933,7 +1933,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1952,7 +1952,7 @@
   "odd": null,
   "odd_minima": 1.63,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -1971,140 +1971,7 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "F1-2027-01-02-Monaco-Nice|card_total|under|4.5",
-  "jogo_id": "F1-2027-01-02-Monaco-Nice",
-  "liga": "F1",
-  "liga_nome": "Ligue 1",
-  "data": "2027-01-02",
-  "hora": "17:00",
-  "mandante": "Monaco",
-  "visitante": "Nice",
-  "mercado_id": "card_total|under|4.5",
-  "mercado": "Menos de 4,5 cartões",
-  "prob": 0.625,
-  "odd": null,
-  "odd_minima": 1.6,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "F1-2027-01-02-Monaco-Nice|chutes_fora|over|2.5",
-  "jogo_id": "F1-2027-01-02-Monaco-Nice",
-  "liga": "F1",
-  "liga_nome": "Ligue 1",
-  "data": "2027-01-02",
-  "hora": "17:00",
-  "mandante": "Monaco",
-  "visitante": "Nice",
-  "mercado_id": "chutes_fora|over|2.5",
-  "mercado": "Visitante: mais de 2,5 chutes no gol",
-  "prob": 0.674,
-  "odd": null,
-  "odd_minima": 1.48,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "F1-2027-01-02-Monaco-Nice|card_fora|under|2.5",
-  "jogo_id": "F1-2027-01-02-Monaco-Nice",
-  "liga": "F1",
-  "liga_nome": "Ligue 1",
-  "data": "2027-01-02",
-  "hora": "17:00",
-  "mandante": "Monaco",
-  "visitante": "Nice",
-  "mercado_id": "card_fora|under|2.5",
-  "mercado": "Visitante: menos de 2,5 cartões",
-  "prob": 0.626,
-  "odd": null,
-  "odd_minima": 1.6,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "F1-2027-01-02-Monaco-Nice|esc_total|over|7.5",
-  "jogo_id": "F1-2027-01-02-Monaco-Nice",
-  "liga": "F1",
-  "liga_nome": "Ligue 1",
-  "data": "2027-01-02",
-  "hora": "17:00",
-  "mandante": "Monaco",
-  "visitante": "Nice",
-  "mercado_id": "esc_total|over|7.5",
-  "mercado": "Mais de 7,5 escanteios",
-  "prob": 0.637,
-  "odd": null,
-  "odd_minima": 1.57,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "F1-2027-01-02-Monaco-Nice|chutes_total|over|7.5",
-  "jogo_id": "F1-2027-01-02-Monaco-Nice",
-  "liga": "F1",
-  "liga_nome": "Ligue 1",
-  "data": "2027-01-02",
-  "hora": "17:00",
-  "mandante": "Monaco",
-  "visitante": "Nice",
-  "mercado_id": "chutes_total|over|7.5",
-  "mercado": "Mais de 7,5 chutes no gol",
-  "prob": 0.618,
-  "odd": null,
-  "odd_minima": 1.62,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "F1-2027-01-02-Monaco-Nice|gols_total|over|1.5",
-  "jogo_id": "F1-2027-01-02-Monaco-Nice",
-  "liga": "F1",
-  "liga_nome": "Ligue 1",
-  "data": "2027-01-02",
-  "hora": "17:00",
-  "mandante": "Monaco",
-  "visitante": "Nice",
-  "mercado_id": "gols_total|over|1.5",
-  "mercado": "Mais de 1,5 gols",
-  "prob": 0.673,
-  "odd": null,
-  "odd_minima": 1.49,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "F1-2027-01-02-Monaco-Nice|res|1x",
-  "jogo_id": "F1-2027-01-02-Monaco-Nice",
-  "liga": "F1",
-  "liga_nome": "Ligue 1",
-  "data": "2027-01-02",
-  "hora": "17:00",
-  "mandante": "Monaco",
-  "visitante": "Nice",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.617,
-  "odd": null,
-  "odd_minima": 1.62,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2123,7 +1990,7 @@
   "odd": null,
   "odd_minima": 1.64,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2142,7 +2009,7 @@
   "odd": null,
   "odd_minima": 1.45,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2161,7 +2028,140 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "F1-2027-01-02-Monaco-Nice|card_total|under|4.5",
+  "jogo_id": "F1-2027-01-02-Monaco-Nice",
+  "liga": "F1",
+  "liga_nome": "Ligue 1",
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "mandante": "Monaco",
+  "visitante": "Nice",
+  "mercado_id": "card_total|under|4.5",
+  "mercado": "Menos de 4,5 cartões",
+  "prob": 0.625,
+  "odd": null,
+  "odd_minima": 1.6,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "F1-2027-01-02-Monaco-Nice|chutes_fora|over|2.5",
+  "jogo_id": "F1-2027-01-02-Monaco-Nice",
+  "liga": "F1",
+  "liga_nome": "Ligue 1",
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "mandante": "Monaco",
+  "visitante": "Nice",
+  "mercado_id": "chutes_fora|over|2.5",
+  "mercado": "Visitante: mais de 2,5 chutes no gol",
+  "prob": 0.674,
+  "odd": null,
+  "odd_minima": 1.48,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "F1-2027-01-02-Monaco-Nice|card_fora|under|2.5",
+  "jogo_id": "F1-2027-01-02-Monaco-Nice",
+  "liga": "F1",
+  "liga_nome": "Ligue 1",
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "mandante": "Monaco",
+  "visitante": "Nice",
+  "mercado_id": "card_fora|under|2.5",
+  "mercado": "Visitante: menos de 2,5 cartões",
+  "prob": 0.626,
+  "odd": null,
+  "odd_minima": 1.6,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "F1-2027-01-02-Monaco-Nice|esc_total|over|7.5",
+  "jogo_id": "F1-2027-01-02-Monaco-Nice",
+  "liga": "F1",
+  "liga_nome": "Ligue 1",
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "mandante": "Monaco",
+  "visitante": "Nice",
+  "mercado_id": "esc_total|over|7.5",
+  "mercado": "Mais de 7,5 escanteios",
+  "prob": 0.637,
+  "odd": null,
+  "odd_minima": 1.57,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "F1-2027-01-02-Monaco-Nice|chutes_total|over|7.5",
+  "jogo_id": "F1-2027-01-02-Monaco-Nice",
+  "liga": "F1",
+  "liga_nome": "Ligue 1",
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "mandante": "Monaco",
+  "visitante": "Nice",
+  "mercado_id": "chutes_total|over|7.5",
+  "mercado": "Mais de 7,5 chutes no gol",
+  "prob": 0.618,
+  "odd": null,
+  "odd_minima": 1.62,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "F1-2027-01-02-Monaco-Nice|gols_total|over|1.5",
+  "jogo_id": "F1-2027-01-02-Monaco-Nice",
+  "liga": "F1",
+  "liga_nome": "Ligue 1",
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "mandante": "Monaco",
+  "visitante": "Nice",
+  "mercado_id": "gols_total|over|1.5",
+  "mercado": "Mais de 1,5 gols",
+  "prob": 0.673,
+  "odd": null,
+  "odd_minima": 1.49,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "F1-2027-01-02-Monaco-Nice|res|1x",
+  "jogo_id": "F1-2027-01-02-Monaco-Nice",
+  "liga": "F1",
+  "liga_nome": "Ligue 1",
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "mandante": "Monaco",
+  "visitante": "Nice",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.617,
+  "odd": null,
+  "odd_minima": 1.62,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2180,7 +2180,7 @@
   "odd": null,
   "odd_minima": 1.72,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2199,7 +2199,7 @@
   "odd": null,
   "odd_minima": 1.77,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2218,7 +2218,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2237,7 +2237,7 @@
   "odd": null,
   "odd_minima": 1.59,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2256,7 +2256,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2275,7 +2275,7 @@
   "odd": null,
   "odd_minima": 1.62,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2294,7 +2294,7 @@
   "odd": null,
   "odd_minima": 1.55,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2313,7 +2313,7 @@
   "odd": null,
   "odd_minima": 1.68,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2332,7 +2332,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2351,7 +2351,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2370,7 +2370,7 @@
   "odd": null,
   "odd_minima": 1.6,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2389,7 +2389,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2408,7 +2408,7 @@
   "odd": null,
   "odd_minima": 1.67,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2427,7 +2427,7 @@
   "odd": null,
   "odd_minima": 1.77,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2446,7 +2446,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2465,7 +2465,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2484,7 +2484,7 @@
   "odd": null,
   "odd_minima": 1.65,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2503,7 +2503,7 @@
   "odd": null,
   "odd_minima": 1.66,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2522,7 +2522,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2541,7 +2541,7 @@
   "odd": null,
   "odd_minima": 1.64,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2560,7 +2560,7 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2579,7 +2579,7 @@
   "odd": null,
   "odd_minima": 1.54,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2598,197 +2598,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|card_total|over|2.5",
-  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Nott'm Forest",
-  "visitante": "Fulham",
-  "mercado_id": "card_total|over|2.5",
-  "mercado": "Mais de 2,5 cartões",
-  "prob": 0.595,
-  "odd": null,
-  "odd_minima": 1.68,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|card_fora|over|1.5",
-  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Nott'm Forest",
-  "visitante": "Fulham",
-  "mercado_id": "card_fora|over|1.5",
-  "mercado": "Visitante: mais de 1,5 cartões",
-  "prob": 0.612,
-  "odd": null,
-  "odd_minima": 1.63,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|esc_casa|over|3.5",
-  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Nott'm Forest",
-  "visitante": "Fulham",
-  "mercado_id": "esc_casa|over|3.5",
-  "mercado": "Mandante: mais de 3,5 escanteios",
-  "prob": 0.654,
-  "odd": null,
-  "odd_minima": 1.53,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|chutes_total|over|4.5",
-  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Nott'm Forest",
-  "visitante": "Fulham",
-  "mercado_id": "chutes_total|over|4.5",
-  "mercado": "Mais de 4,5 chutes no gol",
-  "prob": 0.696,
-  "odd": null,
-  "odd_minima": 1.44,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|res|1x",
-  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Nott'm Forest",
-  "visitante": "Fulham",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.582,
-  "odd": null,
-  "odd_minima": 1.72,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Arsenal-Ipswich|chutes_fora|over|2.5",
-  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Arsenal",
-  "visitante": "Ipswich",
-  "mercado_id": "chutes_fora|over|2.5",
-  "mercado": "Visitante: mais de 2,5 chutes no gol",
-  "prob": 0.664,
-  "odd": null,
-  "odd_minima": 1.51,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Arsenal-Ipswich|esc_fora|over|2.5",
-  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Arsenal",
-  "visitante": "Ipswich",
-  "mercado_id": "esc_fora|over|2.5",
-  "mercado": "Visitante: mais de 2,5 escanteios",
-  "prob": 0.682,
-  "odd": null,
-  "odd_minima": 1.47,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Arsenal-Ipswich|esc_total|over|8.5",
-  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Arsenal",
-  "visitante": "Ipswich",
-  "mercado_id": "esc_total|over|8.5",
-  "mercado": "Mais de 8,5 escanteios",
-  "prob": 0.636,
-  "odd": null,
-  "odd_minima": 1.57,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Arsenal-Ipswich|chutes_total|under|11.5",
-  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Arsenal",
-  "visitante": "Ipswich",
-  "mercado_id": "chutes_total|under|11.5",
-  "mercado": "Menos de 11,5 chutes no gol",
-  "prob": 0.613,
-  "odd": null,
-  "odd_minima": 1.63,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E0-2027-01-02-Arsenal-Ipswich|gols_total|under|4.5",
-  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
-  "liga": "E0",
-  "liga_nome": "Premier League",
-  "data": "2027-01-02",
-  "hora": "12:00",
-  "mandante": "Arsenal",
-  "visitante": "Ipswich",
-  "mercado_id": "gols_total|under|4.5",
-  "mercado": "Menos de 4,5 gols",
-  "prob": 0.641,
-  "odd": null,
-  "odd_minima": 1.56,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2807,7 +2617,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2826,7 +2636,7 @@
   "odd": null,
   "odd_minima": 1.52,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2845,7 +2655,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2864,7 +2674,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2883,7 +2693,7 @@
   "odd": null,
   "odd_minima": 1.6,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2902,7 +2712,7 @@
   "odd": null,
   "odd_minima": 1.66,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2921,7 +2731,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2940,7 +2750,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2959,7 +2769,7 @@
   "odd": null,
   "odd_minima": 1.44,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -2978,83 +2788,197 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "I1-2027-01-02-Torino-Venezia|card_casa|over|0.5",
-  "jogo_id": "I1-2027-01-02-Torino-Venezia",
-  "liga": "I1",
-  "liga_nome": "Serie A",
+  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|card_total|over|2.5",
+  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
+  "liga": "E0",
+  "liga_nome": "Premier League",
   "data": "2027-01-02",
-  "hora": "11:00",
-  "mandante": "Torino",
-  "visitante": "Venezia",
-  "mercado_id": "card_casa|over|0.5",
-  "mercado": "Mandante: mais de 0,5 cartões",
-  "prob": 0.652,
+  "hora": "12:00",
+  "mandante": "Nott'm Forest",
+  "visitante": "Fulham",
+  "mercado_id": "card_total|over|2.5",
+  "mercado": "Mais de 2,5 cartões",
+  "prob": 0.595,
+  "odd": null,
+  "odd_minima": 1.68,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|card_fora|over|1.5",
+  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-02",
+  "hora": "12:00",
+  "mandante": "Nott'm Forest",
+  "visitante": "Fulham",
+  "mercado_id": "card_fora|over|1.5",
+  "mercado": "Visitante: mais de 1,5 cartões",
+  "prob": 0.612,
+  "odd": null,
+  "odd_minima": 1.63,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|esc_casa|over|3.5",
+  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-02",
+  "hora": "12:00",
+  "mandante": "Nott'm Forest",
+  "visitante": "Fulham",
+  "mercado_id": "esc_casa|over|3.5",
+  "mercado": "Mandante: mais de 3,5 escanteios",
+  "prob": 0.654,
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "I1-2027-01-02-Torino-Venezia|chutes_total|over|6.5",
-  "jogo_id": "I1-2027-01-02-Torino-Venezia",
-  "liga": "I1",
-  "liga_nome": "Serie A",
+  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|chutes_total|over|4.5",
+  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
+  "liga": "E0",
+  "liga_nome": "Premier League",
   "data": "2027-01-02",
-  "hora": "11:00",
-  "mandante": "Torino",
-  "visitante": "Venezia",
-  "mercado_id": "chutes_total|over|6.5",
-  "mercado": "Mais de 6,5 chutes no gol",
-  "prob": 0.674,
+  "hora": "12:00",
+  "mandante": "Nott'm Forest",
+  "visitante": "Fulham",
+  "mercado_id": "chutes_total|over|4.5",
+  "mercado": "Mais de 4,5 chutes no gol",
+  "prob": 0.696,
   "odd": null,
-  "odd_minima": 1.48,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "odd_minima": 1.44,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "I1-2027-01-02-Torino-Venezia|gols_total|over|1.5",
-  "jogo_id": "I1-2027-01-02-Torino-Venezia",
-  "liga": "I1",
-  "liga_nome": "Serie A",
+  "chave": "E0-2027-01-02-Nott'm_Forest-Fulham|res|1x",
+  "jogo_id": "E0-2027-01-02-Nott'm_Forest-Fulham",
+  "liga": "E0",
+  "liga_nome": "Premier League",
   "data": "2027-01-02",
-  "hora": "11:00",
-  "mandante": "Torino",
-  "visitante": "Venezia",
-  "mercado_id": "gols_total|over|1.5",
-  "mercado": "Mais de 1,5 gols",
+  "hora": "12:00",
+  "mandante": "Nott'm Forest",
+  "visitante": "Fulham",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.582,
+  "odd": null,
+  "odd_minima": 1.72,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-02-Arsenal-Ipswich|chutes_fora|over|2.5",
+  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-02",
+  "hora": "12:00",
+  "mandante": "Arsenal",
+  "visitante": "Ipswich",
+  "mercado_id": "chutes_fora|over|2.5",
+  "mercado": "Visitante: mais de 2,5 chutes no gol",
+  "prob": 0.664,
+  "odd": null,
+  "odd_minima": 1.51,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-02-Arsenal-Ipswich|esc_fora|over|2.5",
+  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-02",
+  "hora": "12:00",
+  "mandante": "Arsenal",
+  "visitante": "Ipswich",
+  "mercado_id": "esc_fora|over|2.5",
+  "mercado": "Visitante: mais de 2,5 escanteios",
   "prob": 0.682,
   "odd": null,
   "odd_minima": 1.47,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "I1-2027-01-02-Torino-Venezia|res|1x",
-  "jogo_id": "I1-2027-01-02-Torino-Venezia",
-  "liga": "I1",
-  "liga_nome": "Serie A",
+  "chave": "E0-2027-01-02-Arsenal-Ipswich|esc_total|over|8.5",
+  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
+  "liga": "E0",
+  "liga_nome": "Premier League",
   "data": "2027-01-02",
-  "hora": "11:00",
-  "mandante": "Torino",
-  "visitante": "Venezia",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.564,
+  "hora": "12:00",
+  "mandante": "Arsenal",
+  "visitante": "Ipswich",
+  "mercado_id": "esc_total|over|8.5",
+  "mercado": "Mais de 8,5 escanteios",
+  "prob": 0.636,
   "odd": null,
-  "odd_minima": 1.77,
+  "odd_minima": 1.57,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-02-Arsenal-Ipswich|chutes_total|under|11.5",
+  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-02",
+  "hora": "12:00",
+  "mandante": "Arsenal",
+  "visitante": "Ipswich",
+  "mercado_id": "chutes_total|under|11.5",
+  "mercado": "Menos de 11,5 chutes no gol",
+  "prob": 0.613,
+  "odd": null,
+  "odd_minima": 1.63,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E0-2027-01-02-Arsenal-Ipswich|gols_total|under|4.5",
+  "jogo_id": "E0-2027-01-02-Arsenal-Ipswich",
+  "liga": "E0",
+  "liga_nome": "Premier League",
+  "data": "2027-01-02",
+  "hora": "12:00",
+  "mandante": "Arsenal",
+  "visitante": "Ipswich",
+  "mercado_id": "gols_total|under|4.5",
+  "mercado": "Menos de 4,5 gols",
+  "prob": 0.641,
+  "odd": null,
+  "odd_minima": 1.56,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3073,7 +2997,7 @@
   "odd": null,
   "odd_minima": 1.62,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3092,7 +3016,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3111,7 +3035,7 @@
   "odd": null,
   "odd_minima": 1.55,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3130,7 +3054,7 @@
   "odd": null,
   "odd_minima": 1.47,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3149,7 +3073,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3168,7 +3092,7 @@
   "odd": null,
   "odd_minima": 1.54,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3187,7 +3111,83 @@
   "odd": null,
   "odd_minima": 1.52,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "I1-2027-01-02-Torino-Venezia|card_casa|over|0.5",
+  "jogo_id": "I1-2027-01-02-Torino-Venezia",
+  "liga": "I1",
+  "liga_nome": "Serie A",
+  "data": "2027-01-02",
+  "hora": "11:00",
+  "mandante": "Torino",
+  "visitante": "Venezia",
+  "mercado_id": "card_casa|over|0.5",
+  "mercado": "Mandante: mais de 0,5 cartões",
+  "prob": 0.652,
+  "odd": null,
+  "odd_minima": 1.53,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "I1-2027-01-02-Torino-Venezia|chutes_total|over|6.5",
+  "jogo_id": "I1-2027-01-02-Torino-Venezia",
+  "liga": "I1",
+  "liga_nome": "Serie A",
+  "data": "2027-01-02",
+  "hora": "11:00",
+  "mandante": "Torino",
+  "visitante": "Venezia",
+  "mercado_id": "chutes_total|over|6.5",
+  "mercado": "Mais de 6,5 chutes no gol",
+  "prob": 0.674,
+  "odd": null,
+  "odd_minima": 1.48,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "I1-2027-01-02-Torino-Venezia|gols_total|over|1.5",
+  "jogo_id": "I1-2027-01-02-Torino-Venezia",
+  "liga": "I1",
+  "liga_nome": "Serie A",
+  "data": "2027-01-02",
+  "hora": "11:00",
+  "mandante": "Torino",
+  "visitante": "Venezia",
+  "mercado_id": "gols_total|over|1.5",
+  "mercado": "Mais de 1,5 gols",
+  "prob": 0.682,
+  "odd": null,
+  "odd_minima": 1.47,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "I1-2027-01-02-Torino-Venezia|res|1x",
+  "jogo_id": "I1-2027-01-02-Torino-Venezia",
+  "liga": "I1",
+  "liga_nome": "Serie A",
+  "data": "2027-01-02",
+  "hora": "11:00",
+  "mandante": "Torino",
+  "visitante": "Venezia",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.564,
+  "odd": null,
+  "odd_minima": 1.77,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3206,7 +3206,7 @@
   "odd": null,
   "odd_minima": 1.71,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3225,7 +3225,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3244,7 +3244,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3263,7 +3263,7 @@
   "odd": null,
   "odd_minima": 1.55,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3282,7 +3282,7 @@
   "odd": null,
   "odd_minima": 1.71,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3301,7 +3301,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3320,7 +3320,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3339,7 +3339,7 @@
   "odd": null,
   "odd_minima": 1.65,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3358,7 +3358,7 @@
   "odd": null,
   "odd_minima": 1.43,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3377,7 +3377,7 @@
   "odd": null,
   "odd_minima": 1.57,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3396,7 +3396,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3415,7 +3415,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3434,7 +3434,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3453,7 +3453,7 @@
   "odd": null,
   "odd_minima": 1.44,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3472,159 +3472,7 @@
   "odd": null,
   "odd_minima": 1.44,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Norwich-Lincoln|chutes_casa|under|5.5",
-  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Norwich",
-  "visitante": "Lincoln",
-  "mercado_id": "chutes_casa|under|5.5",
-  "mercado": "Mandante: menos de 5,5 chutes no gol",
-  "prob": 0.604,
-  "odd": null,
-  "odd_minima": 1.66,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Norwich-Lincoln|card_fora|under|2.5",
-  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Norwich",
-  "visitante": "Lincoln",
-  "mercado_id": "card_fora|under|2.5",
-  "mercado": "Visitante: menos de 2,5 cartões",
-  "prob": 0.676,
-  "odd": null,
-  "odd_minima": 1.48,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Norwich-Lincoln|esc_casa|under|7.5",
-  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Norwich",
-  "visitante": "Lincoln",
-  "mercado_id": "esc_casa|under|7.5",
-  "mercado": "Mandante: menos de 7,5 escanteios",
-  "prob": 0.603,
-  "odd": null,
-  "odd_minima": 1.66,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Norwich-Lincoln|chutes_total|over|6.5",
-  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Norwich",
-  "visitante": "Lincoln",
-  "mercado_id": "chutes_total|over|6.5",
-  "mercado": "Mais de 6,5 chutes no gol",
-  "prob": 0.643,
-  "odd": null,
-  "odd_minima": 1.56,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Norwich-Lincoln|res|1x",
-  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Norwich",
-  "visitante": "Lincoln",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.579,
-  "odd": null,
-  "odd_minima": 1.73,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Wrexham-Bolton|gols_1t|under|1.5",
-  "jogo_id": "E1-2027-01-01-Wrexham-Bolton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Wrexham",
-  "visitante": "Bolton",
-  "mercado_id": "gols_1t|under|1.5",
-  "mercado": "Menos de 1,5 gols no 1º tempo",
-  "prob": 0.665,
-  "odd": null,
-  "odd_minima": 1.5,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Wrexham-Bolton|card_total|over|2.5",
-  "jogo_id": "E1-2027-01-01-Wrexham-Bolton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Wrexham",
-  "visitante": "Bolton",
-  "mercado_id": "card_total|over|2.5",
-  "mercado": "Mais de 2,5 cartões",
-  "prob": 0.593,
-  "odd": null,
-  "odd_minima": 1.69,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Wrexham-Bolton|card_casa|over|0.5",
-  "jogo_id": "E1-2027-01-01-Wrexham-Bolton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Wrexham",
-  "visitante": "Bolton",
-  "mercado_id": "card_casa|over|0.5",
-  "mercado": "Mandante: mais de 0,5 cartões",
-  "prob": 0.699,
-  "odd": null,
-  "odd_minima": 1.43,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3643,7 +3491,7 @@
   "odd": null,
   "odd_minima": 1.46,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3662,7 +3510,7 @@
   "odd": null,
   "odd_minima": 1.47,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3681,7 +3529,7 @@
   "odd": null,
   "odd_minima": 1.55,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3700,7 +3548,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3719,7 +3567,7 @@
   "odd": null,
   "odd_minima": 1.8,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3738,7 +3586,7 @@
   "odd": null,
   "odd_minima": 1.48,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3757,7 +3605,7 @@
   "odd": null,
   "odd_minima": 1.51,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3776,7 +3624,7 @@
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3795,7 +3643,7 @@
   "odd": null,
   "odd_minima": 1.72,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3814,7 +3662,7 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3833,7 +3681,7 @@
   "odd": null,
   "odd_minima": 1.45,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3852,7 +3700,7 @@
   "odd": null,
   "odd_minima": 1.61,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3871,7 +3719,7 @@
   "odd": null,
   "odd_minima": 1.6,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3890,7 +3738,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -3909,311 +3757,159 @@
   "odd": null,
   "odd_minima": 1.45,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "E1-2027-01-01-Watford-QPR|card_casa|under|2.5",
-  "jogo_id": "E1-2027-01-01-Watford-QPR",
+  "chave": "E1-2027-01-01-Norwich-Lincoln|chutes_casa|under|5.5",
+  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
   "liga": "E1",
   "liga_nome": "Championship",
   "data": "2027-01-01",
   "hora": "12:00",
-  "mandante": "Watford",
-  "visitante": "QPR",
-  "mercado_id": "card_casa|under|2.5",
-  "mercado": "Mandante: menos de 2,5 cartões",
-  "prob": 0.66,
+  "mandante": "Norwich",
+  "visitante": "Lincoln",
+  "mercado_id": "chutes_casa|under|5.5",
+  "mercado": "Mandante: menos de 5,5 chutes no gol",
+  "prob": 0.604,
   "odd": null,
-  "odd_minima": 1.51,
+  "odd_minima": 1.66,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "E1-2027-01-01-Watford-QPR|esc_fora|under|6.5",
-  "jogo_id": "E1-2027-01-01-Watford-QPR",
+  "chave": "E1-2027-01-01-Norwich-Lincoln|card_fora|under|2.5",
+  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
   "liga": "E1",
   "liga_nome": "Championship",
   "data": "2027-01-01",
   "hora": "12:00",
-  "mandante": "Watford",
-  "visitante": "QPR",
-  "mercado_id": "esc_fora|under|6.5",
-  "mercado": "Visitante: menos de 6,5 escanteios",
-  "prob": 0.621,
+  "mandante": "Norwich",
+  "visitante": "Lincoln",
+  "mercado_id": "card_fora|under|2.5",
+  "mercado": "Visitante: menos de 2,5 cartões",
+  "prob": 0.676,
   "odd": null,
-  "odd_minima": 1.61,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "odd_minima": 1.48,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "E1-2027-01-01-Watford-QPR|chutes_total|over|6.5",
-  "jogo_id": "E1-2027-01-01-Watford-QPR",
+  "chave": "E1-2027-01-01-Norwich-Lincoln|esc_casa|under|7.5",
+  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
   "liga": "E1",
   "liga_nome": "Championship",
   "data": "2027-01-01",
   "hora": "12:00",
-  "mandante": "Watford",
-  "visitante": "QPR",
+  "mandante": "Norwich",
+  "visitante": "Lincoln",
+  "mercado_id": "esc_casa|under|7.5",
+  "mercado": "Mandante: menos de 7,5 escanteios",
+  "prob": 0.603,
+  "odd": null,
+  "odd_minima": 1.66,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Norwich-Lincoln|chutes_total|over|6.5",
+  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Norwich",
+  "visitante": "Lincoln",
   "mercado_id": "chutes_total|over|6.5",
   "mercado": "Mais de 6,5 chutes no gol",
-  "prob": 0.639,
+  "prob": 0.643,
   "odd": null,
   "odd_minima": 1.56,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "E1-2027-01-01-Watford-QPR|gols_total|over|1.5",
-  "jogo_id": "E1-2027-01-01-Watford-QPR",
+  "chave": "E1-2027-01-01-Norwich-Lincoln|res|1x",
+  "jogo_id": "E1-2027-01-01-Norwich-Lincoln",
   "liga": "E1",
   "liga_nome": "Championship",
   "data": "2027-01-01",
   "hora": "12:00",
-  "mandante": "Watford",
-  "visitante": "QPR",
-  "mercado_id": "gols_total|over|1.5",
-  "mercado": "Mais de 1,5 gols",
-  "prob": 0.644,
-  "odd": null,
-  "odd_minima": 1.55,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Swansea-Charlton|chutes_casa|under|7.5",
-  "jogo_id": "E1-2027-01-01-Swansea-Charlton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Swansea",
-  "visitante": "Charlton",
-  "mercado_id": "chutes_casa|under|7.5",
-  "mercado": "Mandante: menos de 7,5 chutes no gol",
-  "prob": 0.682,
-  "odd": null,
-  "odd_minima": 1.47,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Swansea-Charlton|esc_casa|under|7.5",
-  "jogo_id": "E1-2027-01-01-Swansea-Charlton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Swansea",
-  "visitante": "Charlton",
-  "mercado_id": "esc_casa|under|7.5",
-  "mercado": "Mandante: menos de 7,5 escanteios",
-  "prob": 0.636,
-  "odd": null,
-  "odd_minima": 1.57,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Swansea-Charlton|gols_total|under|3.5",
-  "jogo_id": "E1-2027-01-01-Swansea-Charlton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Swansea",
-  "visitante": "Charlton",
-  "mercado_id": "gols_total|under|3.5",
-  "mercado": "Menos de 3,5 gols",
-  "prob": 0.651,
-  "odd": null,
-  "odd_minima": 1.54,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Swansea-Charlton|res|1x",
-  "jogo_id": "E1-2027-01-01-Swansea-Charlton",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Swansea",
-  "visitante": "Charlton",
+  "mandante": "Norwich",
+  "visitante": "Lincoln",
   "mercado_id": "res|1x",
   "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.685,
+  "prob": 0.579,
   "odd": null,
-  "odd_minima": 1.46,
+  "odd_minima": 1.73,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "E1-2027-01-01-Derby-Blackburn|chutes_fora|under|5.5",
-  "jogo_id": "E1-2027-01-01-Derby-Blackburn",
+  "chave": "E1-2027-01-01-Wrexham-Bolton|gols_1t|under|1.5",
+  "jogo_id": "E1-2027-01-01-Wrexham-Bolton",
   "liga": "E1",
   "liga_nome": "Championship",
   "data": "2027-01-01",
   "hora": "12:00",
-  "mandante": "Derby",
-  "visitante": "Blackburn",
-  "mercado_id": "chutes_fora|under|5.5",
-  "mercado": "Visitante: menos de 5,5 chutes no gol",
-  "prob": 0.68,
+  "mandante": "Wrexham",
+  "visitante": "Bolton",
+  "mercado_id": "gols_1t|under|1.5",
+  "mercado": "Menos de 1,5 gols no 1º tempo",
+  "prob": 0.665,
   "odd": null,
-  "odd_minima": 1.47,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Derby-Blackburn|esc_fora|under|6.5",
-  "jogo_id": "E1-2027-01-01-Derby-Blackburn",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Derby",
-  "visitante": "Blackburn",
-  "mercado_id": "esc_fora|under|6.5",
-  "mercado": "Visitante: menos de 6,5 escanteios",
-  "prob": 0.652,
-  "odd": null,
-  "odd_minima": 1.53,
-  "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Derby-Blackburn|esc_total|under|12.5",
-  "jogo_id": "E1-2027-01-01-Derby-Blackburn",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Derby",
-  "visitante": "Blackburn",
-  "mercado_id": "esc_total|under|12.5",
-  "mercado": "Menos de 12,5 escanteios",
-  "prob": 0.608,
-  "odd": null,
-  "odd_minima": 1.65,
+  "odd_minima": 1.5,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "E1-2027-01-01-Middlesbrough-Preston|card_total|over|2.5",
-  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
+  "chave": "E1-2027-01-01-Wrexham-Bolton|card_total|over|2.5",
+  "jogo_id": "E1-2027-01-01-Wrexham-Bolton",
   "liga": "E1",
   "liga_nome": "Championship",
   "data": "2027-01-01",
   "hora": "12:00",
-  "mandante": "Middlesbrough",
-  "visitante": "Preston",
+  "mandante": "Wrexham",
+  "visitante": "Bolton",
   "mercado_id": "card_total|over|2.5",
   "mercado": "Mais de 2,5 cartões",
-  "prob": 0.662,
+  "prob": 0.593,
   "odd": null,
-  "odd_minima": 1.51,
+  "odd_minima": 1.69,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
  {
-  "chave": "E1-2027-01-01-Middlesbrough-Preston|chutes_fora|over|1.5",
-  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
+  "chave": "E1-2027-01-01-Wrexham-Bolton|card_casa|over|0.5",
+  "jogo_id": "E1-2027-01-01-Wrexham-Bolton",
   "liga": "E1",
   "liga_nome": "Championship",
   "data": "2027-01-01",
   "hora": "12:00",
-  "mandante": "Middlesbrough",
-  "visitante": "Preston",
-  "mercado_id": "chutes_fora|over|1.5",
-  "mercado": "Visitante: mais de 1,5 chutes no gol",
-  "prob": 0.683,
+  "mandante": "Wrexham",
+  "visitante": "Bolton",
+  "mercado_id": "card_casa|over|0.5",
+  "mercado": "Mandante: mais de 0,5 cartões",
+  "prob": 0.699,
   "odd": null,
-  "odd_minima": 1.46,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Middlesbrough-Preston|esc_casa|under|8.5",
-  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Middlesbrough",
-  "visitante": "Preston",
-  "mercado_id": "esc_casa|under|8.5",
-  "mercado": "Mandante: menos de 8,5 escanteios",
-  "prob": 0.652,
-  "odd": null,
-  "odd_minima": 1.53,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Middlesbrough-Preston|esc_total|under|12.5",
-  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Middlesbrough",
-  "visitante": "Preston",
-  "mercado_id": "esc_total|under|12.5",
-  "mercado": "Menos de 12,5 escanteios",
-  "prob": 0.659,
-  "odd": null,
-  "odd_minima": 1.52,
-  "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
-  "resultado": null,
-  "placar": null
- },
- {
-  "chave": "E1-2027-01-01-Middlesbrough-Preston|res|1x",
-  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
-  "liga": "E1",
-  "liga_nome": "Championship",
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "mandante": "Middlesbrough",
-  "visitante": "Preston",
-  "mercado_id": "res|1x",
-  "mercado": "Dupla chance: mandante ou empate",
-  "prob": 0.655,
-  "odd": null,
-  "odd_minima": 1.53,
+  "odd_minima": 1.43,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -4232,7 +3928,7 @@
   "odd": null,
   "odd_minima": 1.73,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -4251,7 +3947,7 @@
   "odd": null,
   "odd_minima": 1.53,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -4270,7 +3966,7 @@
   "odd": null,
   "odd_minima": 1.5,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -4289,7 +3985,7 @@
   "odd": null,
   "odd_minima": 1.45,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -4308,7 +4004,311 @@
   "odd": null,
   "odd_minima": 1.49,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Watford-QPR|card_casa|under|2.5",
+  "jogo_id": "E1-2027-01-01-Watford-QPR",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Watford",
+  "visitante": "QPR",
+  "mercado_id": "card_casa|under|2.5",
+  "mercado": "Mandante: menos de 2,5 cartões",
+  "prob": 0.66,
+  "odd": null,
+  "odd_minima": 1.51,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Watford-QPR|esc_fora|under|6.5",
+  "jogo_id": "E1-2027-01-01-Watford-QPR",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Watford",
+  "visitante": "QPR",
+  "mercado_id": "esc_fora|under|6.5",
+  "mercado": "Visitante: menos de 6,5 escanteios",
+  "prob": 0.621,
+  "odd": null,
+  "odd_minima": 1.61,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Watford-QPR|chutes_total|over|6.5",
+  "jogo_id": "E1-2027-01-01-Watford-QPR",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Watford",
+  "visitante": "QPR",
+  "mercado_id": "chutes_total|over|6.5",
+  "mercado": "Mais de 6,5 chutes no gol",
+  "prob": 0.639,
+  "odd": null,
+  "odd_minima": 1.56,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Watford-QPR|gols_total|over|1.5",
+  "jogo_id": "E1-2027-01-01-Watford-QPR",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Watford",
+  "visitante": "QPR",
+  "mercado_id": "gols_total|over|1.5",
+  "mercado": "Mais de 1,5 gols",
+  "prob": 0.644,
+  "odd": null,
+  "odd_minima": 1.55,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Swansea-Charlton|chutes_casa|under|7.5",
+  "jogo_id": "E1-2027-01-01-Swansea-Charlton",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Swansea",
+  "visitante": "Charlton",
+  "mercado_id": "chutes_casa|under|7.5",
+  "mercado": "Mandante: menos de 7,5 chutes no gol",
+  "prob": 0.682,
+  "odd": null,
+  "odd_minima": 1.47,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Swansea-Charlton|esc_casa|under|7.5",
+  "jogo_id": "E1-2027-01-01-Swansea-Charlton",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Swansea",
+  "visitante": "Charlton",
+  "mercado_id": "esc_casa|under|7.5",
+  "mercado": "Mandante: menos de 7,5 escanteios",
+  "prob": 0.636,
+  "odd": null,
+  "odd_minima": 1.57,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Swansea-Charlton|gols_total|under|3.5",
+  "jogo_id": "E1-2027-01-01-Swansea-Charlton",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Swansea",
+  "visitante": "Charlton",
+  "mercado_id": "gols_total|under|3.5",
+  "mercado": "Menos de 3,5 gols",
+  "prob": 0.651,
+  "odd": null,
+  "odd_minima": 1.54,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Swansea-Charlton|res|1x",
+  "jogo_id": "E1-2027-01-01-Swansea-Charlton",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Swansea",
+  "visitante": "Charlton",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.685,
+  "odd": null,
+  "odd_minima": 1.46,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Derby-Blackburn|chutes_fora|under|5.5",
+  "jogo_id": "E1-2027-01-01-Derby-Blackburn",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Derby",
+  "visitante": "Blackburn",
+  "mercado_id": "chutes_fora|under|5.5",
+  "mercado": "Visitante: menos de 5,5 chutes no gol",
+  "prob": 0.68,
+  "odd": null,
+  "odd_minima": 1.47,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Derby-Blackburn|esc_fora|under|6.5",
+  "jogo_id": "E1-2027-01-01-Derby-Blackburn",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Derby",
+  "visitante": "Blackburn",
+  "mercado_id": "esc_fora|under|6.5",
+  "mercado": "Visitante: menos de 6,5 escanteios",
+  "prob": 0.652,
+  "odd": null,
+  "odd_minima": 1.53,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Derby-Blackburn|esc_total|under|12.5",
+  "jogo_id": "E1-2027-01-01-Derby-Blackburn",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Derby",
+  "visitante": "Blackburn",
+  "mercado_id": "esc_total|under|12.5",
+  "mercado": "Menos de 12,5 escanteios",
+  "prob": 0.608,
+  "odd": null,
+  "odd_minima": 1.65,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Middlesbrough-Preston|card_total|over|2.5",
+  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Middlesbrough",
+  "visitante": "Preston",
+  "mercado_id": "card_total|over|2.5",
+  "mercado": "Mais de 2,5 cartões",
+  "prob": 0.662,
+  "odd": null,
+  "odd_minima": 1.51,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Middlesbrough-Preston|chutes_fora|over|1.5",
+  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Middlesbrough",
+  "visitante": "Preston",
+  "mercado_id": "chutes_fora|over|1.5",
+  "mercado": "Visitante: mais de 1,5 chutes no gol",
+  "prob": 0.683,
+  "odd": null,
+  "odd_minima": 1.46,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Middlesbrough-Preston|esc_casa|under|8.5",
+  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Middlesbrough",
+  "visitante": "Preston",
+  "mercado_id": "esc_casa|under|8.5",
+  "mercado": "Mandante: menos de 8,5 escanteios",
+  "prob": 0.652,
+  "odd": null,
+  "odd_minima": 1.53,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Middlesbrough-Preston|esc_total|under|12.5",
+  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Middlesbrough",
+  "visitante": "Preston",
+  "mercado_id": "esc_total|under|12.5",
+  "mercado": "Menos de 12,5 escanteios",
+  "prob": 0.659,
+  "odd": null,
+  "odd_minima": 1.52,
+  "confianca": "média",
+  "publicado_em": "2026-12-30T21:05-03:00",
+  "resultado": null,
+  "placar": null
+ },
+ {
+  "chave": "E1-2027-01-01-Middlesbrough-Preston|res|1x",
+  "jogo_id": "E1-2027-01-01-Middlesbrough-Preston",
+  "liga": "E1",
+  "liga_nome": "Championship",
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "mandante": "Middlesbrough",
+  "visitante": "Preston",
+  "mercado_id": "res|1x",
+  "mercado": "Dupla chance: mandante ou empate",
+  "prob": 0.655,
+  "odd": null,
+  "odd_minima": 1.53,
+  "confianca": "alta",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -4327,7 +4327,7 @@
   "odd": null,
   "odd_minima": 1.54,
   "confianca": "alta",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -4346,7 +4346,7 @@
   "odd": null,
   "odd_minima": 1.58,
   "confianca": "média",
-  "publicado_em": "2026-12-30T18:22-03:00",
+  "publicado_em": "2026-12-30T21:05-03:00",
   "resultado": null,
   "placar": null
  },
@@ -4367,7 +4367,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 5",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Aston_Villa-Liverpool|chutes_casa|over|3.5",
@@ -4386,7 +4392,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 5",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Aston_Villa-Liverpool|card_casa|under|3.5",
@@ -4405,7 +4417,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 5",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Aston_Villa-Liverpool|esc_casa|over|3.5",
@@ -4424,7 +4442,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 5",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Aston_Villa-Liverpool|esc_total|over|8.5",
@@ -4443,7 +4467,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 5",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Aston_Villa-Liverpool|gols_total|under|3.5",
@@ -4461,8 +4491,15 @@
   "odd_minima": 1.55,
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "2 x 5",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    1
+   ]
+  },
+  "real": "7 gols"
  },
  {
   "chave": "E0-2026-12-30-Ipswich-Chelsea|card_total|under|6.5",
@@ -4481,7 +4518,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 4",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Ipswich-Chelsea|chutes_fora|under|5.5",
@@ -4500,7 +4543,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 4",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Ipswich-Chelsea|card_casa|under|2.5",
@@ -4519,7 +4568,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 4",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Ipswich-Chelsea|esc_fora|under|5.5",
@@ -4538,7 +4593,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 4",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Ipswich-Chelsea|chutes_total|over|7.5",
@@ -4557,7 +4618,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 4",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Ipswich-Chelsea|gols_total|under|3.5",
@@ -4575,8 +4642,15 @@
   "odd_minima": 1.6,
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "0 x 4",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    1
+   ]
+  },
+  "real": "4 gols"
  },
  {
   "chave": "P1-2026-12-30-Estoril-Alverca|chutes_casa|over|3.5",
@@ -4595,7 +4669,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "P1-2026-12-30-Estoril-Alverca|card_fora|over|1.5",
@@ -4614,7 +4694,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "P1-2026-12-30-Estoril-Alverca|esc_casa|under|7.5",
@@ -4633,7 +4719,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "P1-2026-12-30-Estoril-Alverca|chutes_total|under|9.5",
@@ -4652,7 +4744,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T16:56-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "P1-2026-12-30-Estoril-Alverca|gols_total|over|1.5",
@@ -4670,8 +4768,15 @@
   "odd_minima": 1.47,
   "confianca": "alta",
   "publicado_em": "2026-12-30T16:56-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 1",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  },
+  "real": "2 gols"
  },
  {
   "chave": "E0-2026-12-30-Coventry-Brentford|esc_casa|over|3.5",
@@ -4690,7 +4795,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 3",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    2
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Coventry-Brentford|esc_total|over|6.5",
@@ -4709,7 +4820,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 3",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    2
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Coventry-Brentford|chutes_total|over|7.5",
@@ -4728,7 +4845,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 3",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    2
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Crystal_Palace-Bournemouth|chutes_fora|under|6.5",
@@ -4747,7 +4870,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Crystal_Palace-Bournemouth|card_fora|over|1.5",
@@ -4766,7 +4895,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Crystal_Palace-Bournemouth|esc_casa|over|2.5",
@@ -4785,7 +4920,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Crystal_Palace-Bournemouth|esc_total|over|8.5",
@@ -4804,7 +4945,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Crystal_Palace-Bournemouth|chutes_total|under|10.5",
@@ -4823,7 +4970,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Crystal_Palace-Bournemouth|gols_total|under|4.5",
@@ -4841,8 +4994,15 @@
   "odd_minima": 1.56,
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "0 x 2",
+  "estatisticas": {
+   "intervalo": [
+    0,
+    0
+   ]
+  },
+  "real": "2 gols"
  },
  {
   "chave": "E0-2026-12-30-Fulham-Arsenal|chutes_casa|over|2.5",
@@ -4861,7 +5021,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 2",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    2
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Fulham-Arsenal|esc_fora|under|5.5",
@@ -4880,7 +5046,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 2",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    2
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Fulham-Arsenal|chutes_total|over|6.5",
@@ -4899,7 +5071,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "1 x 2",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    2
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Fulham-Arsenal|gols_total|under|3.5",
@@ -4917,8 +5095,15 @@
   "odd_minima": 1.5,
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "1 x 2",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    2
+   ]
+  },
+  "real": "3 gols"
  },
  {
   "chave": "E0-2026-12-30-Man_United-Sunderland|card_total|under|5.5",
@@ -4937,7 +5122,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 0",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Man_United-Sunderland|card_fora|over|1.5",
@@ -4956,7 +5147,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 0",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Man_United-Sunderland|esc_fora|over|2.5",
@@ -4975,7 +5172,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 0",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Man_United-Sunderland|esc_total|under|11.5",
@@ -4994,7 +5197,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 0",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Man_United-Sunderland|chutes_total|under|10.5",
@@ -5013,7 +5222,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 0",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Man_United-Sunderland|gols_total|under|4.5",
@@ -5031,8 +5246,15 @@
   "odd_minima": 1.5,
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "green",
+  "placar": "2 x 0",
+  "estatisticas": {
+   "intervalo": [
+    1,
+    0
+   ]
+  },
+  "real": "2 gols"
  },
  {
   "chave": "E0-2026-12-30-Newcastle-Nott'm_Forest|card_total|under|7.5",
@@ -5051,7 +5273,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 2",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Newcastle-Nott'm_Forest|chutes_casa|over|2.5",
@@ -5070,7 +5298,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 2",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Newcastle-Nott'm_Forest|card_fora|under|3.5",
@@ -5089,7 +5323,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 2",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Newcastle-Nott'm_Forest|esc_fora|over|2.5",
@@ -5108,7 +5348,13 @@
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 2",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Newcastle-Nott'm_Forest|chutes_total|over|6.5",
@@ -5127,7 +5373,13 @@
   "confianca": "alta",
   "publicado_em": "2026-12-30T13:59-03:00",
   "resultado": null,
-  "placar": null
+  "placar": "2 x 2",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    0
+   ]
+  }
  },
  {
   "chave": "E0-2026-12-30-Newcastle-Nott'm_Forest|gols_total|under|3.5",
@@ -5145,8 +5397,15 @@
   "odd_minima": 1.68,
   "confianca": "média",
   "publicado_em": "2026-12-30T13:59-03:00",
-  "resultado": null,
-  "placar": null
+  "resultado": "red",
+  "placar": "2 x 2",
+  "estatisticas": {
+   "intervalo": [
+    2,
+    0
+   ]
+  },
+  "real": "4 gols"
  },
  {
   "chave": "P1-2026-12-29-Benfica-Sp_Lisbon|gols_1t|under|1.5",
