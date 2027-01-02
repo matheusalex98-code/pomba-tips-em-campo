@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T23:43-03:00",
+ "gerado_em": "2027-01-02T05:20-03:00",
  "dados_ate": "2026-12-30",
  "temporada": "2026/27",
  "fonte": "football-data.co.uk",
@@ -1238,3560 +1238,6 @@
   }
  ],
  "jogos": [
-  {
-   "id": "E1-2027-01-01-Millwall-Wolves",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "09:30",
-   "mandante": "Millwall",
-   "visitante": "Wolves",
-   "arbitro": "D England",
-   "odds": {
-    "casa": 3.38,
-    "empate": 3.5,
-    "fora": 2.06,
-    "over25": 1.81,
-    "under25": 1.93
-   },
-   "previsao": {
-    "gols_mandante": 1.4,
-    "gols_visitante": 1.42,
-    "prob": {
-     "casa": 0.371,
-     "empate": 0.252,
-     "fora": 0.377,
-     "over15": 0.772,
-     "over25": 0.536,
-     "over35": 0.313,
-     "btts": 0.571
-    },
-    "gols_1t_esperados": 1.3,
-    "prob_1t": {
-     "over05": 0.727,
-     "over15": 0.373
-    },
-    "escanteios_esperados": 12.1,
-    "escanteios_mandante": 4.9,
-    "escanteios_visitante": 7.2,
-    "prob_escanteios": {
-     "over85": 0.851,
-     "over95": 0.766,
-     "over105": 0.663
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.541,
-     "visitante_over35": 0.928
-    },
-    "cartoes_esperados": 5.4,
-    "cartoes_mandante": 2.9,
-    "cartoes_visitante": 2.5,
-    "prob_cartoes": {
-     "over35": 0.787,
-     "over45": 0.627,
-     "over55": 0.454
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.793,
-     "visitante_over15": 0.702
-    },
-    "chutes_esperados": 8.8,
-    "chutes_mandante": 4.3,
-    "chutes_visitante": 4.5,
-    "prob_chutes": {
-     "over65": 0.776,
-     "over75": 0.654,
-     "over85": 0.52,
-     "over95": 0.389
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.625,
-     "visitante_over35": 0.659
-    }
-   },
-   "mandante_info": {
-    "nome": "Millwall",
-    "posicao": 16,
-    "pontos": 30,
-    "jogos": 24,
-    "forma": "EEEVV",
-    "forma_lado": "DDEEV",
-    "pontos_ultimos5": 9,
-    "momento": 0.55,
-    "jogos_lado": 12,
-    "gols_pro": 1.83,
-    "gols_contra": 1.33,
-    "escanteios_pro": 6.7,
-    "escanteios_contra": 5.8,
-    "cartoes": 2.5,
-    "chutes_no_gol": 5.2,
-    "gols_1t": 1.33,
-    "over25_pct": 67,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 17
-   },
-   "visitante_info": {
-    "nome": "Wolves",
-    "posicao": 3,
-    "pontos": 44,
-    "jogos": 24,
-    "forma": "VEDEE",
-    "forma_lado": "EEVDE",
-    "pontos_ultimos5": 6,
-    "momento": -0.63,
-    "jogos_lado": 12,
-    "gols_pro": 1.25,
-    "gols_contra": 1.17,
-    "escanteios_pro": 6.6,
-    "escanteios_contra": 3.9,
-    "cartoes": 1.9,
-    "chutes_no_gol": 4.5,
-    "gols_1t": 1.25,
-    "over25_pct": 50,
-    "btts_pct": 58,
-    "sem_sofrer_pct": 33
-   },
-   "arbitro_info": {
-    "nome": "D England",
-    "jogos": 1,
-    "cartoes_media": 9.0,
-    "liga_media": 3.9,
-    "usado": false
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "Wolves",
-     "visitante": "Millwall",
-     "placar": "1 x 1",
-     "escanteios": 10,
-     "cartoes": 5
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|under|6.5",
-     "mercado": "Menos de 6,5 cartões",
-     "familia": "cartões",
-     "prob": 0.688,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.45,
-     "odd_minima": 1.45,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.833
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.854,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Millwall em casa e Wolves fora) e em 83% dos últimos jogos da liga",
-      "Cartões esperados: 5,4 no jogo (2,9 do mandante, 2,5 do visitante); média da liga 4,1",
-      "Cartões por jogo: Millwall em casa 2,5, Wolves fora 1,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
-      "Árbitro D England com poucos jogos no histórico: perfil não entrou na conta",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "card_casa|under|3.5",
-     "mercado": "Mandante: menos de 3,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.666,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.847
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.861,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Millwall em casa e Wolves fora) e em 85% dos últimos jogos da liga",
-      "Cartões esperados: 5,4 no jogo (2,9 do mandante, 2,5 do visitante); média da liga 4,1",
-      "Cartões por jogo: Millwall em casa 2,5, Wolves fora 1,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Árbitro D England com poucos jogos no histórico: perfil não entrou na conta",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|under|13.5",
-     "mercado": "Menos de 13,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.657,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.52,
-     "odd_minima": 1.52,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.8
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.792,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Millwall em casa e Wolves fora) e em 80% dos últimos jogos da liga",
-      "Escanteios esperados: 12,1 no jogo (4,9 do mandante, 7,2 do visitante); média da liga 10,5",
-      "Millwall em casa: 6,7 a favor e 5,8 contra",
-      "Wolves fora: 6,6 a favor e 3,9 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.642,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.56,
-     "odd_minima": 1.56,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.66,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Millwall em casa e Wolves fora) e em 68% dos últimos jogos da liga",
-      "Gols esperados: 1,4 x 1,4",
-      "Millwall em casa: 1,8 gols pró e 1,3 contra por jogo",
-      "Wolves fora: 1,2 gols pró e 1,2 contra por jogo",
-      "Mais de 2,5 gols em 67% dos jogos do mandante em casa e 50% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,56 ou maior",
-      "Millwall teve mais de 2,5 gols em 67% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Birmingham-Portsmouth",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Birmingham",
-   "visitante": "Portsmouth",
-   "arbitro": "E Bell",
-   "odds": {
-    "casa": 1.75,
-    "empate": 3.62,
-    "fora": 4.51,
-    "over25": 1.96,
-    "under25": 1.78
-   },
-   "previsao": {
-    "gols_mandante": 1.47,
-    "gols_visitante": 1.23,
-    "prob": {
-     "casa": 0.426,
-     "empate": 0.256,
-     "fora": 0.318,
-     "over15": 0.751,
-     "over25": 0.506,
-     "over35": 0.285,
-     "btts": 0.545
-    },
-    "gols_1t_esperados": 1.24,
-    "prob_1t": {
-     "over05": 0.711,
-     "over15": 0.353
-    },
-    "escanteios_esperados": 8.4,
-    "escanteios_mandante": 4.8,
-    "escanteios_visitante": 3.6,
-    "prob_escanteios": {
-     "over85": 0.463,
-     "over95": 0.334,
-     "over105": 0.225
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.521,
-     "visitante_over35": 0.487
-    },
-    "cartoes_esperados": 4.1,
-    "cartoes_mandante": 2.4,
-    "cartoes_visitante": 1.7,
-    "prob_cartoes": {
-     "over35": 0.589,
-     "over45": 0.394,
-     "over55": 0.234
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.692,
-     "visitante_over15": 0.511
-    },
-    "chutes_esperados": 7.1,
-    "chutes_mandante": 3.9,
-    "chutes_visitante": 3.1,
-    "prob_chutes": {
-     "over65": 0.56,
-     "over75": 0.411,
-     "over85": 0.279,
-     "over95": 0.176
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.551,
-     "visitante_over35": 0.385
-    }
-   },
-   "mandante_info": {
-    "nome": "Birmingham",
-    "posicao": 5,
-    "pontos": 39,
-    "jogos": 24,
-    "forma": "EVDVD",
-    "forma_lado": "VDEDD",
-    "pontos_ultimos5": 7,
-    "momento": -0.23,
-    "jogos_lado": 12,
-    "gols_pro": 2.25,
-    "gols_contra": 1.75,
-    "escanteios_pro": 5.3,
-    "escanteios_contra": 3.4,
-    "cartoes": 1.8,
-    "chutes_no_gol": 5.1,
-    "gols_1t": 2.0,
-    "over25_pct": 83,
-    "btts_pct": 67,
-    "sem_sofrer_pct": 25
-   },
-   "visitante_info": {
-    "nome": "Portsmouth",
-    "posicao": 17,
-    "pontos": 30,
-    "jogos": 24,
-    "forma": "VDDED",
-    "forma_lado": "EDVDD",
-    "pontos_ultimos5": 4,
-    "momento": -0.45,
-    "jogos_lado": 12,
-    "gols_pro": 0.83,
-    "gols_contra": 1.0,
-    "escanteios_pro": 4.5,
-    "escanteios_contra": 4.8,
-    "cartoes": 1.8,
-    "chutes_no_gol": 2.5,
-    "gols_1t": 0.83,
-    "over25_pct": 25,
-    "btts_pct": 42,
-    "sem_sofrer_pct": 33
-   },
-   "arbitro_info": {
-    "nome": "E Bell",
-    "jogos": 25,
-    "cartoes_media": 4.6,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "Portsmouth",
-     "visitante": "Birmingham",
-     "placar": "0 x 1",
-     "escanteios": 7,
-     "cartoes": 3
-    },
-    {
-     "data": "2026-05-02",
-     "mandante": "Portsmouth",
-     "visitante": "Birmingham",
-     "placar": "1 x 1",
-     "escanteios": 12,
-     "cartoes": 4
-    },
-    {
-     "data": "2025-11-01",
-     "mandante": "Birmingham",
-     "visitante": "Portsmouth",
-     "placar": "4 x 0",
-     "escanteios": 14,
-     "cartoes": 3
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_casa|under|2.5",
-     "mercado": "Mandante: menos de 2,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.575,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.74,
-     "odd_minima": 1.74,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.707
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.715,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Birmingham em casa e Portsmouth fora) e em 71% dos últimos jogos da liga",
-      "Cartões esperados: 4,1 no jogo (2,4 do mandante, 1,7 do visitante); média da liga 4,1",
-      "Árbitro E Bell: 4,6 cartões por jogo em 25 jogos (liga 3,9)",
-      "Cartões por jogo: Birmingham em casa 1,8, Portsmouth fora 1,8"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,74 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_casa|over|3.5",
-     "mercado": "Mandante: mais de 3,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.69,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.45,
-     "odd_minima": 1.45,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.753
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.736,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Birmingham em casa e Portsmouth fora) e em 75% dos últimos jogos da liga",
-      "Escanteios esperados: 8,4 no jogo (4,8 do mandante, 3,6 do visitante); média da liga 10,5",
-      "Birmingham em casa: 5,3 a favor e 3,4 contra",
-      "Portsmouth fora: 4,5 a favor e 4,8 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|over|7.5",
-     "mercado": "Mais de 7,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.588,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.7,
-     "odd_minima": 1.7,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.793
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.799,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Birmingham em casa e Portsmouth fora) e em 79% dos últimos jogos da liga",
-      "Escanteios esperados: 8,4 no jogo (4,8 do mandante, 3,6 do visitante); média da liga 10,5",
-      "Birmingham em casa: 5,3 a favor e 3,4 contra",
-      "Portsmouth fora: 4,5 a favor e 4,8 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,70 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.668,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.66,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Birmingham em casa e Portsmouth fora) e em 68% dos últimos jogos da liga",
-      "Gols esperados: 1,5 x 1,2",
-      "Birmingham em casa: 2,2 gols pró e 1,8 contra por jogo",
-      "Portsmouth fora: 0,8 gols pró e 1,0 contra por jogo",
-      "Mais de 2,5 gols em 83% dos jogos do mandante em casa e 25% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Birmingham teve mais de 2,5 gols em 83% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Bristol_City-West_Ham",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Bristol City",
-   "visitante": "West Ham",
-   "arbitro": "E Duckworth",
-   "odds": {
-    "casa": 4.94,
-    "empate": 3.92,
-    "fora": 1.64,
-    "over25": 1.77,
-    "under25": 1.97
-   },
-   "previsao": {
-    "gols_mandante": 0.84,
-    "gols_visitante": 2.37,
-    "prob": {
-     "casa": 0.115,
-     "empate": 0.171,
-     "fora": 0.714,
-     "over15": 0.83,
-     "over25": 0.622,
-     "over35": 0.399,
-     "btts": 0.515
-    },
-    "gols_1t_esperados": 1.48,
-    "prob_1t": {
-     "over05": 0.772,
-     "over15": 0.435
-    },
-    "escanteios_esperados": 11.2,
-    "escanteios_mandante": 4.4,
-    "escanteios_visitante": 6.8,
-    "prob_escanteios": {
-     "over85": 0.784,
-     "over95": 0.679,
-     "over105": 0.562
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.455,
-     "visitante_over35": 0.905
-    },
-    "cartoes_esperados": 4.5,
-    "cartoes_mandante": 1.8,
-    "cartoes_visitante": 2.7,
-    "prob_cartoes": {
-     "over35": 0.656,
-     "over45": 0.466,
-     "over55": 0.295
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.533,
-     "visitante_over15": 0.752
-    },
-    "chutes_esperados": 8.6,
-    "chutes_mandante": 2.9,
-    "chutes_visitante": 5.6,
-    "prob_chutes": {
-     "over65": 0.749,
-     "over75": 0.621,
-     "over85": 0.484,
-     "over95": 0.354
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.337,
-     "visitante_over35": 0.812
-    }
-   },
-   "mandante_info": {
-    "nome": "Bristol City",
-    "posicao": 23,
-    "pontos": 20,
-    "jogos": 24,
-    "forma": "DDDED",
-    "forma_lado": "DEDDD",
-    "pontos_ultimos5": 1,
-    "momento": -0.63,
-    "jogos_lado": 12,
-    "gols_pro": 0.67,
-    "gols_contra": 2.08,
-    "escanteios_pro": 5.3,
-    "escanteios_contra": 5.8,
-    "cartoes": 2.2,
-    "chutes_no_gol": 3.6,
-    "gols_1t": 1.08,
-    "over25_pct": 50,
-    "btts_pct": 42,
-    "sem_sofrer_pct": 8
-   },
-   "visitante_info": {
-    "nome": "West Ham",
-    "posicao": 7,
-    "pontos": 38,
-    "jogos": 24,
-    "forma": "DVVEV",
-    "forma_lado": "DDEVV",
-    "pontos_ultimos5": 10,
-    "momento": 0.42,
-    "jogos_lado": 12,
-    "gols_pro": 2.08,
-    "gols_contra": 1.17,
-    "escanteios_pro": 6.2,
-    "escanteios_contra": 4.3,
-    "cartoes": 2.7,
-    "chutes_no_gol": 5.8,
-    "gols_1t": 1.42,
-    "over25_pct": 58,
-    "btts_pct": 58,
-    "sem_sofrer_pct": 33
-   },
-   "arbitro_info": {
-    "nome": "E Duckworth",
-    "jogos": 15,
-    "cartoes_media": 4.5,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "West Ham",
-     "visitante": "Bristol City",
-     "placar": "2 x 0",
-     "escanteios": 8,
-     "cartoes": 1
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|under|5.5",
-     "mercado": "Menos de 5,5 cartões",
-     "familia": "cartões",
-     "prob": 0.691,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.45,
-     "odd_minima": 1.45,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 14,
-      "times_n": 16,
-      "times": 0.875,
-      "liga": 0.76
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.771,
-     "motivos": [
-      "Bateu em 14 dos 16 últimos jogos (Bristol City em casa e West Ham fora) e em 76% dos últimos jogos da liga",
-      "Cartões esperados: 4,5 no jogo (1,8 do mandante, 2,7 do visitante); média da liga 4,1",
-      "Árbitro E Duckworth: 4,5 cartões por jogo em 15 jogos (liga 3,9)",
-      "Cartões por jogo: Bristol City em casa 2,2, West Ham fora 2,7"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|7.5",
-     "mercado": "Visitante: menos de 7,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.623,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.61,
-     "odd_minima": 1.61,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.86
-     },
-     "confianca": "alta",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.858,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Bristol City em casa e West Ham fora) e em 86% dos últimos jogos da liga",
-      "Escanteios esperados: 11,2 no jogo (4,4 do mandante, 6,8 do visitante); média da liga 10,5",
-      "Bristol City em casa: 5,3 a favor e 5,8 contra",
-      "West Ham fora: 6,2 a favor e 4,3 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,61 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|under|12.5",
-     "mercado": "Menos de 12,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.654,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.53,
-     "odd_minima": 1.53,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.713
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.719,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Bristol City em casa e West Ham fora) e em 71% dos últimos jogos da liga",
-      "Escanteios esperados: 11,2 no jogo (4,4 do mandante, 6,8 do visitante); média da liga 10,5",
-      "Bristol City em casa: 5,3 a favor e 5,8 contra",
-      "West Ham fora: 6,2 a favor e 4,3 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.561,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.78,
-     "odd_minima": 1.78,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.66,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Bristol City em casa e West Ham fora) e em 68% dos últimos jogos da liga",
-      "Gols esperados: 0,8 x 2,4",
-      "Bristol City em casa: 0,7 gols pró e 2,1 contra por jogo",
-      "West Ham fora: 2,1 gols pró e 1,2 contra por jogo",
-      "Mais de 2,5 gols em 50% dos jogos do mandante em casa e 58% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,78 ou maior",
-      "West Ham teve mais de 2,5 gols em 58% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Derby-Blackburn",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Derby",
-   "visitante": "Blackburn",
-   "arbitro": "T Reeves",
-   "odds": {
-    "casa": 2.31,
-    "empate": 3.4,
-    "fora": 2.93,
-    "over25": 1.85,
-    "under25": 1.88
-   },
-   "previsao": {
-    "gols_mandante": 1.52,
-    "gols_visitante": 1.31,
-    "prob": {
-     "casa": 0.42,
-     "empate": 0.25,
-     "fora": 0.33,
-     "over15": 0.774,
-     "over25": 0.538,
-     "over35": 0.315,
-     "btts": 0.571
-    },
-    "gols_1t_esperados": 1.3,
-    "prob_1t": {
-     "over05": 0.728,
-     "over15": 0.374
-    },
-    "escanteios_esperados": 11.3,
-    "escanteios_mandante": 5.9,
-    "escanteios_visitante": 5.4,
-    "prob_escanteios": {
-     "over85": 0.791,
-     "over95": 0.688,
-     "over105": 0.572
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.697,
-     "visitante_over35": 0.787
-    },
-    "cartoes_esperados": 4.3,
-    "cartoes_mandante": 1.8,
-    "cartoes_visitante": 2.4,
-    "prob_cartoes": {
-     "over35": 0.621,
-     "over45": 0.427,
-     "over55": 0.261
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.551,
-     "visitante_over15": 0.7
-    },
-    "chutes_esperados": 8.4,
-    "chutes_mandante": 4.1,
-    "chutes_visitante": 4.3,
-    "prob_chutes": {
-     "over65": 0.736,
-     "over75": 0.605,
-     "over85": 0.467,
-     "over95": 0.338
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.593,
-     "visitante_over35": 0.622
-    }
-   },
-   "mandante_info": {
-    "nome": "Derby",
-    "posicao": 21,
-    "pontos": 21,
-    "jogos": 24,
-    "forma": "VVEEE",
-    "forma_lado": "VEVEE",
-    "pontos_ultimos5": 9,
-    "momento": 0.93,
-    "jogos_lado": 12,
-    "gols_pro": 1.08,
-    "gols_contra": 1.5,
-    "escanteios_pro": 5.8,
-    "escanteios_contra": 5.5,
-    "cartoes": 1.7,
-    "chutes_no_gol": 3.7,
-    "gols_1t": 1.33,
-    "over25_pct": 58,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 17
-   },
-   "visitante_info": {
-    "nome": "Blackburn",
-    "posicao": 14,
-    "pontos": 32,
-    "jogos": 24,
-    "forma": "EDDDV",
-    "forma_lado": "EVDDV",
-    "pontos_ultimos5": 4,
-    "momento": -0.53,
-    "jogos_lado": 12,
-    "gols_pro": 1.25,
-    "gols_contra": 1.75,
-    "escanteios_pro": 4.8,
-    "escanteios_contra": 5.8,
-    "cartoes": 2.6,
-    "chutes_no_gol": 3.2,
-    "gols_1t": 1.67,
-    "over25_pct": 67,
-    "btts_pct": 58,
-    "sem_sofrer_pct": 33
-   },
-   "arbitro_info": {
-    "nome": "T Reeves",
-    "jogos": 17,
-    "cartoes_media": 4.1,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "Blackburn",
-     "visitante": "Derby",
-     "placar": "0 x 1",
-     "escanteios": 8,
-     "cartoes": 1
-    },
-    {
-     "data": "2026-02-28",
-     "mandante": "Derby",
-     "visitante": "Blackburn",
-     "placar": "3 x 1",
-     "escanteios": 5,
-     "cartoes": 7
-    },
-    {
-     "data": "2025-11-08",
-     "mandante": "Blackburn",
-     "visitante": "Derby",
-     "placar": "1 x 2",
-     "escanteios": 16,
-     "cartoes": 4
-    },
-    {
-     "data": "2025-03-08",
-     "mandante": "Derby",
-     "visitante": "Blackburn",
-     "placar": "2 x 1",
-     "escanteios": 6,
-     "cartoes": 6
-    },
-    {
-     "data": "2024-08-09",
-     "mandante": "Blackburn",
-     "visitante": "Derby",
-     "placar": "4 x 2",
-     "escanteios": 10,
-     "cartoes": 4
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_fora|under|2.5",
-     "mercado": "Visitante: menos de 2,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.565,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.77,
-     "odd_minima": 1.77,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.667
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.663,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Derby em casa e Blackburn fora) e em 67% dos últimos jogos da liga",
-      "Cartões esperados: 4,3 no jogo (1,8 do mandante, 2,4 do visitante); média da liga 4,1",
-      "Árbitro T Reeves: 4,1 cartões por jogo em 17 jogos (liga 3,9)",
-      "Cartões por jogo: Derby em casa 1,7, Blackburn fora 2,6"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,77 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|6.5",
-     "mercado": "Visitante: menos de 6,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.688,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.45,
-     "odd_minima": 1.45,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.793
-     },
-     "confianca": "alta",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.785,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Derby em casa e Blackburn fora) e em 79% dos últimos jogos da liga",
-      "Escanteios esperados: 11,3 no jogo (5,9 do mandante, 5,4 do visitante); média da liga 10,5",
-      "Derby em casa: 5,8 a favor e 5,5 contra",
-      "Blackburn fora: 4,8 a favor e 5,8 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|under|12.5",
-     "mercado": "Menos de 12,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.645,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.55,
-     "odd_minima": 1.55,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.713
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.719,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Derby em casa e Blackburn fora) e em 71% dos últimos jogos da liga",
-      "Escanteios esperados: 11,3 no jogo (5,9 do mandante, 5,4 do visitante); média da liga 10,5",
-      "Derby em casa: 5,8 a favor e 5,5 contra",
-      "Blackburn fora: 4,8 a favor e 5,8 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,55 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Derby em alta: rendimento recente bem acima da média da temporada"
-   ],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Middlesbrough-Preston",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Middlesbrough",
-   "visitante": "Preston",
-   "arbitro": "O Langford",
-   "odds": {
-    "casa": 1.29,
-    "empate": 5.7,
-    "fora": 8.92,
-    "over25": 1.47,
-    "under25": 2.56
-   },
-   "previsao": {
-    "gols_mandante": 2.01,
-    "gols_visitante": 1.13,
-    "prob": {
-     "casa": 0.577,
-     "empate": 0.213,
-     "fora": 0.209,
-     "over15": 0.822,
-     "over25": 0.609,
-     "over35": 0.386,
-     "btts": 0.588
-    },
-    "gols_1t_esperados": 1.45,
-    "prob_1t": {
-     "over05": 0.766,
-     "over15": 0.425
-    },
-    "escanteios_esperados": 11.4,
-    "escanteios_mandante": 7.5,
-    "escanteios_visitante": 3.9,
-    "prob_escanteios": {
-     "over85": 0.801,
-     "over95": 0.7,
-     "over105": 0.586
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.866,
-     "visitante_over35": 0.551
-    },
-    "cartoes_esperados": 3.2,
-    "cartoes_mandante": 1.3,
-    "cartoes_visitante": 1.9,
-    "prob_cartoes": {
-     "over35": 0.39,
-     "over45": 0.214,
-     "over55": 0.102
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.367,
-     "visitante_over15": 0.563
-    },
-    "chutes_esperados": 8.9,
-    "chutes_mandante": 6.2,
-    "chutes_visitante": 2.7,
-    "prob_chutes": {
-     "over65": 0.786,
-     "over75": 0.667,
-     "over85": 0.535,
-     "over95": 0.403
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.865,
-     "visitante_over35": 0.294
-    }
-   },
-   "mandante_info": {
-    "nome": "Middlesbrough",
-    "posicao": 1,
-    "pontos": 48,
-    "jogos": 24,
-    "forma": "VVVDV",
-    "forma_lado": "VVEVV",
-    "pontos_ultimos5": 12,
-    "momento": 0.4,
-    "jogos_lado": 12,
-    "gols_pro": 2.17,
-    "gols_contra": 1.08,
-    "escanteios_pro": 6.4,
-    "escanteios_contra": 4.0,
-    "cartoes": 1.4,
-    "chutes_no_gol": 6.2,
-    "gols_1t": 1.42,
-    "over25_pct": 67,
-    "btts_pct": 67,
-    "sem_sofrer_pct": 33
-   },
-   "visitante_info": {
-    "nome": "Preston",
-    "posicao": 24,
-    "pontos": 19,
-    "jogos": 24,
-    "forma": "DDEEV",
-    "forma_lado": "EVEEV",
-    "pontos_ultimos5": 5,
-    "momento": 0.21,
-    "jogos_lado": 12,
-    "gols_pro": 1.5,
-    "gols_contra": 1.67,
-    "escanteios_pro": 4.3,
-    "escanteios_contra": 7.2,
-    "cartoes": 2.7,
-    "chutes_no_gol": 3.2,
-    "gols_1t": 1.75,
-    "over25_pct": 58,
-    "btts_pct": 58,
-    "sem_sofrer_pct": 17
-   },
-   "arbitro_info": {
-    "nome": "O Langford",
-    "jogos": 62,
-    "cartoes_media": 3.6,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "Preston",
-     "visitante": "Middlesbrough",
-     "placar": "1 x 3",
-     "escanteios": 14,
-     "cartoes": 2
-    },
-    {
-     "data": "2026-01-24",
-     "mandante": "Middlesbrough",
-     "visitante": "Preston",
-     "placar": "4 x 0",
-     "escanteios": 11,
-     "cartoes": 3
-    },
-    {
-     "data": "2025-09-13",
-     "mandante": "Preston",
-     "visitante": "Middlesbrough",
-     "placar": "2 x 2",
-     "escanteios": 7,
-     "cartoes": 4
-    },
-    {
-     "data": "2025-01-25",
-     "mandante": "Preston",
-     "visitante": "Middlesbrough",
-     "placar": "2 x 1",
-     "escanteios": 10,
-     "cartoes": 4
-    },
-    {
-     "data": "2024-09-14",
-     "mandante": "Middlesbrough",
-     "visitante": "Preston",
-     "placar": "1 x 1",
-     "escanteios": 11,
-     "cartoes": 5
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|over|2.5",
-     "mercado": "Mais de 2,5 cartões",
-     "familia": "cartões",
-     "prob": 0.601,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.66,
-     "odd_minima": 1.66,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 14,
-      "times_n": 16,
-      "times": 0.875,
-      "liga": 0.733
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.75,
-     "motivos": [
-      "Bateu em 14 dos 16 últimos jogos (Middlesbrough em casa e Preston fora) e em 73% dos últimos jogos da liga",
-      "Cartões esperados: 3,2 no jogo (1,3 do mandante, 1,9 do visitante); média da liga 4,1",
-      "Árbitro O Langford: 3,6 cartões por jogo em 62 jogos (liga 3,9)",
-      "Cartões por jogo: Middlesbrough em casa 1,4, Preston fora 2,7"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,66 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_casa|under|6.5",
-     "mercado": "Mandante: menos de 6,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.567,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.76,
-     "odd_minima": 1.76,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.807
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.795,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Middlesbrough em casa e Preston fora) e em 81% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,9 no jogo (6,2 do mandante, 2,7 do visitante)",
-      "Chutes no gol por jogo: Middlesbrough em casa 6,2, Preston fora 3,2"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,76 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_casa|under|8.5",
-     "mercado": "Mandante: menos de 8,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.654,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.53,
-     "odd_minima": 1.53,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.84
-     },
-     "confianca": "alta",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.837,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Middlesbrough em casa e Preston fora) e em 84% dos últimos jogos da liga",
-      "Escanteios esperados: 11,4 no jogo (7,5 do mandante, 3,9 do visitante); média da liga 10,5",
-      "Middlesbrough em casa: 6,4 a favor e 4,0 contra",
-      "Preston fora: 4,3 a favor e 7,2 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,53 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|under|12.5",
-     "mercado": "Menos de 12,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.632,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.58,
-     "odd_minima": 1.58,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.713
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.719,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Middlesbrough em casa e Preston fora) e em 71% dos últimos jogos da liga",
-      "Escanteios esperados: 11,4 no jogo (7,5 do mandante, 3,9 do visitante); média da liga 10,5",
-      "Middlesbrough em casa: 6,4 a favor e 4,0 contra",
-      "Preston fora: 4,3 a favor e 7,2 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,58 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Norwich-Lincoln",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Norwich",
-   "visitante": "Lincoln",
-   "arbitro": "A Backhouse",
-   "odds": {
-    "casa": 1.62,
-    "empate": 4.06,
-    "fora": 4.89,
-    "over25": 1.7,
-    "under25": 2.08
-   },
-   "previsao": {
-    "gols_mandante": 1.58,
-    "gols_visitante": 1.06,
-    "prob": {
-     "casa": 0.495,
-     "empate": 0.251,
-     "fora": 0.254,
-     "over15": 0.74,
-     "over25": 0.492,
-     "over35": 0.273,
-     "btts": 0.519
-    },
-    "gols_1t_esperados": 1.22,
-    "prob_1t": {
-     "over05": 0.704,
-     "over15": 0.343
-    },
-    "escanteios_esperados": 10.5,
-    "escanteios_mandante": 6.9,
-    "escanteios_visitante": 3.6,
-    "prob_escanteios": {
-     "over85": 0.722,
-     "over95": 0.605,
-     "over105": 0.481
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.82,
-     "visitante_over35": 0.483
-    },
-    "cartoes_esperados": 5.5,
-    "cartoes_mandante": 3.3,
-    "cartoes_visitante": 2.2,
-    "prob_cartoes": {
-     "over35": 0.797,
-     "over45": 0.641,
-     "over55": 0.47
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.846,
-     "visitante_over15": 0.635
-    },
-    "chutes_esperados": 7.5,
-    "chutes_mandante": 4.8,
-    "chutes_visitante": 2.7,
-    "prob_chutes": {
-     "over65": 0.622,
-     "over75": 0.475,
-     "over85": 0.338,
-     "over95": 0.224
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.705,
-     "visitante_over35": 0.287
-    }
-   },
-   "mandante_info": {
-    "nome": "Norwich",
-    "posicao": 9,
-    "pontos": 36,
-    "jogos": 24,
-    "forma": "EEVEV",
-    "forma_lado": "VEEVV",
-    "pontos_ultimos5": 9,
-    "momento": 0.3,
-    "jogos_lado": 12,
-    "gols_pro": 1.75,
-    "gols_contra": 1.33,
-    "escanteios_pro": 5.2,
-    "escanteios_contra": 3.8,
-    "cartoes": 2.3,
-    "chutes_no_gol": 4.4,
-    "gols_1t": 1.33,
-    "over25_pct": 58,
-    "btts_pct": 75,
-    "sem_sofrer_pct": 8
-   },
-   "visitante_info": {
-    "nome": "Lincoln",
-    "posicao": 20,
-    "pontos": 22,
-    "jogos": 24,
-    "forma": "VEEED",
-    "forma_lado": "DDDED",
-    "pontos_ultimos5": 6,
-    "momento": 0.28,
-    "jogos_lado": 12,
-    "gols_pro": 0.83,
-    "gols_contra": 1.58,
-    "escanteios_pro": 4.0,
-    "escanteios_contra": 8.1,
-    "cartoes": 2.3,
-    "chutes_no_gol": 2.6,
-    "gols_1t": 0.92,
-    "over25_pct": 50,
-    "btts_pct": 42,
-    "sem_sofrer_pct": 25
-   },
-   "arbitro_info": {
-    "nome": "A Backhouse",
-    "jogos": 53,
-    "cartoes_media": 4.1,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-13",
-     "mandante": "Lincoln",
-     "visitante": "Norwich",
-     "placar": "2 x 2",
-     "escanteios": 5,
-     "cartoes": 2
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "chutes_casa|under|5.5",
-     "mercado": "Mandante: menos de 5,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.642,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.56,
-     "odd_minima": 1.56,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.687
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.674,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Norwich em casa e Lincoln fora) e em 69% dos últimos jogos da liga",
-      "Chutes no gol esperados: 7,5 no jogo (4,8 do mandante, 2,7 do visitante)",
-      "Chutes no gol por jogo: Norwich em casa 4,4, Lincoln fora 2,6"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,56 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "card_fora|under|2.5",
-     "mercado": "Visitante: menos de 2,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.641,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.56,
-     "odd_minima": 1.56,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.667
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.663,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Norwich em casa e Lincoln fora) e em 67% dos últimos jogos da liga",
-      "Cartões esperados: 5,5 no jogo (3,3 do mandante, 2,2 do visitante); média da liga 4,1",
-      "Árbitro A Backhouse: 4,1 cartões por jogo em 53 jogos (liga 3,9)",
-      "Cartões por jogo: Norwich em casa 2,3, Lincoln fora 2,3"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,56 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_casa|under|7.5",
-     "mercado": "Mandante: menos de 7,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.598,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.67,
-     "odd_minima": 1.67,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.733
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.747,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Norwich em casa e Lincoln fora) e em 73% dos últimos jogos da liga",
-      "Escanteios esperados: 10,5 no jogo (6,9 do mandante, 3,6 do visitante); média da liga 10,5",
-      "Norwich em casa: 5,2 a favor e 3,8 contra",
-      "Lincoln fora: 4,0 a favor e 8,1 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,67 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|over|6.5",
-     "mercado": "Mais de 6,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.617,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.62,
-     "odd_minima": 1.62,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.727
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.74,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Norwich em casa e Lincoln fora) e em 73% dos últimos jogos da liga",
-      "Chutes no gol esperados: 7,5 no jogo (4,8 do mandante, 2,7 do visitante)",
-      "Chutes no gol por jogo: Norwich em casa 4,4, Lincoln fora 2,6"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.68,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.47,
-     "odd_minima": 1.47,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.66,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Norwich em casa e Lincoln fora) e em 68% dos últimos jogos da liga",
-      "Gols esperados: 1,6 x 1,1",
-      "Norwich em casa: 1,8 gols pró e 1,3 contra por jogo",
-      "Lincoln fora: 0,8 gols pró e 1,6 contra por jogo",
-      "Mais de 2,5 gols em 58% dos jogos do mandante em casa e 50% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
-      "Norwich teve mais de 2,5 gols em 58% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Southampton-Cardiff",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Southampton",
-   "visitante": "Cardiff",
-   "arbitro": "W Finnie",
-   "odds": {
-    "casa": 1.94,
-    "empate": 4.04,
-    "fora": 3.27,
-    "over25": 1.3,
-    "under25": 3.37
-   },
-   "previsao": {
-    "gols_mandante": 2.45,
-    "gols_visitante": 1.2,
-    "prob": {
-     "casa": 0.65,
-     "empate": 0.18,
-     "fora": 0.17,
-     "over15": 0.879,
-     "over25": 0.706,
-     "over35": 0.496,
-     "btts": 0.638
-    },
-    "gols_1t_esperados": 1.68,
-    "prob_1t": {
-     "over05": 0.814,
-     "over15": 0.501
-    },
-    "escanteios_esperados": 11.5,
-    "escanteios_mandante": 6.5,
-    "escanteios_visitante": 5.1,
-    "prob_escanteios": {
-     "over85": 0.812,
-     "over95": 0.715,
-     "over105": 0.602
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.771,
-     "visitante_over35": 0.746
-    },
-    "cartoes_esperados": 4.5,
-    "cartoes_mandante": 1.9,
-    "cartoes_visitante": 2.6,
-    "prob_cartoes": {
-     "over35": 0.66,
-     "over45": 0.471,
-     "over55": 0.3
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.57,
-     "visitante_over15": 0.733
-    },
-    "chutes_esperados": 11.0,
-    "chutes_mandante": 6.1,
-    "chutes_visitante": 4.9,
-    "prob_chutes": {
-     "over65": 0.922,
-     "over75": 0.857,
-     "over85": 0.768,
-     "over95": 0.66
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.858,
-     "visitante_over35": 0.72
-    }
-   },
-   "mandante_info": {
-    "nome": "Southampton",
-    "posicao": 6,
-    "pontos": 39,
-    "jogos": 24,
-    "forma": "EDVDD",
-    "forma_lado": "VVEVD",
-    "pontos_ultimos5": 4,
-    "momento": -0.82,
-    "jogos_lado": 12,
-    "gols_pro": 2.33,
-    "gols_contra": 0.92,
-    "escanteios_pro": 6.1,
-    "escanteios_contra": 4.2,
-    "cartoes": 1.8,
-    "chutes_no_gol": 4.9,
-    "gols_1t": 1.0,
-    "over25_pct": 58,
-    "btts_pct": 58,
-    "sem_sofrer_pct": 33
-   },
-   "visitante_info": {
-    "nome": "Cardiff",
-    "posicao": 15,
-    "pontos": 31,
-    "jogos": 24,
-    "forma": "EVVDV",
-    "forma_lado": "DDEVV",
-    "pontos_ultimos5": 10,
-    "momento": 0.71,
-    "jogos_lado": 12,
-    "gols_pro": 1.33,
-    "gols_contra": 2.0,
-    "escanteios_pro": 5.8,
-    "escanteios_contra": 6.3,
-    "cartoes": 1.8,
-    "chutes_no_gol": 5.0,
-    "gols_1t": 1.5,
-    "over25_pct": 75,
-    "btts_pct": 67,
-    "sem_sofrer_pct": 0
-   },
-   "arbitro_info": {
-    "nome": "W Finnie",
-    "jogos": 29,
-    "cartoes_media": 4.0,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "Cardiff",
-     "visitante": "Southampton",
-     "placar": "4 x 1",
-     "escanteios": 19,
-     "cartoes": 5
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|under|5.5",
-     "mercado": "Menos de 5,5 cartões",
-     "familia": "cartões",
-     "prob": 0.686,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.46,
-     "odd_minima": 1.46,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.76
-     },
-     "confianca": "média",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.771,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Southampton em casa e Cardiff fora) e em 76% dos últimos jogos da liga",
-      "Cartões esperados: 4,5 no jogo (1,9 do mandante, 2,6 do visitante); média da liga 4,1",
-      "Árbitro W Finnie: 4,0 cartões por jogo em 29 jogos (liga 3,9)",
-      "Cartões por jogo: Southampton em casa 1,8, Cardiff fora 1,8"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|5.5",
-     "mercado": "Visitante: menos de 5,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.59,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.7,
-     "odd_minima": 1.7,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.667
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.67,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Southampton em casa e Cardiff fora) e em 67% dos últimos jogos da liga",
-      "Escanteios esperados: 11,5 no jogo (6,5 do mandante, 5,1 do visitante); média da liga 10,5",
-      "Southampton em casa: 6,1 a favor e 4,2 contra",
-      "Cardiff fora: 5,8 a favor e 6,3 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,70 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|under|11.5",
-     "mercado": "Menos de 11,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.574,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.74,
-     "odd_minima": 1.74,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.847
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.84,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Southampton em casa e Cardiff fora) e em 85% dos últimos jogos da liga",
-      "Chutes no gol esperados: 11,0 no jogo (6,1 do mandante, 4,9 do visitante)",
-      "Chutes no gol por jogo: Southampton em casa 4,9, Cardiff fora 5,0"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,74 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|4.5",
-     "mercado": "Menos de 4,5 gols",
-     "familia": "gols",
-     "prob": 0.651,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.54,
-     "odd_minima": 1.54,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.82
-     },
-     "confianca": "alta",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.844,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Southampton em casa e Cardiff fora) e em 82% dos últimos jogos da liga",
-      "Gols esperados: 2,5 x 1,2",
-      "Southampton em casa: 2,3 gols pró e 0,9 contra por jogo",
-      "Cardiff fora: 1,3 gols pró e 2,0 contra por jogo",
-      "Mais de 2,5 gols em 58% dos jogos do mandante em casa e 75% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
-      "Cardiff teve mais de 2,5 gols em 75% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Southampton em baixa: rendimento recente bem abaixo da média da temporada"
-   ],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Swansea-Charlton",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Swansea",
-   "visitante": "Charlton",
-   "arbitro": "G Ward",
-   "odds": {
-    "casa": 1.54,
-    "empate": 4.26,
-    "fora": 5.44,
-    "over25": 1.64,
-    "under25": 2.18
-   },
-   "previsao": {
-    "gols_mandante": 2.04,
-    "gols_visitante": 0.77,
-    "prob": {
-     "casa": 0.669,
-     "empate": 0.2,
-     "fora": 0.131,
-     "over15": 0.77,
-     "over25": 0.532,
-     "over35": 0.309,
-     "btts": 0.467
-    },
-    "gols_1t_esperados": 1.29,
-    "prob_1t": {
-     "over05": 0.725,
-     "over15": 0.37
-    },
-    "escanteios_esperados": 10.5,
-    "escanteios_mandante": 6.9,
-    "escanteios_visitante": 3.5,
-    "prob_escanteios": {
-     "over85": 0.716,
-     "over95": 0.597,
-     "over105": 0.473
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.82,
-     "visitante_over35": 0.47
-    },
-    "cartoes_esperados": 3.8,
-    "cartoes_mandante": 1.4,
-    "cartoes_visitante": 2.3,
-    "prob_cartoes": {
-     "over35": 0.521,
-     "over45": 0.327,
-     "over55": 0.18
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.422,
-     "visitante_over15": 0.677
-    },
-    "chutes_esperados": 9.2,
-    "chutes_mandante": 6.3,
-    "chutes_visitante": 3.0,
-    "prob_chutes": {
-     "over65": 0.814,
-     "over75": 0.703,
-     "over85": 0.575,
-     "over95": 0.443
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.871,
-     "visitante_over35": 0.345
-    }
-   },
-   "mandante_info": {
-    "nome": "Swansea",
-    "posicao": 8,
-    "pontos": 37,
-    "jogos": 24,
-    "forma": "DEEEE",
-    "forma_lado": "EVDEE",
-    "pontos_ultimos5": 4,
-    "momento": -0.74,
-    "jogos_lado": 12,
-    "gols_pro": 1.67,
-    "gols_contra": 0.83,
-    "escanteios_pro": 5.7,
-    "escanteios_contra": 3.7,
-    "cartoes": 1.5,
-    "chutes_no_gol": 5.1,
-    "gols_1t": 1.5,
-    "over25_pct": 58,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 42
-   },
-   "visitante_info": {
-    "nome": "Charlton",
-    "posicao": 18,
-    "pontos": 28,
-    "jogos": 24,
-    "forma": "DEEVD",
-    "forma_lado": "DDDED",
-    "pontos_ultimos5": 5,
-    "momento": -0.17,
-    "jogos_lado": 12,
-    "gols_pro": 0.67,
-    "gols_contra": 1.92,
-    "escanteios_pro": 4.1,
-    "escanteios_contra": 7.4,
-    "cartoes": 2.9,
-    "chutes_no_gol": 2.8,
-    "gols_1t": 1.17,
-    "over25_pct": 50,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 0
-   },
-   "arbitro_info": {
-    "nome": "G Ward",
-    "jogos": 60,
-    "cartoes_media": 3.5,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "Charlton",
-     "visitante": "Swansea",
-     "placar": "1 x 1",
-     "escanteios": 11,
-     "cartoes": 4
-    },
-    {
-     "data": "2026-05-02",
-     "mandante": "Swansea",
-     "visitante": "Charlton",
-     "placar": "3 x 1",
-     "escanteios": 14,
-     "cartoes": 0
-    },
-    {
-     "data": "2025-11-01",
-     "mandante": "Charlton",
-     "visitante": "Swansea",
-     "placar": "1 x 1",
-     "escanteios": 11,
-     "cartoes": 0
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "chutes_casa|under|6.5",
-     "mercado": "Mandante: menos de 6,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.555,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.8,
-     "odd_minima": 1.8,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.807
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.795,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Swansea em casa e Charlton fora) e em 81% dos últimos jogos da liga",
-      "Chutes no gol esperados: 9,2 no jogo (6,3 do mandante, 3,0 do visitante)",
-      "Chutes no gol por jogo: Swansea em casa 5,1, Charlton fora 2,8"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,80 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|over|2.5",
-     "mercado": "Visitante: mais de 2,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.672,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.49,
-     "odd_minima": 1.49,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.807
-     },
-     "confianca": "alta",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.799,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Swansea em casa e Charlton fora) e em 81% dos últimos jogos da liga",
-      "Escanteios esperados: 10,5 no jogo (6,9 do mandante, 3,5 do visitante); média da liga 10,5",
-      "Swansea em casa: 5,7 a favor e 3,7 contra",
-      "Charlton fora: 4,1 a favor e 7,4 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|under|10.5",
-     "mercado": "Menos de 10,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.673,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.49,
-     "odd_minima": 1.49,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.713
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.712,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Swansea em casa e Charlton fora) e em 71% dos últimos jogos da liga",
-      "Chutes no gol esperados: 9,2 no jogo (6,3 do mandante, 3,0 do visitante)",
-      "Chutes no gol por jogo: Swansea em casa 5,1, Charlton fora 2,8"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,49 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.646,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.55,
-     "odd_minima": 1.55,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.66,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Swansea em casa e Charlton fora) e em 68% dos últimos jogos da liga",
-      "Gols esperados: 2,0 x 0,8",
-      "Swansea em casa: 1,7 gols pró e 0,8 contra por jogo",
-      "Charlton fora: 0,7 gols pró e 1,9 contra por jogo",
-      "Mais de 2,5 gols em 58% dos jogos do mandante em casa e 50% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,55 ou maior",
-      "Swansea teve mais de 2,5 gols em 58% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Watford-QPR",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Watford",
-   "visitante": "QPR",
-   "arbitro": "D Webb",
-   "odds": {
-    "casa": 2.84,
-    "empate": 3.44,
-    "fora": 2.35,
-    "over25": 1.77,
-    "under25": 1.97
-   },
-   "previsao": {
-    "gols_mandante": 1.12,
-    "gols_visitante": 1.23,
-    "prob": {
-     "casa": 0.332,
-     "empate": 0.279,
-     "fora": 0.389,
-     "over15": 0.681,
-     "over25": 0.417,
-     "over35": 0.211,
-     "btts": 0.477
-    },
-    "gols_1t_esperados": 1.08,
-    "prob_1t": {
-     "over05": 0.661,
-     "over15": 0.295
-    },
-    "escanteios_esperados": 10.0,
-    "escanteios_mandante": 4.1,
-    "escanteios_visitante": 5.8,
-    "prob_escanteios": {
-     "over85": 0.665,
-     "over95": 0.539,
-     "over105": 0.414
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.397,
-     "visitante_over35": 0.835
-    },
-    "cartoes_esperados": 3.2,
-    "cartoes_mandante": 1.5,
-    "cartoes_visitante": 1.7,
-    "prob_cartoes": {
-     "over35": 0.4,
-     "over45": 0.221,
-     "over55": 0.107
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.441,
-     "visitante_over15": 0.511
-    },
-    "chutes_esperados": 7.7,
-    "chutes_mandante": 3.9,
-    "chutes_visitante": 3.8,
-    "prob_chutes": {
-     "over65": 0.649,
-     "over75": 0.505,
-     "over85": 0.366,
-     "over95": 0.248
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.547,
-     "visitante_over35": 0.528
-    }
-   },
-   "mandante_info": {
-    "nome": "Watford",
-    "posicao": 19,
-    "pontos": 22,
-    "jogos": 24,
-    "forma": "EDVEE",
-    "forma_lado": "EDDVE",
-    "pontos_ultimos5": 6,
-    "momento": 0.28,
-    "jogos_lado": 12,
-    "gols_pro": 1.08,
-    "gols_contra": 1.17,
-    "escanteios_pro": 4.7,
-    "escanteios_contra": 6.1,
-    "cartoes": 2.7,
-    "chutes_no_gol": 4.1,
-    "gols_1t": 1.17,
-    "over25_pct": 50,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 33
-   },
-   "visitante_info": {
-    "nome": "QPR",
-    "posicao": 12,
-    "pontos": 34,
-    "jogos": 24,
-    "forma": "DVDEE",
-    "forma_lado": "VEDDE",
-    "pontos_ultimos5": 5,
-    "momento": -0.42,
-    "jogos_lado": 12,
-    "gols_pro": 1.08,
-    "gols_contra": 1.42,
-    "escanteios_pro": 4.8,
-    "escanteios_contra": 4.5,
-    "cartoes": 2.1,
-    "chutes_no_gol": 3.7,
-    "gols_1t": 1.17,
-    "over25_pct": 50,
-    "btts_pct": 67,
-    "sem_sofrer_pct": 17
-   },
-   "arbitro_info": {
-    "nome": "D Webb",
-    "jogos": 62,
-    "cartoes_media": 2.7,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "QPR",
-     "visitante": "Watford",
-     "placar": "3 x 2",
-     "escanteios": 9,
-     "cartoes": 3
-    },
-    {
-     "data": "2026-04-03",
-     "mandante": "QPR",
-     "visitante": "Watford",
-     "placar": "2 x 1",
-     "escanteios": 5,
-     "cartoes": 10
-    },
-    {
-     "data": "2025-08-16",
-     "mandante": "Watford",
-     "visitante": "QPR",
-     "placar": "2 x 1",
-     "escanteios": 6,
-     "cartoes": 4
-    },
-    {
-     "data": "2025-01-01",
-     "mandante": "QPR",
-     "visitante": "Watford",
-     "placar": "3 x 1",
-     "escanteios": 8,
-     "cartoes": 8
-    },
-    {
-     "data": "2024-11-30",
-     "mandante": "Watford",
-     "visitante": "QPR",
-     "placar": "0 x 0",
-     "escanteios": 12,
-     "cartoes": 5
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|over|2.5",
-     "mercado": "Mais de 2,5 cartões",
-     "familia": "cartões",
-     "prob": 0.61,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.64,
-     "odd_minima": 1.64,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 14,
-      "times_n": 16,
-      "times": 0.875,
-      "liga": 0.733
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.75,
-     "motivos": [
-      "Bateu em 14 dos 16 últimos jogos (Watford em casa e QPR fora) e em 73% dos últimos jogos da liga",
-      "Cartões esperados: 3,2 no jogo (1,5 do mandante, 1,7 do visitante); média da liga 4,1",
-      "Árbitro D Webb: 2,7 cartões por jogo em 62 jogos (liga 3,9)",
-      "Cartões por jogo: Watford em casa 2,7, QPR fora 2,1"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,64 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|6.5",
-     "mercado": "Visitante: menos de 6,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.619,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.62,
-     "odd_minima": 1.62,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.793
-     },
-     "confianca": "alta",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.785,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Watford em casa e QPR fora) e em 79% dos últimos jogos da liga",
-      "Escanteios esperados: 10,0 no jogo (4,1 do mandante, 5,8 do visitante); média da liga 10,5",
-      "Watford em casa: 4,7 a favor e 6,1 contra",
-      "QPR fora: 4,8 a favor e 4,5 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,62 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|over|6.5",
-     "mercado": "Mais de 6,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.644,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.55,
-     "odd_minima": 1.55,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.727
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.74,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Watford em casa e QPR fora) e em 73% dos últimos jogos da liga",
-      "Chutes no gol esperados: 7,7 no jogo (3,9 do mandante, 3,8 do visitante)",
-      "Chutes no gol por jogo: Watford em casa 4,1, QPR fora 3,7"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,55 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Árbitro D Webb costuma dar poucos cartões (2,7 por jogo)"
-   ],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-West_Brom-Stoke",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "West Brom",
-   "visitante": "Stoke",
-   "arbitro": "T Kirk",
-   "odds": {
-    "casa": 2.21,
-    "empate": 3.28,
-    "fora": 3.23,
-    "over25": 2.06,
-    "under25": 1.72
-   },
-   "previsao": {
-    "gols_mandante": 1.62,
-    "gols_visitante": 1.15,
-    "prob": {
-     "casa": 0.483,
-     "empate": 0.246,
-     "fora": 0.271,
-     "over15": 0.765,
-     "over25": 0.525,
-     "over35": 0.303,
-     "btts": 0.55
-    },
-    "gols_1t_esperados": 1.28,
-    "prob_1t": {
-     "over05": 0.722,
-     "over15": 0.366
-    },
-    "escanteios_esperados": 10.8,
-    "escanteios_mandante": 6.6,
-    "escanteios_visitante": 4.2,
-    "prob_escanteios": {
-     "over85": 0.748,
-     "over95": 0.635,
-     "over105": 0.513
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.786,
-     "visitante_over35": 0.603
-    },
-    "cartoes_esperados": 4.9,
-    "cartoes_mandante": 1.4,
-    "cartoes_visitante": 3.5,
-    "prob_cartoes": {
-     "over35": 0.725,
-     "over45": 0.548,
-     "over55": 0.372
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.408,
-     "visitante_over15": 0.868
-    },
-    "chutes_esperados": 8.1,
-    "chutes_mandante": 4.7,
-    "chutes_visitante": 3.5,
-    "prob_chutes": {
-     "over65": 0.704,
-     "over75": 0.567,
-     "over85": 0.428,
-     "over95": 0.301
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.687,
-     "visitante_over35": 0.456
-    }
-   },
-   "mandante_info": {
-    "nome": "West Brom",
-    "posicao": 4,
-    "pontos": 43,
-    "jogos": 24,
-    "forma": "EDVED",
-    "forma_lado": "VVEVD",
-    "pontos_ultimos5": 5,
-    "momento": -0.79,
-    "jogos_lado": 12,
-    "gols_pro": 1.42,
-    "gols_contra": 1.17,
-    "escanteios_pro": 6.3,
-    "escanteios_contra": 4.8,
-    "cartoes": 1.7,
-    "chutes_no_gol": 4.7,
-    "gols_1t": 1.33,
-    "over25_pct": 33,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 33
-   },
-   "visitante_info": {
-    "nome": "Stoke",
-    "posicao": 2,
-    "pontos": 45,
-    "jogos": 24,
-    "forma": "DVEDV",
-    "forma_lado": "VDDEV",
-    "pontos_ultimos5": 7,
-    "momento": -0.48,
-    "jogos_lado": 12,
-    "gols_pro": 1.5,
-    "gols_contra": 1.5,
-    "escanteios_pro": 3.9,
-    "escanteios_contra": 6.2,
-    "cartoes": 2.6,
-    "chutes_no_gol": 4.6,
-    "gols_1t": 1.17,
-    "over25_pct": 67,
-    "btts_pct": 67,
-    "sem_sofrer_pct": 17
-   },
-   "arbitro_info": {
-    "nome": "T Kirk",
-    "jogos": 37,
-    "cartoes_media": 4.3,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "Stoke",
-     "visitante": "West Brom",
-     "placar": "1 x 0",
-     "escanteios": 14,
-     "cartoes": 3
-    },
-    {
-     "data": "2026-02-07",
-     "mandante": "West Brom",
-     "visitante": "Stoke",
-     "placar": "0 x 0",
-     "escanteios": 4,
-     "cartoes": 2
-    },
-    {
-     "data": "2025-08-30",
-     "mandante": "Stoke",
-     "visitante": "West Brom",
-     "placar": "0 x 1",
-     "escanteios": 10,
-     "cartoes": 3
-    },
-    {
-     "data": "2025-01-18",
-     "mandante": "West Brom",
-     "visitante": "Stoke",
-     "placar": "1 x 1",
-     "escanteios": 12,
-     "cartoes": 2
-    },
-    {
-     "data": "2024-08-24",
-     "mandante": "Stoke",
-     "visitante": "West Brom",
-     "placar": "1 x 2",
-     "escanteios": 7,
-     "cartoes": 5
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|under|5.5",
-     "mercado": "Menos de 5,5 cartões",
-     "familia": "cartões",
-     "prob": 0.615,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.63,
-     "odd_minima": 1.63,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.76
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.771,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (West Brom em casa e Stoke fora) e em 76% dos últimos jogos da liga",
-      "Cartões esperados: 4,9 no jogo (1,4 do mandante, 3,5 do visitante); média da liga 4,1",
-      "Árbitro T Kirk: 4,3 cartões por jogo em 37 jogos (liga 3,9)",
-      "Cartões por jogo: West Brom em casa 1,7, Stoke fora 2,6"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,63 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_casa|under|5.5",
-     "mercado": "Mandante: menos de 5,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.662,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.51,
-     "odd_minima": 1.51,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.687
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.674,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (West Brom em casa e Stoke fora) e em 69% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,1 no jogo (4,7 do mandante, 3,5 do visitante)",
-      "Chutes no gol por jogo: West Brom em casa 4,7, Stoke fora 4,6"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,51 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_casa|under|7.5",
-     "mercado": "Mandante: menos de 7,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.647,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.54,
-     "odd_minima": 1.54,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.733
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.747,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (West Brom em casa e Stoke fora) e em 73% dos últimos jogos da liga",
-      "Escanteios esperados: 10,8 no jogo (6,6 do mandante, 4,2 do visitante); média da liga 10,5",
-      "West Brom em casa: 6,3 a favor e 4,8 contra",
-      "Stoke fora: 3,9 a favor e 6,2 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|under|12.5",
-     "mercado": "Menos de 12,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.698,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.43,
-     "odd_minima": 1.43,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.713
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.719,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (West Brom em casa e Stoke fora) e em 71% dos últimos jogos da liga",
-      "Escanteios esperados: 10,8 no jogo (6,6 do mandante, 4,2 do visitante); média da liga 10,5",
-      "West Brom em casa: 6,3 a favor e 4,8 contra",
-      "Stoke fora: 3,9 a favor e 6,2 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,43 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|over|6.5",
-     "mercado": "Mais de 6,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.698,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.43,
-     "odd_minima": 1.43,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.727
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.74,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (West Brom em casa e Stoke fora) e em 73% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,1 no jogo (4,7 do mandante, 3,5 do visitante)",
-      "Chutes no gol por jogo: West Brom em casa 4,7, Stoke fora 4,6"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,43 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.651,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.54,
-     "odd_minima": 1.54,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.66,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (West Brom em casa e Stoke fora) e em 68% dos últimos jogos da liga",
-      "Gols esperados: 1,6 x 1,1",
-      "West Brom em casa: 1,4 gols pró e 1,2 contra por jogo",
-      "Stoke fora: 1,5 gols pró e 1,5 contra por jogo",
-      "Mais de 2,5 gols em 33% dos jogos do mandante em casa e 67% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
-      "Stoke teve mais de 2,5 gols em 67% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Wrexham-Bolton",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "mandante": "Wrexham",
-   "visitante": "Bolton",
-   "arbitro": "S Allison",
-   "odds": {
-    "casa": 1.92,
-    "empate": 3.48,
-    "fora": 3.85,
-    "over25": 1.94,
-    "under25": 1.8
-   },
-   "previsao": {
-    "gols_mandante": 1.63,
-    "gols_visitante": 1.23,
-    "prob": {
-     "casa": 0.466,
-     "empate": 0.244,
-     "fora": 0.29,
-     "over15": 0.779,
-     "over25": 0.544,
-     "over35": 0.321,
-     "btts": 0.569
-    },
-    "gols_1t_esperados": 1.32,
-    "prob_1t": {
-     "over05": 0.732,
-     "over15": 0.379
-    },
-    "escanteios_esperados": 9.1,
-    "escanteios_mandante": 4.9,
-    "escanteios_visitante": 4.2,
-    "prob_escanteios": {
-     "over85": 0.551,
-     "over95": 0.419,
-     "over105": 0.3
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.533,
-     "visitante_over35": 0.605
-    },
-    "cartoes_esperados": 3.0,
-    "cartoes_mandante": 1.2,
-    "cartoes_visitante": 1.8,
-    "prob_cartoes": {
-     "over35": 0.345,
-     "over45": 0.179,
-     "over55": 0.08
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.337,
-     "visitante_over15": 0.527
-    },
-    "chutes_esperados": 7.9,
-    "chutes_mandante": 4.1,
-    "chutes_visitante": 3.8,
-    "prob_chutes": {
-     "over65": 0.67,
-     "over75": 0.528,
-     "over85": 0.388,
-     "over95": 0.267
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.577,
-     "visitante_over35": 0.529
-    }
-   },
-   "mandante_info": {
-    "nome": "Wrexham",
-    "posicao": 11,
-    "pontos": 35,
-    "jogos": 24,
-    "forma": "VDVVD",
-    "forma_lado": "EVVVD",
-    "pontos_ultimos5": 9,
-    "momento": 0.34,
-    "jogos_lado": 12,
-    "gols_pro": 1.5,
-    "gols_contra": 0.92,
-    "escanteios_pro": 4.4,
-    "escanteios_contra": 4.0,
-    "cartoes": 1.7,
-    "chutes_no_gol": 3.8,
-    "gols_1t": 0.92,
-    "over25_pct": 42,
-    "btts_pct": 67,
-    "sem_sofrer_pct": 25
-   },
-   "visitante_info": {
-    "nome": "Bolton",
-    "posicao": 13,
-    "pontos": 33,
-    "jogos": 24,
-    "forma": "VVDVD",
-    "forma_lado": "DVVDD",
-    "pontos_ultimos5": 9,
-    "momento": 0.43,
-    "jogos_lado": 12,
-    "gols_pro": 1.75,
-    "gols_contra": 1.92,
-    "escanteios_pro": 4.8,
-    "escanteios_contra": 5.9,
-    "cartoes": 1.9,
-    "chutes_no_gol": 4.6,
-    "gols_1t": 1.58,
-    "over25_pct": 75,
-    "btts_pct": 67,
-    "sem_sofrer_pct": 25
-   },
-   "arbitro_info": {
-    "nome": "S Allison",
-    "jogos": 51,
-    "cartoes_media": 3.6,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-11",
-     "mandante": "Bolton",
-     "visitante": "Wrexham",
-     "placar": "1 x 0",
-     "escanteios": 7,
-     "cartoes": 1
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|over|2.5",
-     "mercado": "Mais de 2,5 cartões",
-     "familia": "cartões",
-     "prob": 0.557,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.79,
-     "odd_minima": 1.79,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.733
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.75,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Wrexham em casa e Bolton fora) e em 73% dos últimos jogos da liga",
-      "Cartões esperados: 3,0 no jogo (1,2 do mandante, 1,8 do visitante); média da liga 4,1",
-      "Árbitro S Allison: 3,6 cartões por jogo em 51 jogos (liga 3,9)",
-      "Cartões por jogo: Wrexham em casa 1,7, Bolton fora 1,9"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,79 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|over|7.5",
-     "mercado": "Mais de 7,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.668,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.793
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.799,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Wrexham em casa e Bolton fora) e em 79% dos últimos jogos da liga",
-      "Escanteios esperados: 9,1 no jogo (4,9 do mandante, 4,2 do visitante); média da liga 10,5",
-      "Wrexham em casa: 4,4 a favor e 4,0 contra",
-      "Bolton fora: 4,8 a favor e 5,9 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E1-2027-01-01-Burnley-Sheffield_United",
-   "liga": "E1",
-   "liga_nome": "Championship",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "14:30",
-   "mandante": "Burnley",
-   "visitante": "Sheffield United",
-   "arbitro": "A Herczeg",
-   "odds": {
-    "casa": 3.1,
-    "empate": 3.41,
-    "fora": 2.22,
-    "over25": 1.83,
-    "under25": 1.91
-   },
-   "previsao": {
-    "gols_mandante": 1.23,
-    "gols_visitante": 1.47,
-    "prob": {
-     "casa": 0.316,
-     "empate": 0.256,
-     "fora": 0.428,
-     "over15": 0.75,
-     "over25": 0.505,
-     "over35": 0.285,
-     "btts": 0.544
-    },
-    "gols_1t_esperados": 1.24,
-    "prob_1t": {
-     "over05": 0.711,
-     "over15": 0.352
-    },
-    "escanteios_esperados": 9.7,
-    "escanteios_mandante": 5.6,
-    "escanteios_visitante": 4.1,
-    "prob_escanteios": {
-     "over85": 0.636,
-     "over95": 0.508,
-     "over105": 0.383
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.665,
-     "visitante_over35": 0.583
-    },
-    "cartoes_esperados": 4.8,
-    "cartoes_mandante": 2.6,
-    "cartoes_visitante": 2.2,
-    "prob_cartoes": {
-     "over35": 0.712,
-     "over45": 0.531,
-     "over55": 0.356
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.739,
-     "visitante_over15": 0.646
-    },
-    "chutes_esperados": 8.0,
-    "chutes_mandante": 3.7,
-    "chutes_visitante": 4.3,
-    "prob_chutes": {
-     "over65": 0.688,
-     "over75": 0.549,
-     "over85": 0.409,
-     "over95": 0.285
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.512,
-     "visitante_over35": 0.62
-    }
-   },
-   "mandante_info": {
-    "nome": "Burnley",
-    "posicao": 22,
-    "pontos": 20,
-    "jogos": 24,
-    "forma": "EDEDV",
-    "forma_lado": "EDEEV",
-    "pontos_ultimos5": 5,
-    "momento": 0.17,
-    "jogos_lado": 12,
-    "gols_pro": 1.25,
-    "gols_contra": 1.5,
-    "escanteios_pro": 5.1,
-    "escanteios_contra": 4.7,
-    "cartoes": 2.6,
-    "chutes_no_gol": 3.9,
-    "gols_1t": 1.0,
-    "over25_pct": 50,
-    "btts_pct": 75,
-    "sem_sofrer_pct": 17
-   },
-   "visitante_info": {
-    "nome": "Sheffield United",
-    "posicao": 10,
-    "pontos": 36,
-    "jogos": 24,
-    "forma": "EVDVE",
-    "forma_lado": "DEEDE",
-    "pontos_ultimos5": 8,
-    "momento": 0.1,
-    "jogos_lado": 12,
-    "gols_pro": 1.42,
-    "gols_contra": 1.58,
-    "escanteios_pro": 3.9,
-    "escanteios_contra": 6.3,
-    "cartoes": 2.6,
-    "chutes_no_gol": 3.8,
-    "gols_1t": 1.67,
-    "over25_pct": 67,
-    "btts_pct": 75,
-    "sem_sofrer_pct": 17
-   },
-   "arbitro_info": {
-    "nome": "A Herczeg",
-    "jogos": 38,
-    "cartoes_media": 3.9,
-    "liga_media": 3.9,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-12-12",
-     "mandante": "Sheffield United",
-     "visitante": "Burnley",
-     "placar": "3 x 0",
-     "escanteios": 7,
-     "cartoes": 4
-    },
-    {
-     "data": "2025-04-21",
-     "mandante": "Burnley",
-     "visitante": "Sheffield United",
-     "placar": "2 x 1",
-     "escanteios": 7,
-     "cartoes": 4
-    },
-    {
-     "data": "2024-12-26",
-     "mandante": "Sheffield United",
-     "visitante": "Burnley",
-     "placar": "0 x 2",
-     "escanteios": 11,
-     "cartoes": 4
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "chutes_total|over|6.5",
-     "mercado": "Mais de 6,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.683,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.46,
-     "odd_minima": 1.46,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.727
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.74,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Burnley em casa e Sheffield United fora) e em 73% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,0 no jogo (3,7 do mandante, 4,3 do visitante)",
-      "Chutes no gol por jogo: Burnley em casa 3,9, Sheffield United fora 3,8"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E0-2027-01-01-Leeds-Everton",
-   "liga": "E0",
-   "liga_nome": "Premier League",
-   "pais": "Inglaterra",
-   "data": "2027-01-01",
-   "hora": "17:00",
-   "mandante": "Leeds",
-   "visitante": "Everton",
-   "arbitro": "F Hallam",
-   "odds": {
-    "casa": 1.79,
-    "empate": 3.5,
-    "fora": 4.5,
-    "over25": 2.01,
-    "under25": 1.75
-   },
-   "previsao": {
-    "gols_mandante": 1.97,
-    "gols_visitante": 0.73,
-    "prob": {
-     "casa": 0.665,
-     "empate": 0.205,
-     "fora": 0.13,
-     "over15": 0.753,
-     "over25": 0.508,
-     "over35": 0.288,
-     "btts": 0.448
-    },
-    "gols_1t_esperados": 1.21,
-    "prob_1t": {
-     "over05": 0.702,
-     "over15": 0.341
-    },
-    "escanteios_esperados": 9.8,
-    "escanteios_mandante": 5.8,
-    "escanteios_visitante": 4.0,
-    "prob_escanteios": {
-     "over85": 0.646,
-     "over95": 0.518,
-     "over105": 0.394
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.682,
-     "visitante_over35": 0.576
-    },
-    "cartoes_esperados": 3.7,
-    "cartoes_mandante": 1.5,
-    "cartoes_visitante": 2.2,
-    "prob_cartoes": {
-     "over35": 0.5,
-     "over45": 0.307,
-     "over55": 0.166
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.443,
-     "visitante_over15": 0.638
-    },
-    "chutes_esperados": 7.8,
-    "chutes_mandante": 4.3,
-    "chutes_visitante": 3.5,
-    "prob_chutes": {
-     "over65": 0.666,
-     "over75": 0.524,
-     "over85": 0.385,
-     "over95": 0.263
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.62,
-     "visitante_over35": 0.474
-    }
-   },
-   "mandante_info": {
-    "nome": "Leeds",
-    "posicao": 5,
-    "pontos": 30,
-    "jogos": 18,
-    "forma": "VEVDV",
-    "forma_lado": "EVVVV",
-    "pontos_ultimos5": 10,
-    "momento": 0.33,
-    "jogos_lado": 8,
-    "gols_pro": 1.88,
-    "gols_contra": 0.5,
-    "escanteios_pro": 4.9,
-    "escanteios_contra": 3.4,
-    "cartoes": 1.5,
-    "chutes_no_gol": 4.4,
-    "gols_1t": 1.0,
-    "over25_pct": 50,
-    "btts_pct": 50,
-    "sem_sofrer_pct": 50
-   },
-   "visitante_info": {
-    "nome": "Everton",
-    "posicao": 14,
-    "pontos": 19,
-    "jogos": 18,
-    "forma": "EDDDE",
-    "forma_lado": "VDDDD",
-    "pontos_ultimos5": 2,
-    "momento": -0.66,
-    "jogos_lado": 9,
-    "gols_pro": 0.78,
-    "gols_contra": 1.67,
-    "escanteios_pro": 5.0,
-    "escanteios_contra": 6.4,
-    "cartoes": 2.2,
-    "chutes_no_gol": 4.0,
-    "gols_1t": 0.78,
-    "over25_pct": 56,
-    "btts_pct": 56,
-    "sem_sofrer_pct": 22
-   },
-   "arbitro_info": {
-    "nome": "F Hallam",
-    "jogos": 10,
-    "cartoes_media": 3.5,
-    "liga_media": 4.1,
-    "usado": true
-   },
-   "confronto_direto": [
-    {
-     "data": "2026-01-26",
-     "mandante": "Everton",
-     "visitante": "Leeds",
-     "placar": "1 x 1",
-     "escanteios": 8,
-     "cartoes": 3
-    },
-    {
-     "data": "2025-08-18",
-     "mandante": "Leeds",
-     "visitante": "Everton",
-     "placar": "1 x 0",
-     "escanteios": 9,
-     "cartoes": 2
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|over|2.5",
-     "mercado": "Mais de 2,5 cartões",
-     "familia": "cartões",
-     "prob": 0.695,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.44,
-     "odd_minima": 1.44,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.8
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.8,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Leeds em casa e Everton fora) e em 80% dos últimos jogos da liga",
-      "Cartões esperados: 3,7 no jogo (1,5 do mandante, 2,2 do visitante); média da liga 4,4",
-      "Árbitro F Hallam: 3,5 cartões por jogo em 10 jogos (liga 4,1)",
-      "Cartões por jogo: Leeds em casa 1,5, Everton fora 2,2"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,44 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_casa|over|3.5",
-     "mercado": "Mandante: mais de 3,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.611,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.64,
-     "odd_minima": 1.64,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.68
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.683,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Leeds em casa e Everton fora) e em 68% dos últimos jogos da liga",
-      "Chutes no gol esperados: 7,8 no jogo (4,3 do mandante, 3,5 do visitante)",
-      "Chutes no gol por jogo: Leeds em casa 4,4, Everton fora 4,0"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,64 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "card_fora|over|1.5",
-     "mercado": "Visitante: mais de 1,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.645,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.55,
-     "odd_minima": 1.55,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 14,
-      "times_n": 16,
-      "times": 0.875,
-      "liga": 0.747
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.744,
-     "motivos": [
-      "Bateu em 14 dos 16 últimos jogos (Leeds em casa e Everton fora) e em 75% dos últimos jogos da liga",
-      "Cartões esperados: 3,7 no jogo (1,5 do mandante, 2,2 do visitante); média da liga 4,4",
-      "Árbitro F Hallam: 3,5 cartões por jogo em 10 jogos (liga 4,1)",
-      "Cartões por jogo: Leeds em casa 1,5, Everton fora 2,2"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,55 ou maior",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_casa|under|6.5",
-     "mercado": "Mandante: menos de 6,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.631,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.58,
-     "odd_minima": 1.58,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.707
-     },
-     "confianca": "alta",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.711,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Leeds em casa e Everton fora) e em 71% dos últimos jogos da liga",
-      "Escanteios esperados: 9,8 no jogo (5,8 do mandante, 4,0 do visitante); média da liga 9,8",
-      "Leeds em casa: 4,9 a favor e 3,4 contra",
-      "Everton fora: 5,0 a favor e 6,4 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,58 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|over|6.5",
-     "mercado": "Mais de 6,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.661,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.51,
-     "odd_minima": 1.51,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.793
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.789,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Leeds em casa e Everton fora) e em 79% dos últimos jogos da liga",
-      "Chutes no gol esperados: 7,8 no jogo (4,3 do mandante, 3,5 do visitante)",
-      "Chutes no gol por jogo: Leeds em casa 4,4, Everton fora 4,0"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,51 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|3.5",
-     "mercado": "Menos de 3,5 gols",
-     "familia": "gols",
-     "prob": 0.666,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.673
-     },
-     "confianca": "média",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.672,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Leeds em casa e Everton fora) e em 67% dos últimos jogos da liga",
-      "Gols esperados: 2,0 x 0,7",
-      "Leeds em casa: 1,9 gols pró e 0,5 contra por jogo",
-      "Everton fora: 0,8 gols pró e 1,7 contra por jogo",
-      "Mais de 2,5 gols em 50% dos jogos do mandante em casa e 56% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Everton teve mais de 2,5 gols em 56% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Leeds não sofreu gol em 50% dos jogos em casa"
-   ],
-   "dados_suficientes": true
-  },
   {
    "id": "I1-2027-01-02-Cagliari-Genoa",
    "liga": "I1",
@@ -16601,6 +13047,258 @@
    "dados_suficientes": true
   },
   {
+   "id": "E0-2027-01-05-Brighton-Bournemouth",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "pais": "Inglaterra",
+   "data": "2027-01-05",
+   "hora": "16:30",
+   "mandante": "Brighton",
+   "visitante": "Bournemouth",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 2.26,
+    "gols_visitante": 1.07,
+    "prob": {
+     "casa": 0.641,
+     "empate": 0.191,
+     "fora": 0.167,
+     "over15": 0.844,
+     "over25": 0.645,
+     "over35": 0.425,
+     "btts": 0.587
+    },
+    "gols_1t_esperados": 1.48,
+    "prob_1t": {
+     "over05": 0.773,
+     "over15": 0.437
+    },
+    "escanteios_esperados": 9.3,
+    "escanteios_mandante": 4.8,
+    "escanteios_visitante": 4.5,
+    "prob_escanteios": {
+     "over85": 0.585,
+     "over95": 0.454,
+     "over105": 0.332
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.521,
+     "visitante_over35": 0.663
+    },
+    "cartoes_esperados": 5.0,
+    "cartoes_mandante": 2.3,
+    "cartoes_visitante": 2.7,
+    "prob_cartoes": {
+     "over35": 0.734,
+     "over45": 0.558,
+     "over55": 0.382
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.678,
+     "visitante_over15": 0.743
+    },
+    "chutes_esperados": 8.4,
+    "chutes_mandante": 5.5,
+    "chutes_visitante": 2.9,
+    "prob_chutes": {
+     "over65": 0.731,
+     "over75": 0.6,
+     "over85": 0.461,
+     "over95": 0.332
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.798,
+     "visitante_over35": 0.328
+    }
+   },
+   "mandante_info": {
+    "nome": "Brighton",
+    "posicao": 3,
+    "pontos": 34,
+    "jogos": 18,
+    "forma": "EVVVE",
+    "forma_lado": "VVDVV",
+    "pontos_ultimos5": 11,
+    "momento": 0.31,
+    "jogos_lado": 8,
+    "gols_pro": 2.62,
+    "gols_contra": 0.38,
+    "escanteios_pro": 6.0,
+    "escanteios_contra": 4.2,
+    "cartoes": 2.6,
+    "chutes_no_gol": 6.8,
+    "gols_1t": 1.88,
+    "over25_pct": 62,
+    "btts_pct": 25,
+    "sem_sofrer_pct": 62
+   },
+   "visitante_info": {
+    "nome": "Bournemouth",
+    "posicao": 10,
+    "pontos": 26,
+    "jogos": 18,
+    "forma": "DDEDV",
+    "forma_lado": "VVDDV",
+    "pontos_ultimos5": 4,
+    "momento": -0.64,
+    "jogos_lado": 9,
+    "gols_pro": 1.56,
+    "gols_contra": 1.78,
+    "escanteios_pro": 4.8,
+    "escanteios_contra": 4.0,
+    "cartoes": 2.7,
+    "chutes_no_gol": 4.3,
+    "gols_1t": 1.56,
+    "over25_pct": 78,
+    "btts_pct": 67,
+    "sem_sofrer_pct": 22
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-12-02",
+     "mandante": "Bournemouth",
+     "visitante": "Brighton",
+     "placar": "0 x 0",
+     "escanteios": 8,
+     "cartoes": 3
+    },
+    {
+     "data": "2026-01-19",
+     "mandante": "Brighton",
+     "visitante": "Bournemouth",
+     "placar": "1 x 1",
+     "escanteios": 17,
+     "cartoes": 5
+    },
+    {
+     "data": "2025-09-13",
+     "mandante": "Bournemouth",
+     "visitante": "Brighton",
+     "placar": "2 x 1",
+     "escanteios": 8,
+     "cartoes": 8
+    },
+    {
+     "data": "2025-02-25",
+     "mandante": "Brighton",
+     "visitante": "Bournemouth",
+     "placar": "2 x 1",
+     "escanteios": 10,
+     "cartoes": 3
+    },
+    {
+     "data": "2024-11-23",
+     "mandante": "Bournemouth",
+     "visitante": "Brighton",
+     "placar": "1 x 2",
+     "escanteios": 7,
+     "cartoes": 5
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "chutes_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.676,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.48,
+     "odd_minima": 1.48,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.753
+     },
+     "confianca": "alta",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.778,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Brighton em casa e Bournemouth fora) e em 75% dos últimos jogos da liga",
+      "Chutes no gol esperados: 8,4 no jogo (5,5 do mandante, 2,9 do visitante)",
+      "Chutes no gol por jogo: Brighton em casa 6,8, Bournemouth fora 4,3"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|over|7.5",
+     "mercado": "Mais de 7,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.697,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.44,
+     "odd_minima": 1.44,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.767
+     },
+     "confianca": "alta",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.744,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Brighton em casa e Bournemouth fora) e em 77% dos últimos jogos da liga",
+      "Escanteios esperados: 9,3 no jogo (4,8 do mandante, 4,5 do visitante); média da liga 9,8",
+      "Brighton em casa: 6,0 a favor e 4,2 contra",
+      "Bournemouth fora: 4,8 a favor e 4,0 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,44 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "res|1x",
+     "mercado": "Dupla chance: mandante ou empate",
+     "familia": "resultado",
+     "prob": 0.657,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.52,
+     "odd_minima": 1.52,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.693
+     },
+     "confianca": "média",
+     "pontuacao": 0.485,
+     "acerto_teste": 0.485,
+     "frequencia_liga": 0.7,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Brighton em casa e Bournemouth fora) e em 69% dos últimos jogos da liga",
+      "Gols esperados: 2,3 x 1,1",
+      "Tabela: Brighton 3º (34 pts), Bournemouth 10º (26 pts)",
+      "Últimos 5: Brighton EVVVE, Bournemouth DDEDV"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [
+    "Brighton não sofreu gol em 62% dos jogos em casa"
+   ],
+   "dados_suficientes": true
+  },
+  {
    "id": "E0-2027-01-05-Nott'm_Forest-Hull",
    "liga": "E0",
    "liga_nome": "Premier League",
@@ -17318,258 +14016,6 @@
    ],
    "destaques": [
     "Aston Villa não sofreu gol em 50% dos jogos fora"
-   ],
-   "dados_suficientes": true
-  },
-  {
-   "id": "E0-2027-01-05-Brighton-Bournemouth",
-   "liga": "E0",
-   "liga_nome": "Premier League",
-   "pais": "Inglaterra",
-   "data": "2027-01-05",
-   "hora": "16:30",
-   "mandante": "Brighton",
-   "visitante": "Bournemouth",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 2.26,
-    "gols_visitante": 1.07,
-    "prob": {
-     "casa": 0.641,
-     "empate": 0.191,
-     "fora": 0.167,
-     "over15": 0.844,
-     "over25": 0.645,
-     "over35": 0.425,
-     "btts": 0.587
-    },
-    "gols_1t_esperados": 1.48,
-    "prob_1t": {
-     "over05": 0.773,
-     "over15": 0.437
-    },
-    "escanteios_esperados": 9.3,
-    "escanteios_mandante": 4.8,
-    "escanteios_visitante": 4.5,
-    "prob_escanteios": {
-     "over85": 0.585,
-     "over95": 0.454,
-     "over105": 0.332
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.521,
-     "visitante_over35": 0.663
-    },
-    "cartoes_esperados": 5.0,
-    "cartoes_mandante": 2.3,
-    "cartoes_visitante": 2.7,
-    "prob_cartoes": {
-     "over35": 0.734,
-     "over45": 0.558,
-     "over55": 0.382
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.678,
-     "visitante_over15": 0.743
-    },
-    "chutes_esperados": 8.4,
-    "chutes_mandante": 5.5,
-    "chutes_visitante": 2.9,
-    "prob_chutes": {
-     "over65": 0.731,
-     "over75": 0.6,
-     "over85": 0.461,
-     "over95": 0.332
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.798,
-     "visitante_over35": 0.328
-    }
-   },
-   "mandante_info": {
-    "nome": "Brighton",
-    "posicao": 3,
-    "pontos": 34,
-    "jogos": 18,
-    "forma": "EVVVE",
-    "forma_lado": "VVDVV",
-    "pontos_ultimos5": 11,
-    "momento": 0.31,
-    "jogos_lado": 8,
-    "gols_pro": 2.62,
-    "gols_contra": 0.38,
-    "escanteios_pro": 6.0,
-    "escanteios_contra": 4.2,
-    "cartoes": 2.6,
-    "chutes_no_gol": 6.8,
-    "gols_1t": 1.88,
-    "over25_pct": 62,
-    "btts_pct": 25,
-    "sem_sofrer_pct": 62
-   },
-   "visitante_info": {
-    "nome": "Bournemouth",
-    "posicao": 10,
-    "pontos": 26,
-    "jogos": 18,
-    "forma": "DDEDV",
-    "forma_lado": "VVDDV",
-    "pontos_ultimos5": 4,
-    "momento": -0.64,
-    "jogos_lado": 9,
-    "gols_pro": 1.56,
-    "gols_contra": 1.78,
-    "escanteios_pro": 4.8,
-    "escanteios_contra": 4.0,
-    "cartoes": 2.7,
-    "chutes_no_gol": 4.3,
-    "gols_1t": 1.56,
-    "over25_pct": 78,
-    "btts_pct": 67,
-    "sem_sofrer_pct": 22
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2026-12-02",
-     "mandante": "Bournemouth",
-     "visitante": "Brighton",
-     "placar": "0 x 0",
-     "escanteios": 8,
-     "cartoes": 3
-    },
-    {
-     "data": "2026-01-19",
-     "mandante": "Brighton",
-     "visitante": "Bournemouth",
-     "placar": "1 x 1",
-     "escanteios": 17,
-     "cartoes": 5
-    },
-    {
-     "data": "2025-09-13",
-     "mandante": "Bournemouth",
-     "visitante": "Brighton",
-     "placar": "2 x 1",
-     "escanteios": 8,
-     "cartoes": 8
-    },
-    {
-     "data": "2025-02-25",
-     "mandante": "Brighton",
-     "visitante": "Bournemouth",
-     "placar": "2 x 1",
-     "escanteios": 10,
-     "cartoes": 3
-    },
-    {
-     "data": "2024-11-23",
-     "mandante": "Bournemouth",
-     "visitante": "Brighton",
-     "placar": "1 x 2",
-     "escanteios": 7,
-     "cartoes": 5
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "chutes_casa|under|6.5",
-     "mercado": "Mandante: menos de 6,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.676,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.48,
-     "odd_minima": 1.48,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.753
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.778,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Brighton em casa e Bournemouth fora) e em 75% dos últimos jogos da liga",
-      "Chutes no gol esperados: 8,4 no jogo (5,5 do mandante, 2,9 do visitante)",
-      "Chutes no gol por jogo: Brighton em casa 6,8, Bournemouth fora 4,3"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,48 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|over|7.5",
-     "mercado": "Mais de 7,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.697,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.44,
-     "odd_minima": 1.44,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.767
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.744,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Brighton em casa e Bournemouth fora) e em 77% dos últimos jogos da liga",
-      "Escanteios esperados: 9,3 no jogo (4,8 do mandante, 4,5 do visitante); média da liga 9,8",
-      "Brighton em casa: 6,0 a favor e 4,2 contra",
-      "Bournemouth fora: 4,8 a favor e 4,0 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,44 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "res|1x",
-     "mercado": "Dupla chance: mandante ou empate",
-     "familia": "resultado",
-     "prob": 0.657,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.52,
-     "odd_minima": 1.52,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.693
-     },
-     "confianca": "média",
-     "pontuacao": 0.485,
-     "acerto_teste": 0.485,
-     "frequencia_liga": 0.7,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Brighton em casa e Bournemouth fora) e em 69% dos últimos jogos da liga",
-      "Gols esperados: 2,3 x 1,1",
-      "Tabela: Brighton 3º (34 pts), Bournemouth 10º (26 pts)",
-      "Últimos 5: Brighton EVVVE, Bournemouth DDEDV"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,52 ou maior",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [
-    "Brighton não sofreu gol em 62% dos jogos em casa"
    ],
    "dados_suficientes": true
   },
@@ -19179,383 +15625,6 @@
    "dados_suficientes": true
   },
   {
-   "id": "E0-2027-01-06-Crystal_Palace-Chelsea",
-   "liga": "E0",
-   "liga_nome": "Premier League",
-   "pais": "Inglaterra",
-   "data": "2027-01-06",
-   "hora": "16:30",
-   "mandante": "Crystal Palace",
-   "visitante": "Chelsea",
-   "arbitro": null,
-   "odds": {},
-   "previsao": {
-    "gols_mandante": 1.46,
-    "gols_visitante": 2.19,
-    "prob": {
-     "casa": 0.254,
-     "empate": 0.204,
-     "fora": 0.541,
-     "over15": 0.88,
-     "over25": 0.707,
-     "over35": 0.497,
-     "btts": 0.683
-    },
-    "gols_1t_esperados": 1.63,
-    "prob_1t": {
-     "over05": 0.805,
-     "over15": 0.486
-    },
-    "escanteios_esperados": 10.1,
-    "escanteios_mandante": 3.8,
-    "escanteios_visitante": 6.3,
-    "prob_escanteios": {
-     "over85": 0.681,
-     "over95": 0.557,
-     "over105": 0.432
-    },
-    "prob_escanteios_times": {
-     "mandante_over45": 0.337,
-     "visitante_over35": 0.873
-    },
-    "cartoes_esperados": 5.4,
-    "cartoes_mandante": 2.4,
-    "cartoes_visitante": 3.0,
-    "prob_cartoes": {
-     "over35": 0.791,
-     "over45": 0.633,
-     "over55": 0.461
-    },
-    "prob_cartoes_times": {
-     "mandante_over15": 0.694,
-     "visitante_over15": 0.805
-    },
-    "chutes_esperados": 10.9,
-    "chutes_mandante": 4.2,
-    "chutes_visitante": 6.7,
-    "prob_chutes": {
-     "over65": 0.917,
-     "over75": 0.85,
-     "over85": 0.759,
-     "over95": 0.648
-    },
-    "prob_chutes_times": {
-     "mandante_over35": 0.604,
-     "visitante_over35": 0.901
-    }
-   },
-   "mandante_info": {
-    "nome": "Crystal Palace",
-    "posicao": 19,
-    "pontos": 13,
-    "jogos": 18,
-    "forma": "EVEED",
-    "forma_lado": "DDVED",
-    "pontos_ultimos5": 6,
-    "momento": 0.48,
-    "jogos_lado": 9,
-    "gols_pro": 1.33,
-    "gols_contra": 2.22,
-    "escanteios_pro": 3.7,
-    "escanteios_contra": 6.6,
-    "cartoes": 2.1,
-    "chutes_no_gol": 3.7,
-    "gols_1t": 1.11,
-    "over25_pct": 67,
-    "btts_pct": 78,
-    "sem_sofrer_pct": 0
-   },
-   "visitante_info": {
-    "nome": "Chelsea",
-    "posicao": 7,
-    "pontos": 29,
-    "jogos": 18,
-    "forma": "VEDVV",
-    "forma_lado": "DDEVV",
-    "pontos_ultimos5": 10,
-    "momento": 0.39,
-    "jogos_lado": 9,
-    "gols_pro": 2.0,
-    "gols_contra": 1.67,
-    "escanteios_pro": 4.9,
-    "escanteios_contra": 4.7,
-    "cartoes": 3.0,
-    "chutes_no_gol": 5.2,
-    "gols_1t": 1.11,
-    "over25_pct": 78,
-    "btts_pct": 56,
-    "sem_sofrer_pct": 22
-   },
-   "arbitro_info": null,
-   "confronto_direto": [
-    {
-     "data": "2026-12-02",
-     "mandante": "Chelsea",
-     "visitante": "Crystal Palace",
-     "placar": "2 x 1",
-     "escanteios": 13,
-     "cartoes": 5
-    },
-    {
-     "data": "2026-01-25",
-     "mandante": "Crystal Palace",
-     "visitante": "Chelsea",
-     "placar": "1 x 3",
-     "escanteios": 9,
-     "cartoes": 5
-    },
-    {
-     "data": "2025-08-17",
-     "mandante": "Chelsea",
-     "visitante": "Crystal Palace",
-     "placar": "0 x 0",
-     "escanteios": 13,
-     "cartoes": 5
-    },
-    {
-     "data": "2025-01-04",
-     "mandante": "Crystal Palace",
-     "visitante": "Chelsea",
-     "placar": "1 x 1",
-     "escanteios": 12,
-     "cartoes": 2
-    },
-    {
-     "data": "2024-09-01",
-     "mandante": "Chelsea",
-     "visitante": "Crystal Palace",
-     "placar": "1 x 1",
-     "escanteios": 9,
-     "cartoes": 6
-    }
-   ],
-   "dicas": [
-    {
-     "mercado_id": "card_total|under|6.5",
-     "mercado": "Menos de 6,5 cartões",
-     "familia": "cartões",
-     "prob": 0.682,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.47,
-     "odd_minima": 1.47,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 14,
-      "times_n": 16,
-      "times": 0.875,
-      "liga": 0.807
-     },
-     "confianca": "alta",
-     "pontuacao": 0.63,
-     "acerto_teste": 0.63,
-     "frequencia_liga": 0.833,
-     "motivos": [
-      "Bateu em 14 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 81% dos últimos jogos da liga",
-      "Cartões esperados: 5,4 no jogo (2,4 do mandante, 3,0 do visitante); média da liga 4,4",
-      "Cartões por jogo: Crystal Palace em casa 2,1, Chelsea fora 3,0"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "chutes_fora|under|7.5",
-     "mercado": "Visitante: menos de 7,5 chutes no gol",
-     "familia": "chutes no gol do time",
-     "prob": 0.634,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.58,
-     "odd_minima": 1.58,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 13,
-      "times_n": 16,
-      "times": 0.812,
-      "liga": 0.907
-     },
-     "confianca": "alta",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.917,
-     "motivos": [
-      "Bateu em 13 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 91% dos últimos jogos da liga",
-      "Chutes no gol esperados: 10,9 no jogo (4,2 do mandante, 6,7 do visitante)",
-      "Chutes no gol por jogo: Crystal Palace em casa 3,7, Chelsea fora 5,2"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,58 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "card_casa|under|2.5",
-     "mercado": "Mandante: menos de 2,5 cartões",
-     "familia": "cartões do time",
-     "prob": 0.573,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.75,
-     "odd_minima": 1.75,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.687
-     },
-     "confianca": "média",
-     "pontuacao": 0.621,
-     "acerto_teste": 0.621,
-     "frequencia_liga": 0.7,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 69% dos últimos jogos da liga",
-      "Cartões esperados: 5,4 no jogo (2,4 do mandante, 3,0 do visitante); média da liga 4,4",
-      "Cartões por jogo: Crystal Palace em casa 2,1, Chelsea fora 3,0"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,75 ou maior",
-      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
-      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
-     ]
-    },
-    {
-     "mercado_id": "esc_fora|under|7.5",
-     "mercado": "Visitante: menos de 7,5 escanteios",
-     "familia": "escanteios do time",
-     "prob": 0.689,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.45,
-     "odd_minima": 1.45,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 11,
-      "times_n": 16,
-      "times": 0.688,
-      "liga": 0.9
-     },
-     "confianca": "média",
-     "pontuacao": 0.614,
-     "acerto_teste": 0.614,
-     "frequencia_liga": 0.911,
-     "motivos": [
-      "Bateu em 11 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 90% dos últimos jogos da liga",
-      "Escanteios esperados: 10,1 no jogo (3,8 do mandante, 6,3 do visitante); média da liga 9,8",
-      "Crystal Palace em casa: 3,7 a favor e 6,6 contra",
-      "Chelsea fora: 4,9 a favor e 4,7 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "esc_total|over|8.5",
-     "mercado": "Mais de 8,5 escanteios",
-     "familia": "escanteios",
-     "prob": 0.666,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.5,
-     "odd_minima": 1.5,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.673
-     },
-     "confianca": "média",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.628,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 67% dos últimos jogos da liga",
-      "Escanteios esperados: 10,1 no jogo (3,8 do mandante, 6,3 do visitante); média da liga 9,8",
-      "Crystal Palace em casa: 3,7 a favor e 6,6 contra",
-      "Chelsea fora: 4,9 a favor e 4,7 contra"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
-      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "chutes_total|under|12.5",
-     "mercado": "Menos de 12,5 chutes no gol",
-     "familia": "chutes no gol",
-     "prob": 0.694,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.44,
-     "odd_minima": 1.44,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.88
-     },
-     "confianca": "alta",
-     "pontuacao": 0.606,
-     "acerto_teste": 0.606,
-     "frequencia_liga": 0.889,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 88% dos últimos jogos da liga",
-      "Chutes no gol esperados: 10,9 no jogo (4,2 do mandante, 6,7 do visitante)",
-      "Chutes no gol por jogo: Crystal Palace em casa 3,7, Chelsea fora 5,2"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,44 ou maior",
-      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    },
-    {
-     "mercado_id": "gols_total|under|4.5",
-     "mercado": "Menos de 4,5 gols",
-     "familia": "gols",
-     "prob": 0.65,
-     "odd": null,
-     "valor": null,
-     "odd_justa": 1.54,
-     "odd_minima": 1.54,
-     "sem_odd": true,
-     "concordancia": {
-      "times_ok": 12,
-      "times_n": 16,
-      "times": 0.75,
-      "liga": 0.853
-     },
-     "confianca": "alta",
-     "pontuacao": 0.592,
-     "acerto_teste": 0.592,
-     "frequencia_liga": 0.85,
-     "motivos": [
-      "Bateu em 12 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 85% dos últimos jogos da liga",
-      "Gols esperados: 1,5 x 2,2",
-      "Crystal Palace em casa: 1,3 gols pró e 2,2 contra por jogo",
-      "Chelsea fora: 2,0 gols pró e 1,7 contra por jogo",
-      "Mais de 2,5 gols em 67% dos jogos do mandante em casa e 78% do visitante fora"
-     ],
-     "riscos": [
-      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
-      "Chelsea teve mais de 2,5 gols em 78% dos jogos",
-      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
-     ]
-    }
-   ],
-   "destaques": [],
-   "dados_suficientes": true
-  },
-  {
    "id": "E0-2027-01-06-Ipswich-Coventry",
    "liga": "E0",
    "liga_nome": "Premier League",
@@ -19996,6 +16065,383 @@
    "destaques": [
     "Fulham vem de 4 derrotas seguidas"
    ],
+   "dados_suficientes": true
+  },
+  {
+   "id": "E0-2027-01-06-Crystal_Palace-Chelsea",
+   "liga": "E0",
+   "liga_nome": "Premier League",
+   "pais": "Inglaterra",
+   "data": "2027-01-06",
+   "hora": "16:30",
+   "mandante": "Crystal Palace",
+   "visitante": "Chelsea",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.46,
+    "gols_visitante": 2.19,
+    "prob": {
+     "casa": 0.254,
+     "empate": 0.204,
+     "fora": 0.541,
+     "over15": 0.88,
+     "over25": 0.707,
+     "over35": 0.497,
+     "btts": 0.683
+    },
+    "gols_1t_esperados": 1.63,
+    "prob_1t": {
+     "over05": 0.805,
+     "over15": 0.486
+    },
+    "escanteios_esperados": 10.1,
+    "escanteios_mandante": 3.8,
+    "escanteios_visitante": 6.3,
+    "prob_escanteios": {
+     "over85": 0.681,
+     "over95": 0.557,
+     "over105": 0.432
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.337,
+     "visitante_over35": 0.873
+    },
+    "cartoes_esperados": 5.4,
+    "cartoes_mandante": 2.4,
+    "cartoes_visitante": 3.0,
+    "prob_cartoes": {
+     "over35": 0.791,
+     "over45": 0.633,
+     "over55": 0.461
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.694,
+     "visitante_over15": 0.805
+    },
+    "chutes_esperados": 10.9,
+    "chutes_mandante": 4.2,
+    "chutes_visitante": 6.7,
+    "prob_chutes": {
+     "over65": 0.917,
+     "over75": 0.85,
+     "over85": 0.759,
+     "over95": 0.648
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.604,
+     "visitante_over35": 0.901
+    }
+   },
+   "mandante_info": {
+    "nome": "Crystal Palace",
+    "posicao": 19,
+    "pontos": 13,
+    "jogos": 18,
+    "forma": "EVEED",
+    "forma_lado": "DDVED",
+    "pontos_ultimos5": 6,
+    "momento": 0.48,
+    "jogos_lado": 9,
+    "gols_pro": 1.33,
+    "gols_contra": 2.22,
+    "escanteios_pro": 3.7,
+    "escanteios_contra": 6.6,
+    "cartoes": 2.1,
+    "chutes_no_gol": 3.7,
+    "gols_1t": 1.11,
+    "over25_pct": 67,
+    "btts_pct": 78,
+    "sem_sofrer_pct": 0
+   },
+   "visitante_info": {
+    "nome": "Chelsea",
+    "posicao": 7,
+    "pontos": 29,
+    "jogos": 18,
+    "forma": "VEDVV",
+    "forma_lado": "DDEVV",
+    "pontos_ultimos5": 10,
+    "momento": 0.39,
+    "jogos_lado": 9,
+    "gols_pro": 2.0,
+    "gols_contra": 1.67,
+    "escanteios_pro": 4.9,
+    "escanteios_contra": 4.7,
+    "cartoes": 3.0,
+    "chutes_no_gol": 5.2,
+    "gols_1t": 1.11,
+    "over25_pct": 78,
+    "btts_pct": 56,
+    "sem_sofrer_pct": 22
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-12-02",
+     "mandante": "Chelsea",
+     "visitante": "Crystal Palace",
+     "placar": "2 x 1",
+     "escanteios": 13,
+     "cartoes": 5
+    },
+    {
+     "data": "2026-01-25",
+     "mandante": "Crystal Palace",
+     "visitante": "Chelsea",
+     "placar": "1 x 3",
+     "escanteios": 9,
+     "cartoes": 5
+    },
+    {
+     "data": "2025-08-17",
+     "mandante": "Chelsea",
+     "visitante": "Crystal Palace",
+     "placar": "0 x 0",
+     "escanteios": 13,
+     "cartoes": 5
+    },
+    {
+     "data": "2025-01-04",
+     "mandante": "Crystal Palace",
+     "visitante": "Chelsea",
+     "placar": "1 x 1",
+     "escanteios": 12,
+     "cartoes": 2
+    },
+    {
+     "data": "2024-09-01",
+     "mandante": "Chelsea",
+     "visitante": "Crystal Palace",
+     "placar": "1 x 1",
+     "escanteios": 9,
+     "cartoes": 6
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "card_total|under|6.5",
+     "mercado": "Menos de 6,5 cartões",
+     "familia": "cartões",
+     "prob": 0.682,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.47,
+     "odd_minima": 1.47,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 14,
+      "times_n": 16,
+      "times": 0.875,
+      "liga": 0.807
+     },
+     "confianca": "alta",
+     "pontuacao": 0.63,
+     "acerto_teste": 0.63,
+     "frequencia_liga": 0.833,
+     "motivos": [
+      "Bateu em 14 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 81% dos últimos jogos da liga",
+      "Cartões esperados: 5,4 no jogo (2,4 do mandante, 3,0 do visitante); média da liga 4,4",
+      "Cartões por jogo: Crystal Palace em casa 2,1, Chelsea fora 3,0"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "chutes_fora|under|7.5",
+     "mercado": "Visitante: menos de 7,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.634,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.58,
+     "odd_minima": 1.58,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 13,
+      "times_n": 16,
+      "times": 0.812,
+      "liga": 0.907
+     },
+     "confianca": "alta",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.917,
+     "motivos": [
+      "Bateu em 13 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 91% dos últimos jogos da liga",
+      "Chutes no gol esperados: 10,9 no jogo (4,2 do mandante, 6,7 do visitante)",
+      "Chutes no gol por jogo: Crystal Palace em casa 3,7, Chelsea fora 5,2"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,58 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_casa|under|2.5",
+     "mercado": "Mandante: menos de 2,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.573,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.75,
+     "odd_minima": 1.75,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.687
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.7,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 69% dos últimos jogos da liga",
+      "Cartões esperados: 5,4 no jogo (2,4 do mandante, 3,0 do visitante); média da liga 4,4",
+      "Cartões por jogo: Crystal Palace em casa 2,1, Chelsea fora 3,0"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,75 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "esc_fora|under|7.5",
+     "mercado": "Visitante: menos de 7,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.689,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.45,
+     "odd_minima": 1.45,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 16,
+      "times": 0.688,
+      "liga": 0.9
+     },
+     "confianca": "média",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.911,
+     "motivos": [
+      "Bateu em 11 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 90% dos últimos jogos da liga",
+      "Escanteios esperados: 10,1 no jogo (3,8 do mandante, 6,3 do visitante); média da liga 9,8",
+      "Crystal Palace em casa: 3,7 a favor e 6,6 contra",
+      "Chelsea fora: 4,9 a favor e 4,7 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|over|8.5",
+     "mercado": "Mais de 8,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.666,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.5,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.673
+     },
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.628,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 67% dos últimos jogos da liga",
+      "Escanteios esperados: 10,1 no jogo (3,8 do mandante, 6,3 do visitante); média da liga 9,8",
+      "Crystal Palace em casa: 3,7 a favor e 6,6 contra",
+      "Chelsea fora: 4,9 a favor e 4,7 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|under|12.5",
+     "mercado": "Menos de 12,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.694,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.44,
+     "odd_minima": 1.44,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.88
+     },
+     "confianca": "alta",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.889,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 88% dos últimos jogos da liga",
+      "Chutes no gol esperados: 10,9 no jogo (4,2 do mandante, 6,7 do visitante)",
+      "Chutes no gol por jogo: Crystal Palace em casa 3,7, Chelsea fora 5,2"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,44 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|under|4.5",
+     "mercado": "Menos de 4,5 gols",
+     "familia": "gols",
+     "prob": 0.65,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.54,
+     "odd_minima": 1.54,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.853
+     },
+     "confianca": "alta",
+     "pontuacao": 0.592,
+     "acerto_teste": 0.592,
+     "frequencia_liga": 0.85,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Crystal Palace em casa e Chelsea fora) e em 85% dos últimos jogos da liga",
+      "Gols esperados: 1,5 x 2,2",
+      "Crystal Palace em casa: 1,3 gols pró e 2,2 contra por jogo",
+      "Chelsea fora: 2,0 gols pró e 1,7 contra por jogo",
+      "Mais de 2,5 gols em 67% dos jogos do mandante em casa e 78% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
+      "Chelsea teve mais de 2,5 gols em 78% dos jogos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [],
    "dados_suficientes": true
   },
   {
@@ -21360,6 +17806,849 @@
     "Newcastle não sofreu gol em 50% dos jogos fora"
    ],
    "dados_suficientes": true
+  },
+  {
+   "id": "N1-2027-01-08-Twente-For_Sittard",
+   "liga": "N1",
+   "liga_nome": "Eredivisie",
+   "pais": "Holanda",
+   "data": "2027-01-08",
+   "hora": "16:00",
+   "mandante": "Twente",
+   "visitante": "For Sittard",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.78,
+    "gols_visitante": 0.97,
+    "prob": {
+     "casa": 0.563,
+     "empate": 0.232,
+     "fora": 0.204,
+     "over15": 0.76,
+     "over25": 0.518,
+     "over35": 0.296,
+     "btts": 0.516
+    },
+    "gols_1t_esperados": 1.2,
+    "prob_1t": {
+     "over05": 0.7,
+     "over15": 0.339
+    },
+    "escanteios_esperados": 10.1,
+    "escanteios_mandante": 8.6,
+    "escanteios_visitante": 1.5,
+    "prob_escanteios": {
+     "over85": 0.676,
+     "over95": 0.552,
+     "over105": 0.427
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.929,
+     "visitante_over35": 0.066
+    },
+    "cartoes_esperados": 3.9,
+    "cartoes_mandante": 1.1,
+    "cartoes_visitante": 2.8,
+    "prob_cartoes": {
+     "over35": 0.549,
+     "over45": 0.354,
+     "over55": 0.201
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.31,
+     "visitante_over15": 0.767
+    },
+    "chutes_esperados": 9.9,
+    "chutes_mandante": 6.9,
+    "chutes_visitante": 3.0,
+    "prob_chutes": {
+     "over65": 0.862,
+     "over75": 0.768,
+     "over85": 0.653,
+     "over95": 0.526
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.912,
+     "visitante_over35": 0.35
+    }
+   },
+   "mandante_info": {
+    "nome": "Twente",
+    "posicao": 4,
+    "pontos": 33,
+    "jogos": 16,
+    "forma": "EVVDV",
+    "forma_lado": "VVDEV",
+    "pontos_ultimos5": 10,
+    "momento": -0.06,
+    "jogos_lado": 7,
+    "gols_pro": 2.0,
+    "gols_contra": 1.14,
+    "escanteios_pro": 7.6,
+    "escanteios_contra": 2.6,
+    "cartoes": 1.0,
+    "chutes_no_gol": 7.7,
+    "gols_1t": 1.0,
+    "over25_pct": 71,
+    "btts_pct": 71,
+    "sem_sofrer_pct": 29
+   },
+   "visitante_info": {
+    "nome": "For Sittard",
+    "posicao": 7,
+    "pontos": 24,
+    "jogos": 17,
+    "forma": "VDEDD",
+    "forma_lado": "VEEVD",
+    "pontos_ultimos5": 4,
+    "momento": -0.61,
+    "jogos_lado": 8,
+    "gols_pro": 1.62,
+    "gols_contra": 1.25,
+    "escanteios_pro": 0.9,
+    "escanteios_contra": 7.9,
+    "cartoes": 2.2,
+    "chutes_no_gol": 3.4,
+    "gols_1t": 1.12,
+    "over25_pct": 50,
+    "btts_pct": 62,
+    "sem_sofrer_pct": 25
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-10-10",
+     "mandante": "For Sittard",
+     "visitante": "Twente",
+     "placar": "1 x 1",
+     "escanteios": 12,
+     "cartoes": 1
+    },
+    {
+     "data": "2026-03-21",
+     "mandante": "For Sittard",
+     "visitante": "Twente",
+     "placar": "1 x 2",
+     "escanteios": 13,
+     "cartoes": 2
+    },
+    {
+     "data": "2025-09-26",
+     "mandante": "Twente",
+     "visitante": "For Sittard",
+     "placar": "3 x 2",
+     "escanteios": 9,
+     "cartoes": 3
+    },
+    {
+     "data": "2025-04-05",
+     "mandante": "Twente",
+     "visitante": "For Sittard",
+     "placar": "1 x 1",
+     "escanteios": 10,
+     "cartoes": 4
+    },
+    {
+     "data": "2024-11-23",
+     "mandante": "For Sittard",
+     "visitante": "Twente",
+     "placar": "1 x 2",
+     "escanteios": 4,
+     "cartoes": 3
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "card_total|under|4.5",
+     "mercado": "Menos de 4,5 cartões",
+     "familia": "cartões",
+     "prob": 0.633,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.58,
+     "odd_minima": 1.58,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 15,
+      "times": 0.8,
+      "liga": 0.753
+     },
+     "confianca": "alta",
+     "pontuacao": 0.63,
+     "acerto_teste": 0.63,
+     "frequencia_liga": 0.755,
+     "motivos": [
+      "Bateu em 12 dos 15 últimos jogos (Twente em casa e For Sittard fora) e em 75% dos últimos jogos da liga",
+      "Cartões esperados: 3,9 no jogo (1,1 do mandante, 2,8 do visitante); média da liga 3,2",
+      "Cartões por jogo: Twente em casa 1,0, For Sittard fora 2,2"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,58 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "chutes_casa|under|7.5",
+     "mercado": "Mandante: menos de 7,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.607,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.65,
+     "odd_minima": 1.65,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.787
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.788,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Twente em casa e For Sittard fora) e em 79% dos últimos jogos da liga",
+      "Chutes no gol esperados: 9,9 no jogo (6,9 do mandante, 3,0 do visitante)",
+      "Chutes no gol por jogo: Twente em casa 7,7, For Sittard fora 3,4"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,65 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_casa|over|0.5",
+     "mercado": "Mandante: mais de 0,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.682,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.47,
+     "odd_minima": 1.47,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.74
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.735,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Twente em casa e For Sittard fora) e em 74% dos últimos jogos da liga",
+      "Cartões esperados: 3,9 no jogo (1,1 do mandante, 2,8 do visitante); média da liga 3,2",
+      "Cartões por jogo: Twente em casa 1,0, For Sittard fora 2,2"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|over|8.5",
+     "mercado": "Mais de 8,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.661,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.51,
+     "odd_minima": 1.51,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.673
+     },
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.675,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Twente em casa e For Sittard fora) e em 67% dos últimos jogos da liga",
+      "Escanteios esperados: 10,1 no jogo (8,6 do mandante, 1,5 do visitante); média da liga 10,2",
+      "Twente em casa: 7,6 a favor e 2,6 contra",
+      "For Sittard fora: 0,9 a favor e 7,9 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,51 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|over|8.5",
+     "mercado": "Mais de 8,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.647,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.54,
+     "odd_minima": 1.54,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 15,
+      "times": 0.667,
+      "liga": 0.667
+     },
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.669,
+     "motivos": [
+      "Bateu em 10 dos 15 últimos jogos (Twente em casa e For Sittard fora) e em 67% dos últimos jogos da liga",
+      "Chutes no gol esperados: 9,9 no jogo (6,9 do mandante, 3,0 do visitante)",
+      "Chutes no gol por jogo: Twente em casa 7,7, For Sittard fora 3,4"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,54 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [],
+   "dados_suficientes": true
+  },
+  {
+   "id": "D1-2027-01-08-Dortmund-Mainz",
+   "liga": "D1",
+   "liga_nome": "Bundesliga",
+   "pais": "Alemanha",
+   "data": "2027-01-08",
+   "hora": "16:30",
+   "mandante": "Dortmund",
+   "visitante": "Mainz",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.77,
+    "gols_visitante": 1.65,
+    "prob": {
+     "casa": 0.412,
+     "empate": 0.225,
+     "fora": 0.362,
+     "over15": 0.855,
+     "over25": 0.663,
+     "over35": 0.445,
+     "btts": 0.67
+    },
+    "gols_1t_esperados": 1.44,
+    "prob_1t": {
+     "over05": 0.763,
+     "over15": 0.422
+    },
+    "escanteios_esperados": 10.3,
+    "escanteios_mandante": 6.2,
+    "escanteios_visitante": 4.0,
+    "prob_escanteios": {
+     "over85": 0.698,
+     "over95": 0.577,
+     "over105": 0.452
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.745,
+     "visitante_over35": 0.576
+    },
+    "cartoes_esperados": 3.8,
+    "cartoes_mandante": 1.4,
+    "cartoes_visitante": 2.4,
+    "prob_cartoes": {
+     "over35": 0.517,
+     "over45": 0.323,
+     "over55": 0.178
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.407,
+     "visitante_over15": 0.683
+    },
+    "chutes_esperados": 10.9,
+    "chutes_mandante": 5.8,
+    "chutes_visitante": 5.1,
+    "prob_chutes": {
+     "over65": 0.918,
+     "over75": 0.852,
+     "over85": 0.761,
+     "over95": 0.651
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.832,
+     "visitante_over35": 0.749
+    }
+   },
+   "mandante_info": {
+    "nome": "Dortmund",
+    "posicao": 3,
+    "pontos": 30,
+    "jogos": 14,
+    "forma": "VDVVD",
+    "forma_lado": "EVVDV",
+    "pontos_ultimos5": 9,
+    "momento": -0.34,
+    "jogos_lado": 7,
+    "gols_pro": 2.14,
+    "gols_contra": 1.0,
+    "escanteios_pro": 7.1,
+    "escanteios_contra": 3.9,
+    "cartoes": 1.6,
+    "chutes_no_gol": 6.4,
+    "gols_1t": 1.14,
+    "over25_pct": 71,
+    "btts_pct": 57,
+    "sem_sofrer_pct": 43
+   },
+   "visitante_info": {
+    "nome": "Mainz",
+    "posicao": 12,
+    "pontos": 17,
+    "jogos": 14,
+    "forma": "DVVDE",
+    "forma_lado": "VVDDV",
+    "pontos_ultimos5": 7,
+    "momento": 0.19,
+    "jogos_lado": 6,
+    "gols_pro": 2.5,
+    "gols_contra": 1.83,
+    "escanteios_pro": 4.5,
+    "escanteios_contra": 5.2,
+    "cartoes": 3.5,
+    "chutes_no_gol": 5.8,
+    "gols_1t": 2.17,
+    "over25_pct": 83,
+    "btts_pct": 67,
+    "sem_sofrer_pct": 33
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-02-13",
+     "mandante": "Dortmund",
+     "visitante": "Mainz",
+     "placar": "4 x 0",
+     "escanteios": 9,
+     "cartoes": 5
+    },
+    {
+     "data": "2025-09-27",
+     "mandante": "Mainz",
+     "visitante": "Dortmund",
+     "placar": "0 x 2",
+     "escanteios": 12,
+     "cartoes": 4
+    },
+    {
+     "data": "2025-03-30",
+     "mandante": "Dortmund",
+     "visitante": "Mainz",
+     "placar": "3 x 1",
+     "escanteios": 10,
+     "cartoes": 2
+    },
+    {
+     "data": "2024-11-09",
+     "mandante": "Mainz",
+     "visitante": "Dortmund",
+     "placar": "3 x 1",
+     "escanteios": 8,
+     "cartoes": 5
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "card_total|under|4.5",
+     "mercado": "Menos de 4,5 cartões",
+     "familia": "cartões",
+     "prob": 0.663,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.51,
+     "odd_minima": 1.51,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 11,
+      "times_n": 13,
+      "times": 0.846,
+      "liga": 0.706
+     },
+     "confianca": "alta",
+     "pontuacao": 0.63,
+     "acerto_teste": 0.63,
+     "frequencia_liga": 0.706,
+     "motivos": [
+      "Bateu em 11 dos 13 últimos jogos (Dortmund em casa e Mainz fora) e em 71% dos últimos jogos da liga",
+      "Cartões esperados: 3,8 no jogo (1,4 do mandante, 2,4 do visitante); média da liga 3,9",
+      "Cartões por jogo: Dortmund em casa 1,6, Mainz fora 3,5"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,51 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "chutes_casa|over|4.5",
+     "mercado": "Mandante: mais de 4,5 chutes no gol",
+     "familia": "chutes no gol do time",
+     "prob": 0.68,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.47,
+     "odd_minima": 1.47,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 13,
+      "times": 0.769,
+      "liga": 0.722
+     },
+     "confianca": "alta",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.722,
+     "motivos": [
+      "Bateu em 10 dos 13 últimos jogos (Dortmund em casa e Mainz fora) e em 72% dos últimos jogos da liga",
+      "Chutes no gol esperados: 10,9 no jogo (5,8 do mandante, 5,1 do visitante)",
+      "Chutes no gol por jogo: Dortmund em casa 6,4, Mainz fora 5,8"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,47 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "card_fora|under|2.5",
+     "mercado": "Visitante: menos de 2,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.586,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.71,
+     "odd_minima": 1.71,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 9,
+      "times_n": 13,
+      "times": 0.692,
+      "liga": 0.667
+     },
+     "confianca": "média",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.667,
+     "motivos": [
+      "Bateu em 9 dos 13 últimos jogos (Dortmund em casa e Mainz fora) e em 67% dos últimos jogos da liga",
+      "Cartões esperados: 3,8 no jogo (1,4 do mandante, 2,4 do visitante); média da liga 3,9",
+      "Cartões por jogo: Dortmund em casa 1,6, Mainz fora 3,5"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,71 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "esc_casa|under|6.5",
+     "mercado": "Mandante: menos de 6,5 escanteios",
+     "familia": "escanteios do time",
+     "prob": 0.558,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.79,
+     "odd_minima": 1.79,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 9,
+      "times_n": 13,
+      "times": 0.692,
+      "liga": 0.683
+     },
+     "confianca": "média",
+     "pontuacao": 0.614,
+     "acerto_teste": 0.614,
+     "frequencia_liga": 0.683,
+     "motivos": [
+      "Bateu em 9 dos 13 últimos jogos (Dortmund em casa e Mainz fora) e em 68% dos últimos jogos da liga",
+      "Escanteios esperados: 10,3 no jogo (6,2 do mandante, 4,0 do visitante); média da liga 10,5",
+      "Dortmund em casa: 7,1 a favor e 3,9 contra",
+      "Mainz fora: 4,5 a favor e 5,2 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,79 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "esc_total|over|8.5",
+     "mercado": "Mais de 8,5 escanteios",
+     "familia": "escanteios",
+     "prob": 0.683,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.46,
+     "odd_minima": 1.46,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 9,
+      "times_n": 13,
+      "times": 0.692,
+      "liga": 0.706
+     },
+     "confianca": "média",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.706,
+     "motivos": [
+      "Bateu em 9 dos 13 últimos jogos (Dortmund em casa e Mainz fora) e em 71% dos últimos jogos da liga",
+      "Escanteios esperados: 10,3 no jogo (6,2 do mandante, 4,0 do visitante); média da liga 10,5",
+      "Dortmund em casa: 7,1 a favor e 3,9 contra",
+      "Mainz fora: 4,5 a favor e 5,2 contra"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,46 ou maior",
+      "Escanteios variam muito de jogo para jogo: um gol cedo muda o ritmo",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    },
+    {
+     "mercado_id": "gols_total|over|2.5",
+     "mercado": "Mais de 2,5 gols",
+     "familia": "gols",
+     "prob": 0.62,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.61,
+     "odd_minima": 1.61,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 10,
+      "times_n": 13,
+      "times": 0.769,
+      "liga": 0.706
+     },
+     "confianca": "alta",
+     "pontuacao": 0.592,
+     "acerto_teste": 0.592,
+     "frequencia_liga": 0.706,
+     "motivos": [
+      "Bateu em 10 dos 13 últimos jogos (Dortmund em casa e Mainz fora) e em 71% dos últimos jogos da liga",
+      "Gols esperados: 1,8 x 1,6",
+      "Dortmund em casa: 2,1 gols pró e 1,0 contra por jogo",
+      "Mainz fora: 2,5 gols pró e 1,8 contra por jogo",
+      "Mais de 2,5 gols em 71% dos jogos do mandante em casa e 83% do visitante fora"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,61 ou maior",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [],
+   "dados_suficientes": true
+  },
+  {
+   "id": "SP1-2027-01-08-Elche-Getafe",
+   "liga": "SP1",
+   "liga_nome": "La Liga",
+   "pais": "Espanha",
+   "data": "2027-01-08",
+   "hora": "17:00",
+   "mandante": "Elche",
+   "visitante": "Getafe",
+   "arbitro": null,
+   "odds": {},
+   "previsao": {
+    "gols_mandante": 1.25,
+    "gols_visitante": 0.81,
+    "prob": {
+     "casa": 0.467,
+     "empate": 0.293,
+     "fora": 0.24,
+     "over15": 0.61,
+     "over25": 0.34,
+     "over35": 0.154,
+     "btts": 0.396
+    },
+    "gols_1t_esperados": 0.89,
+    "prob_1t": {
+     "over05": 0.589,
+     "over15": 0.223
+    },
+    "escanteios_esperados": 8.3,
+    "escanteios_mandante": 5.3,
+    "escanteios_visitante": 3.0,
+    "prob_escanteios": {
+     "over85": 0.45,
+     "over95": 0.322,
+     "over105": 0.215
+    },
+    "prob_escanteios_times": {
+     "mandante_over45": 0.612,
+     "visitante_over35": 0.352
+    },
+    "cartoes_esperados": 5.0,
+    "cartoes_mandante": 2.8,
+    "cartoes_visitante": 2.3,
+    "prob_cartoes": {
+     "over35": 0.741,
+     "over45": 0.568,
+     "over55": 0.392
+    },
+    "prob_cartoes_times": {
+     "mandante_over15": 0.765,
+     "visitante_over15": 0.662
+    },
+    "chutes_esperados": 7.0,
+    "chutes_mandante": 4.3,
+    "chutes_visitante": 2.7,
+    "prob_chutes": {
+     "over65": 0.546,
+     "over75": 0.397,
+     "over85": 0.267,
+     "over95": 0.167
+    },
+    "prob_chutes_times": {
+     "mandante_over35": 0.62,
+     "visitante_over35": 0.284
+    }
+   },
+   "mandante_info": {
+    "nome": "Elche",
+    "posicao": 19,
+    "pontos": 12,
+    "jogos": 17,
+    "forma": "EDDED",
+    "forma_lado": "EDDDE",
+    "pontos_ultimos5": 2,
+    "momento": -0.31,
+    "jogos_lado": 8,
+    "gols_pro": 0.75,
+    "gols_contra": 2.12,
+    "escanteios_pro": 5.2,
+    "escanteios_contra": 3.4,
+    "cartoes": 2.8,
+    "chutes_no_gol": 3.5,
+    "gols_1t": 1.25,
+    "over25_pct": 50,
+    "btts_pct": 38,
+    "sem_sofrer_pct": 25
+   },
+   "visitante_info": {
+    "nome": "Getafe",
+    "posicao": 16,
+    "pontos": 16,
+    "jogos": 17,
+    "forma": "DEDDV",
+    "forma_lado": "DDDED",
+    "pontos_ultimos5": 4,
+    "momento": -0.14,
+    "jogos_lado": 8,
+    "gols_pro": 0.0,
+    "gols_contra": 2.0,
+    "escanteios_pro": 3.1,
+    "escanteios_contra": 5.5,
+    "cartoes": 3.1,
+    "chutes_no_gol": 1.8,
+    "gols_1t": 0.88,
+    "over25_pct": 38,
+    "btts_pct": 0,
+    "sem_sofrer_pct": 12
+   },
+   "arbitro_info": null,
+   "confronto_direto": [
+    {
+     "data": "2026-05-17",
+     "mandante": "Elche",
+     "visitante": "Getafe",
+     "placar": "1 x 0",
+     "escanteios": 4,
+     "cartoes": 5
+    },
+    {
+     "data": "2025-11-28",
+     "mandante": "Getafe",
+     "visitante": "Elche",
+     "placar": "1 x 0",
+     "escanteios": 8,
+     "cartoes": 4
+    }
+   ],
+   "dicas": [
+    {
+     "mercado_id": "card_fora|over|1.5",
+     "mercado": "Visitante: mais de 1,5 cartões",
+     "familia": "cartões do time",
+     "prob": 0.669,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.5,
+     "odd_minima": 1.5,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.727
+     },
+     "confianca": "alta",
+     "pontuacao": 0.621,
+     "acerto_teste": 0.621,
+     "frequencia_liga": 0.715,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Elche em casa e Getafe fora) e em 73% dos últimos jogos da liga",
+      "Cartões esperados: 5,0 no jogo (2,8 do mandante, 2,3 do visitante); média da liga 4,8",
+      "Cartões por jogo: Elche em casa 2,8, Getafe fora 3,1"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,50 ou maior",
+      "Árbitro ainda não divulgado: um juiz rigoroso ou tranquilo muda muito a contagem",
+      "Cartões dependem do clima do jogo, como rivalidade e placar apertado, que o modelo não vê"
+     ]
+    },
+    {
+     "mercado_id": "chutes_total|over|5.5",
+     "mercado": "Mais de 5,5 chutes no gol",
+     "familia": "chutes no gol",
+     "prob": 0.69,
+     "odd": null,
+     "valor": null,
+     "odd_justa": 1.45,
+     "odd_minima": 1.45,
+     "sem_odd": true,
+     "concordancia": {
+      "times_ok": 12,
+      "times_n": 16,
+      "times": 0.75,
+      "liga": 0.88
+     },
+     "confianca": "alta",
+     "pontuacao": 0.606,
+     "acerto_teste": 0.606,
+     "frequencia_liga": 0.884,
+     "motivos": [
+      "Bateu em 12 dos 16 últimos jogos (Elche em casa e Getafe fora) e em 88% dos últimos jogos da liga",
+      "Chutes no gol esperados: 7,0 no jogo (4,3 do mandante, 2,7 do visitante)",
+      "Chutes no gol por jogo: Elche em casa 3,5, Getafe fora 1,8"
+     ],
+     "riscos": [
+      "A fonte não tem odd para este mercado: procure na casa a odd perto de 1,45 ou maior",
+      "Chutes no gol oscilam muito: um time que sai na frente costuma recuar e chutar menos",
+      "O modelo não sabe de lesões, suspensões, escalação nem rodízio de titulares"
+     ]
+    }
+   ],
+   "destaques": [],
+   "dados_suficientes": true
   }
  ],
  "desempenho": {
@@ -21572,9 +18861,9 @@
  },
  "historico": {
   "inicio": "2026-12-14",
-  "publicadas": 819,
+  "publicadas": 832,
   "fechadas": 538,
-  "pendentes": 281,
+  "pendentes": 294,
   "greens": 388,
   "reds": 150,
   "taxa": 0.721,
@@ -22029,6 +19318,175 @@
   ],
   "ultimas": [
    {
+    "data": "2027-01-08",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Elche",
+    "visitante": "Getafe",
+    "mercado": "Visitante: mais de 1,5 cartões",
+    "prob": 0.669,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "17:00",
+    "liga_nome": "La Liga",
+    "mandante": "Elche",
+    "visitante": "Getafe",
+    "mercado": "Mais de 5,5 chutes no gol",
+    "prob": 0.69,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:30",
+    "liga_nome": "Bundesliga",
+    "mandante": "Dortmund",
+    "visitante": "Mainz",
+    "mercado": "Menos de 4,5 cartões",
+    "prob": 0.663,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:30",
+    "liga_nome": "Bundesliga",
+    "mandante": "Dortmund",
+    "visitante": "Mainz",
+    "mercado": "Mandante: mais de 4,5 chutes no gol",
+    "prob": 0.68,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:30",
+    "liga_nome": "Bundesliga",
+    "mandante": "Dortmund",
+    "visitante": "Mainz",
+    "mercado": "Visitante: menos de 2,5 cartões",
+    "prob": 0.586,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:30",
+    "liga_nome": "Bundesliga",
+    "mandante": "Dortmund",
+    "visitante": "Mainz",
+    "mercado": "Mandante: menos de 6,5 escanteios",
+    "prob": 0.558,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:30",
+    "liga_nome": "Bundesliga",
+    "mandante": "Dortmund",
+    "visitante": "Mainz",
+    "mercado": "Mais de 8,5 escanteios",
+    "prob": 0.683,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:30",
+    "liga_nome": "Bundesliga",
+    "mandante": "Dortmund",
+    "visitante": "Mainz",
+    "mercado": "Mais de 2,5 gols",
+    "prob": 0.62,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:00",
+    "liga_nome": "Eredivisie",
+    "mandante": "Twente",
+    "visitante": "For Sittard",
+    "mercado": "Menos de 4,5 cartões",
+    "prob": 0.633,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:00",
+    "liga_nome": "Eredivisie",
+    "mandante": "Twente",
+    "visitante": "For Sittard",
+    "mercado": "Mandante: menos de 7,5 chutes no gol",
+    "prob": 0.607,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:00",
+    "liga_nome": "Eredivisie",
+    "mandante": "Twente",
+    "visitante": "For Sittard",
+    "mercado": "Mandante: mais de 0,5 cartões",
+    "prob": 0.682,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:00",
+    "liga_nome": "Eredivisie",
+    "mandante": "Twente",
+    "visitante": "For Sittard",
+    "mercado": "Mais de 8,5 escanteios",
+    "prob": 0.661,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-08",
+    "hora": "16:00",
+    "liga_nome": "Eredivisie",
+    "mandante": "Twente",
+    "visitante": "For Sittard",
+    "mercado": "Mais de 8,5 chutes no gol",
+    "prob": 0.647,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
     "data": "2027-01-07",
     "hora": "17:00",
     "liga_nome": "Premier League",
@@ -22292,6 +19750,71 @@
     "data": "2027-01-06",
     "hora": "16:30",
     "liga_nome": "Premier League",
+    "mandante": "Ipswich",
+    "visitante": "Coventry",
+    "mercado": "Mais de 6,5 escanteios",
+    "prob": 0.665,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-06",
+    "hora": "16:30",
+    "liga_nome": "Premier League",
+    "mandante": "Ipswich",
+    "visitante": "Coventry",
+    "mercado": "Mais de 1,5 gols",
+    "prob": 0.647,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-06",
+    "hora": "16:30",
+    "liga_nome": "Premier League",
+    "mandante": "Fulham",
+    "visitante": "Tottenham",
+    "mercado": "Mandante: mais de 3,5 chutes no gol",
+    "prob": 0.649,
+    "odd": null,
+    "confianca": "média",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-06",
+    "hora": "16:30",
+    "liga_nome": "Premier League",
+    "mandante": "Fulham",
+    "visitante": "Tottenham",
+    "mercado": "Visitante: menos de 6,5 escanteios",
+    "prob": 0.62,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-06",
+    "hora": "16:30",
+    "liga_nome": "Premier League",
+    "mandante": "Fulham",
+    "visitante": "Tottenham",
+    "mercado": "Mais de 1,5 gols",
+    "prob": 0.681,
+    "odd": null,
+    "confianca": "alta",
+    "resultado": null,
+    "placar": null
+   },
+   {
+    "data": "2027-01-06",
+    "hora": "16:30",
+    "liga_nome": "Premier League",
     "mandante": "Crystal Palace",
     "visitante": "Chelsea",
     "mercado": "Menos de 6,5 cartões",
@@ -22374,71 +19897,6 @@
     "visitante": "Chelsea",
     "mercado": "Menos de 4,5 gols",
     "prob": 0.65,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-06",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Ipswich",
-    "visitante": "Coventry",
-    "mercado": "Mais de 6,5 escanteios",
-    "prob": 0.665,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-06",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Ipswich",
-    "visitante": "Coventry",
-    "mercado": "Mais de 1,5 gols",
-    "prob": 0.647,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-06",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Fulham",
-    "visitante": "Tottenham",
-    "mercado": "Mandante: mais de 3,5 chutes no gol",
-    "prob": 0.649,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-06",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Fulham",
-    "visitante": "Tottenham",
-    "mercado": "Visitante: menos de 6,5 escanteios",
-    "prob": 0.62,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-06",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Fulham",
-    "visitante": "Tottenham",
-    "mercado": "Mais de 1,5 gols",
-    "prob": 0.681,
     "odd": null,
     "confianca": "alta",
     "resultado": null,
@@ -22636,175 +20094,6 @@
     "prob": 0.647,
     "odd": null,
     "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-06",
-    "hora": "08:30",
-    "liga_nome": "Serie A",
-    "mandante": "Juventus",
-    "visitante": "Torino",
-    "mercado": "Dupla chance: mandante ou empate",
-    "prob": 0.642,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "17:15",
-    "liga_nome": "Premier League",
-    "mandante": "Sunderland",
-    "visitante": "Liverpool",
-    "mercado": "Menos de 6,5 cartões",
-    "prob": 0.625,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "17:15",
-    "liga_nome": "Premier League",
-    "mandante": "Sunderland",
-    "visitante": "Liverpool",
-    "mercado": "Visitante: menos de 5,5 chutes no gol",
-    "prob": 0.615,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "17:15",
-    "liga_nome": "Premier League",
-    "mandante": "Sunderland",
-    "visitante": "Liverpool",
-    "mercado": "Mandante: menos de 3,5 cartões",
-    "prob": 0.617,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "17:15",
-    "liga_nome": "Premier League",
-    "mandante": "Sunderland",
-    "visitante": "Liverpool",
-    "mercado": "Visitante: menos de 5,5 escanteios",
-    "prob": 0.679,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "17:15",
-    "liga_nome": "Premier League",
-    "mandante": "Sunderland",
-    "visitante": "Liverpool",
-    "mercado": "Menos de 3,5 gols",
-    "prob": 0.639,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "16:45",
-    "liga_nome": "Serie A",
-    "mandante": "Milan",
-    "visitante": "Fiorentina",
-    "mercado": "Mais de 2,5 cartões",
-    "prob": 0.633,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "16:45",
-    "liga_nome": "Serie A",
-    "mandante": "Milan",
-    "visitante": "Fiorentina",
-    "mercado": "Mandante: mais de 3,5 chutes no gol",
-    "prob": 0.678,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "16:45",
-    "liga_nome": "Serie A",
-    "mandante": "Milan",
-    "visitante": "Fiorentina",
-    "mercado": "Dupla chance: mandante ou empate",
-    "prob": 0.625,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Nott'm Forest",
-    "visitante": "Hull",
-    "mercado": "Visitante: mais de 1,5 chutes no gol",
-    "prob": 0.696,
-    "odd": null,
-    "confianca": "alta",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Nott'm Forest",
-    "visitante": "Hull",
-    "mercado": "Mandante: menos de 6,5 escanteios",
-    "prob": 0.648,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Nott'm Forest",
-    "visitante": "Hull",
-    "mercado": "Mais de 8,5 escanteios",
-    "prob": 0.615,
-    "odd": null,
-    "confianca": "média",
-    "resultado": null,
-    "placar": null
-   },
-   {
-    "data": "2027-01-05",
-    "hora": "16:30",
-    "liga_nome": "Premier League",
-    "mandante": "Arsenal",
-    "visitante": "Brentford",
-    "mercado": "Mandante: menos de 7,5 chutes no gol",
-    "prob": 0.652,
-    "odd": null,
-    "confianca": "média",
     "resultado": null,
     "placar": null
    }
@@ -27181,149 +24470,6 @@
      "odd": null,
      "confianca": "média",
      "resultado": "green",
-     "real": "1 cartão"
-    }
-   ],
-   "situacao": "encerrado"
-  },
-  {
-   "id": "P1-2026-12-22-Sp_Lisbon-Estoril",
-   "liga": "P1",
-   "liga_nome": "Primeira Liga",
-   "data": "2026-12-22",
-   "hora": "17:45",
-   "mandante": "Sp Lisbon",
-   "visitante": "Estoril",
-   "placar": "3 x 1",
-   "estatisticas": {
-    "intervalo": [
-     0,
-     1
-    ],
-    "escanteios": [
-     6,
-     5
-    ],
-    "cartoes": [
-     2,
-     5
-    ],
-    "chutes_no_gol": [
-     7,
-     4
-    ]
-   },
-   "dicas": [
-    {
-     "mercado_id": "gols_1t|under|1.5",
-     "mercado": "Menos de 1,5 gols no 1º tempo",
-     "prob": 0.648,
-     "odd": null,
-     "confianca": "média",
-     "resultado": "green",
-     "real": "1 gol no 1º tempo"
-    },
-    {
-     "mercado_id": "chutes_casa|under|7.5",
-     "mercado": "Mandante: menos de 7,5 chutes no gol",
-     "prob": 0.629,
-     "odd": null,
-     "confianca": "alta",
-     "resultado": "green",
-     "real": "7 chutes no gol"
-    },
-    {
-     "mercado_id": "card_casa|over|1.5",
-     "mercado": "Mandante: mais de 1,5 cartões",
-     "prob": 0.609,
-     "odd": null,
-     "confianca": "média",
-     "resultado": "green",
-     "real": "2 cartões"
-    },
-    {
-     "mercado_id": "chutes_total|under|10.5",
-     "mercado": "Menos de 10,5 chutes no gol",
-     "prob": 0.606,
-     "odd": null,
-     "confianca": "alta",
-     "resultado": "red",
-     "real": "11 chutes no gol"
-    }
-   ],
-   "situacao": "encerrado"
-  },
-  {
-   "id": "P1-2026-12-22-Sp_Braga-Academico_Viseu",
-   "liga": "P1",
-   "liga_nome": "Primeira Liga",
-   "data": "2026-12-22",
-   "hora": "15:45",
-   "mandante": "Sp Braga",
-   "visitante": "Academico Viseu",
-   "placar": "3 x 2",
-   "estatisticas": {
-    "intervalo": [
-     1,
-     0
-    ],
-    "escanteios": [
-     10,
-     5
-    ],
-    "cartoes": [
-     1,
-     1
-    ],
-    "chutes_no_gol": [
-     8,
-     3
-    ]
-   },
-   "dicas": [
-    {
-     "mercado_id": "esc_total|over|6.5",
-     "mercado": "Mais de 6,5 escanteios",
-     "prob": 0.65,
-     "odd": null,
-     "confianca": "média",
-     "resultado": "green",
-     "real": "15 escanteios"
-    },
-    {
-     "mercado_id": "chutes_casa|under|6.5",
-     "mercado": "Mandante: menos de 6,5 chutes no gol",
-     "prob": 0.615,
-     "odd": null,
-     "confianca": "média",
-     "resultado": "red",
-     "real": "8 chutes no gol"
-    },
-    {
-     "mercado_id": "card_total|under|6.5",
-     "mercado": "Menos de 6,5 cartões",
-     "prob": 0.611,
-     "odd": null,
-     "confianca": "alta",
-     "resultado": "green",
-     "real": "2 cartões"
-    },
-    {
-     "mercado_id": "esc_fora|over|1.5",
-     "mercado": "Visitante: mais de 1,5 escanteios",
-     "prob": 0.589,
-     "odd": null,
-     "confianca": "média",
-     "resultado": "green",
-     "real": "5 escanteios"
-    },
-    {
-     "mercado_id": "card_casa|over|1.5",
-     "mercado": "Mandante: mais de 1,5 cartões",
-     "prob": 0.562,
-     "odd": null,
-     "confianca": "média",
-     "resultado": "red",
      "real": "1 cartão"
     }
    ],
